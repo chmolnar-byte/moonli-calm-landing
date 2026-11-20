@@ -235,7 +235,24 @@ const PrivacyPage = () => {
               </ul>
             </section>
 
-            {/* 14. Änderungen der Datenschutzerklärung */}
+            {/* 14. Auswertung der App-Nutzung */}
+            <section>
+              <h2 className="font-semibold text-foreground mb-1">
+                {t("privacy.usage.title")}
+              </h2>
+              {["data", "purpose", "legal", "access", "retention", "rights", "device"].map((k) => {
+                const text = t(`privacy.usage.${k}`);
+                const i = text.indexOf(". ");
+                return (
+                  <p key={k} className="mb-2 last:mb-0">
+                    <span className="font-semibold text-foreground">{text.slice(0, i + 1)}</span>
+                    {text.slice(i + 1)}
+                  </p>
+                );
+              })}
+            </section>
+
+            {/* 15. Änderungen der Datenschutzerklärung */}
             <section>
               <h2 className="font-semibold text-foreground mb-1">
                 {t("privacy.changes.title")}

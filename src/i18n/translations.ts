@@ -462,7 +462,16 @@ const translations: Record<Language, Record<string, string>> = {
     "privacy.rights.li4": "Widerruf von Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)",
     "privacy.rights.li5": "Beschwerde bei einer Datenschutz‑Aufsichtsbehörde (in Österreich: Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, www.dsb.gv.at)",
 
-    "privacy.changes.title": "14. Änderungen dieser Datenschutzerklärung",
+    "privacy.usage.title": "14. Auswertung der App-Nutzung",
+    "privacy.usage.data": "Welche Daten wir verarbeiten. Damit wir Moonli stabil betreiben und verbessern können, erfassen wir auf unserem Server, wann ein Konto zuletzt aktiv war, wie oft die App geöffnet wurde und welche Bereiche der App genutzt werden. Als „Öffnung“ zählt die Rückkehr in die App nach mehr als zehn Minuten Pause. Zur Zuordnung nutzen wir den Vornamen, den du in deinem Profil angegeben hast.",
+    "privacy.usage.purpose": "Wofür. Betrieb und Fehlersuche (z. B. ob die App für aktive Nutzer erreichbar ist), Verbesserung der Funktionen und Überblick über die Nutzung. Wir nutzen diese Daten nicht für Werbung und geben sie nicht zu Werbezwecken weiter.",
+    "privacy.usage.legal": "Rechtsgrundlage. Unser berechtigtes Interesse am sicheren Betrieb und an der Weiterentwicklung der App (Art. 6 Abs. 1 lit. f DSGVO).",
+    "privacy.usage.access": "Wer hat Zugriff. Ausschließlich der Betreiber, über einen geschützten Zugang.",
+    "privacy.usage.retention": "Speicherdauer. Die einzelnen Öffnungen werden nach 90 Tagen automatisch gelöscht. Die übrigen Nutzungsdaten werden gelöscht, wenn du dein Konto löschst.",
+    "privacy.usage.rights": "Deine Rechte. Du kannst Auskunft, Berichtigung und Löschung verlangen und der Verarbeitung aus Gründen, die sich aus deiner besonderen Situation ergeben, widersprechen (Art. 15 bis 21 DSGVO). Schreib uns dazu an die in dieser Erklärung genannte Kontaktadresse. Außerdem kannst du dich bei der zuständigen Datenschutzbehörde beschweren.",
+    "privacy.usage.device": "Kein Zugriff auf dein Gerät. Die Zählung läuft allein auf unserem Server anhand der Anfragen, die die App ohnehin für ihre Funktion sendet. Es werden dafür keine zusätzlichen Daten auf deinem Gerät gespeichert oder ausgelesen.",
+
+    "privacy.changes.title": "15. Änderungen dieser Datenschutzerklärung",
     "privacy.changes.text1": "Wir können diese Datenschutzerklärung aktualisieren, wenn sich Rechtslage, Dienste, Verarbeitungen oder technische Rahmenbedingungen ändern. Über wesentliche Änderungen informieren wir in geeigneter Form. Die aktuelle Fassung findest du jederzeit unter moonli.net/privacy/.",
 
     "dataDeletion.title": "Löschung deines Moonli‑Kontos und deiner Daten",
@@ -1044,7 +1053,16 @@ const translations: Record<Language, Record<string, string>> = {
     "privacy.rights.li4": "withdrawal of consent with effect for the future (Art. 7(3) GDPR)",
     "privacy.rights.li5": "complaint to a data protection authority (in Austria: Datenschutzbehörde, Barichgasse 40–42, 1030 Vienna, www.dsb.gv.at)",
 
-    "privacy.changes.title": "14. Changes to this privacy policy",
+    "privacy.usage.title": "14. Analysis of app usage",
+    "privacy.usage.data": "What data we process. To operate and improve Moonli reliably, our server records when an account was last active, how often the app was opened and which areas of the app are used. Returning to the app after a break of more than ten minutes counts as an “opening”. To attribute this, we use the first name you entered in your profile.",
+    "privacy.usage.purpose": "Purpose. Operation and troubleshooting (e.g. whether the app is reachable for active users), improving features and getting an overview of usage. We do not use this data for advertising and do not pass it on for advertising purposes.",
+    "privacy.usage.legal": "Legal basis. Our legitimate interest in the secure operation and further development of the app (Art. 6(1)(f) GDPR).",
+    "privacy.usage.access": "Who has access. Only the operator, through a protected access.",
+    "privacy.usage.retention": "Retention. Individual openings are automatically deleted after 90 days. The remaining usage data is deleted when you delete your account.",
+    "privacy.usage.rights": "Your rights. You can request access, rectification and erasure, and object to the processing on grounds relating to your particular situation (Arts. 15 to 21 GDPR). Please write to us at the contact address given in this policy. You can also lodge a complaint with the competent data protection authority.",
+    "privacy.usage.device": "No access to your device. The counting happens solely on our server, based on the requests the app already sends for its functioning. No additional data is stored on or read from your device for this purpose.",
+
+    "privacy.changes.title": "15. Changes to this privacy policy",
     "privacy.changes.text1": "We may update this privacy policy if laws, services, processing activities or technical conditions change. We will inform you of material changes in an appropriate way. The current version is always available at moonli.net/privacy/.",
 
     "dataDeletion.title": "Deletion of your Moonli account and data",
@@ -1627,7 +1645,16 @@ const translations: Record<Language, Record<string, string>> = {
     "privacy.rights.li4": "retirar el consentimiento con efectos futuros (art. 7.3 RGPD)",
     "privacy.rights.li5": "reclamación ante una autoridad de control (en Austria: Datenschutzbehörde, Barichgasse 40–42, 1030 Viena, www.dsb.gv.at)",
 
-    "privacy.changes.title": "14. Cambios en esta política de privacidad",
+    "privacy.usage.title": "14. Análisis del uso de la app",
+    "privacy.usage.data": "Qué datos tratamos. Para poder operar y mejorar Moonli de forma estable, registramos en nuestro servidor cuándo estuvo activa una cuenta por última vez, con qué frecuencia se abrió la app y qué áreas de la app se utilizan. Cuenta como «apertura» volver a la app tras una pausa de más de diez minutos. Para la asignación usamos el nombre de pila que indicaste en tu perfil.",
+    "privacy.usage.purpose": "Para qué. Funcionamiento y detección de errores (p. ej., si la app es accesible para los usuarios activos), mejora de las funciones y visión general del uso. No usamos estos datos para publicidad ni los cedemos con fines publicitarios.",
+    "privacy.usage.legal": "Base jurídica. Nuestro interés legítimo en el funcionamiento seguro y el desarrollo de la app (art. 6, apdo. 1, letra f) del RGPD).",
+    "privacy.usage.access": "Quién tiene acceso. Exclusivamente el responsable, mediante un acceso protegido.",
+    "privacy.usage.retention": "Plazo de conservación. Las aperturas individuales se eliminan automáticamente a los 90 días. El resto de los datos de uso se elimina cuando borras tu cuenta.",
+    "privacy.usage.rights": "Tus derechos. Puedes solicitar acceso, rectificación y supresión, y oponerte al tratamiento por motivos relacionados con tu situación particular (arts. 15 a 21 del RGPD). Escríbenos para ello a la dirección de contacto indicada en esta política. Además, puedes presentar una reclamación ante la autoridad de protección de datos competente.",
+    "privacy.usage.device": "Sin acceso a tu dispositivo. El recuento se realiza únicamente en nuestro servidor a partir de las solicitudes que la app ya envía para su funcionamiento. Para ello no se almacenan ni se leen datos adicionales en tu dispositivo.",
+
+    "privacy.changes.title": "15. Cambios en esta política de privacidad",
     "privacy.changes.text1": "Podemos actualizar esta política de privacidad si cambian la normativa, los servicios, los tratamientos o las condiciones técnicas. Informaremos de cambios importantes de forma adecuada. La versión vigente está siempre disponible en moonli.net/privacy/.",
 
     "dataDeletion.title": "Eliminación de tu cuenta Moonli y tus datos",
@@ -2209,7 +2236,16 @@ const translations: Record<Language, Record<string, string>> = {
     "privacy.rights.li4": "retrait du consentement avec effet pour l’avenir (art. 7, par. 3 RGPD)",
     "privacy.rights.li5": "réclamation auprès d’une autorité de contrôle (en Autriche : Datenschutzbehörde, Barichgasse 40–42, 1030 Vienne, www.dsb.gv.at)",
 
-    "privacy.changes.title": "14. Modifications de cette politique de confidentialité",
+    "privacy.usage.title": "14. Analyse de l’utilisation de l’app",
+    "privacy.usage.data": "Quelles données nous traitons. Pour exploiter et améliorer Moonli de façon stable, nous enregistrons sur notre serveur la date de dernière activité d’un compte, la fréquence d’ouverture de l’app et les zones de l’app utilisées. Le retour dans l’app après plus de dix minutes de pause compte comme une « ouverture ». Pour l’attribution, nous utilisons le prénom que tu as indiqué dans ton profil.",
+    "privacy.usage.purpose": "Finalité. Exploitation et recherche d’erreurs (p. ex. l’app est-elle accessible aux utilisateurs actifs), amélioration des fonctionnalités et vue d’ensemble de l’utilisation. Nous n’utilisons pas ces données à des fins publicitaires et ne les transmettons pas à des fins publicitaires.",
+    "privacy.usage.legal": "Base juridique. Notre intérêt légitime à l’exploitation sécurisée et au développement de l’app (art. 6, § 1, point f) du RGPD).",
+    "privacy.usage.access": "Qui a accès. Uniquement l’exploitant, via un accès protégé.",
+    "privacy.usage.retention": "Durée de conservation. Les ouvertures individuelles sont supprimées automatiquement après 90 jours. Les autres données d’utilisation sont supprimées lorsque tu supprimes ton compte.",
+    "privacy.usage.rights": "Tes droits. Tu peux demander l’accès, la rectification et l’effacement, et t’opposer au traitement pour des raisons tenant à ta situation particulière (art. 15 à 21 du RGPD). Écris-nous pour cela à l’adresse de contact indiquée dans cette politique. Tu peux également introduire une réclamation auprès de l’autorité de protection des données compétente.",
+    "privacy.usage.device": "Aucun accès à ton appareil. Le comptage s’effectue uniquement sur notre serveur, à partir des requêtes que l’app envoie de toute façon pour fonctionner. Aucune donnée supplémentaire n’est stockée ni lue sur ton appareil à cette fin.",
+
+    "privacy.changes.title": "15. Modifications de cette politique de confidentialité",
     "privacy.changes.text1": "Nous pouvons mettre à jour cette politique de confidentialité si la législation, les services, les traitements ou les conditions techniques évoluent. Nous t’informerons des changements importants de manière appropriée. La version en vigueur est toujours disponible sur moonli.net/privacy/.",
 
     "dataDeletion.title": "Suppression de ton compte Moonli et de tes données",
@@ -2791,7 +2827,16 @@ const translations: Record<Language, Record<string, string>> = {
     "privacy.rights.li4": "отзыв согласия с действием на будущее (ст. 7 (3) GDPR)",
     "privacy.rights.li5": "жалоба в надзорный орган по защите данных (в Австрии: Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, www.dsb.gv.at)",
 
-    "privacy.changes.title": "14. Изменения этой политики конфиденциальности",
+    "privacy.usage.title": "14. Анализ использования приложения",
+    "privacy.usage.data": "Какие данные мы обрабатываем. Чтобы стабильно поддерживать и улучшать Moonli, мы фиксируем на нашем сервере, когда аккаунт был активен в последний раз, как часто открывалось приложение и какие разделы приложения используются. «Открытием» считается возвращение в приложение после паузы более десяти минут. Для сопоставления мы используем имя, которое ты указал(а) в своём профиле.",
+    "privacy.usage.purpose": "Для чего. Эксплуатация и поиск ошибок (например, доступно ли приложение активным пользователям), улучшение функций и обзор использования. Мы не используем эти данные для рекламы и не передаём их в рекламных целях.",
+    "privacy.usage.legal": "Правовое основание. Наш законный интерес в безопасной работе и развитии приложения (ст. 6 абз. 1 лит. f GDPR).",
+    "privacy.usage.access": "Кто имеет доступ. Исключительно оператор, через защищённый доступ.",
+    "privacy.usage.retention": "Срок хранения. Отдельные открытия автоматически удаляются через 90 дней. Остальные данные об использовании удаляются, когда ты удаляешь аккаунт.",
+    "privacy.usage.rights": "Твои права. Ты можешь требовать доступ, исправление и удаление, а также возразить против обработки по причинам, связанным с твоей особой ситуацией (ст. 15–21 GDPR). Для этого напиши нам на контактный адрес, указанный в этой политике. Кроме того, ты можешь подать жалобу в компетентный орган по защите данных.",
+    "privacy.usage.device": "Нет доступа к твоему устройству. Подсчёт ведётся только на нашем сервере по запросам, которые приложение и так отправляет для своей работы. Для этого на твоём устройстве не сохраняются и не считываются дополнительные данные.",
+
+    "privacy.changes.title": "15. Изменения этой политики конфиденциальности",
     "privacy.changes.text1": "Мы можем обновлять эту политику конфиденциальности при изменении законодательства, сервисов, процессов обработки или технических условий. О существенных изменениях мы сообщим надлежащим образом. Актуальная версия всегда доступна на moonli.net/privacy/.",
     "dataDeletion.title": "Удаление учётной записи Moonli и твоих данных",
     "dataDeletion.intro": "Ты можешь в любой момент запросить удаление своей учётной записи и всех связанных с ней персональных данных.",
