@@ -13,7 +13,7 @@ const storeClass =
   "inline-flex h-12 items-center justify-center gap-2 rounded-full px-5 text-[15px] font-extrabold transition-transform active:scale-[0.98]";
 
 const LandingSurface = () => {
-  const { language, t } = useLanguage();
+  const { language, contentLanguage, t } = useLanguage();
   const { theme } = useTheme();
   const copy = pageCopy(language);
   const isDark = theme === "dark";
@@ -141,7 +141,7 @@ const LandingSurface = () => {
         <div className="mx-auto flex max-w-[1280px] flex-col gap-4 px-5 text-sm text-foreground/60 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <p>© {new Date().getFullYear()} Moonli · Wien</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <a href={guidesIndexPath(language)} className="hover:text-foreground">{t("nav.guides")}</a>
+            <a href={guidesIndexPath(contentLanguage)} className="hover:text-foreground">{t("nav.guides")}</a>
             <a href="/privacy/" className="hover:text-foreground">{t("footer.privacy")}</a>
             <a href="/terms/" className="hover:text-foreground">{t("footer.terms")}</a>
             <a href="/imprint/" className="hover:text-foreground">{t("footer.imprint")}</a>

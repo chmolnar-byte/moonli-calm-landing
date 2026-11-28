@@ -65,6 +65,28 @@ const copy: Record<Language, Copy> = {
       { when: "Когда всего слишком много", text: "Две минуты дыхательных упражнений или быстрый чек энергии. Маме и папе тоже нужна разгрузка.", feature: "Пространство для родителей", premium: true },
     ],
   },
+  pl: {
+    heading: "Stworzone na takie chwile.",
+    moments: [
+      { when: "4:30 rano", text: "Kiedy było ostatnie karmienie? Partner już je wpisał. Ty tylko zaglądasz.", feature: "Zespół rodziców", premium: true },
+      { when: "Nocna butelka", text: "Czyja kolej? Koło Honoru decyduje sprawiedliwie. Komplement po wszystkim robi dobrze.", feature: "Koło Honoru", premium: true },
+      { when: "Przed drzemką", text: "Czy dziecko jest już zmęczone? Moonli uczy się z każdej drzemki i pokazuje, kiedy okno się zamyka.", feature: "Okno czuwania", premium: true },
+      { when: "Przed wizytą u lekarza", text: "Termin w kalendarzu, wzrost i przebieg gorączki pod ręką. Żadnego szukania notatek w poczekalni.", feature: "Kalendarz i tracking", premium: true },
+      { when: "Dobranoc", text: "Spokojna bajka, kołysanka, przygaszone światło. Wieczorny rytuał w jednej aplikacji.", feature: "Bajki i piosenki", premium: false },
+      { when: "Kiedy wszystkiego jest za dużo", text: "Dwie minuty ćwiczenia oddechowego albo szybkie sprawdzenie energii. Mama i tata też zasługują na ulgę.", feature: "Strefa rodzica", premium: true },
+    ],
+  },
+  tr: {
+    heading: "Böyle anlar için yapıldı.",
+    moments: [
+      { when: "Sabah 4:30", text: "Son emzirme ne zamandı? Partnerin zaten kaydetti. Sen sadece bakıyorsun.", feature: "Ebeveyn ekibi", premium: true },
+      { when: "Gece biberonu", text: "Sıra kimde? Onur Çarkı adil karar verir. Sonrasında bir iltifat iyi gelir.", feature: "Onur Çarkı", premium: true },
+      { when: "Şekerlemeden önce", text: "Bebeğim yoruldu mu? Moonli her şekerlemeden öğrenir ve pencerenin ne zaman kapandığını gösterir.", feature: "Uyanıklık penceresi", premium: true },
+      { when: "Doktor randevusundan önce", text: "Randevu takvimde, büyüme ve ateş geçmişi elinin altında. Bekleme odasında not aramak yok.", feature: "Takvim ve takip", premium: true },
+      { when: "İyi geceler", text: "Sakin bir hikâye, bir ninni, kısılmış ışık. Uyku ritüeli tek bir uygulamada.", feature: "Hikâyeler ve şarkılar", premium: false },
+      { when: "Her şey fazla geldiğinde", text: "İki dakikalık nefes egzersizi ya da hızlı bir enerji kontrolü. Anne ve baba da rahatlamayı hak ediyor.", feature: "Ebeveyn alanı", premium: true },
+    ],
+  },
 };
 
 const Testimonials = () => {

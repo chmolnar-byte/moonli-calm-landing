@@ -135,6 +135,52 @@ const copy: Record<Language, Copy> = {
       bullets: ["Реальное время на обоих телефонах", "Справедливо делить заботу"],
     },
   },
+  pl: {
+    wake: {
+      scene: { title: "Okna czuwania według wieku", sub: "Wartości orientacyjne, miesiąc po miesiącu", weeks: "tyg.", months: "mies.", minutes: "minut czuwania", regression: "Regres 4. miesiąca", regressionNote: "Sen się zmienia. To całkiem normalne." },
+      kicker: "Okna czuwania",
+      paragraphs: [
+        "Moonli pokazuje, jak długo dziecko w danym wieku zwykle wytrzymuje bez snu, aby kolejna drzemka nie zaskoczyła Cię.",
+        "Około 4. miesiąca sen często staje się niespokojny. To znany regres 4. miesiąca: nie Twoja wina, tylko etap rozwoju. Moonli sprawia, że wzorzec staje się widoczny, więc nie musisz zgadywać.",
+      ],
+      bullets: ["Wartości orientacyjne od 0 do 12 miesięcy", "Wzorce zamiast zgadywania"],
+    },
+    overview: {
+      scene: { title: "Wszystko na jednym ekranie", sub: "Trzy rzeczy, jedno dotknięcie na wpis", more: "…i znacznie więcej", chips: ["Wzrost", "Ząbkowanie", "Choroba", "Laktator", "Rozszerzanie diety", "Witaminy", "Aktywności", "BLW", "Przepisy"], sleep: "Sen", sleepUnit: "dziś", food: "Karmienie", foodUnit: "karmień", diapers: "Pieluchy", diapersUnit: "zmienionych" },
+      kicker: "Tracking",
+      paragraphs: ["Zapisuj sen, karmienie i pieluchy jednym dotknięciem. Dzień staje się obrazem, który możesz obejrzeć wieczorem, zamiast pięciu list w głowie."],
+      bullets: ["Sen: noc i drzemki", "Karmienie: pierś, butelka, posiłki stałe", "Pieluchy: każda zmiana się liczy"],
+    },
+    sync: {
+      scene: { title: "Płacisz raz", sub: "Mama i tata trackują jednocześnie", parent1: "Mama", parent2: "Tata", evt1: "Sen rozpoczęty", evt2: "Pielucha zmieniona" },
+      kicker: "Zespół rodziców",
+      paragraphs: ["Za Premium płacisz raz. Mama i tata trackują każde na swoim telefonie, w czasie rzeczywistym, bez pytania o 22:00, kiedy było ostatnie karmienie."],
+      bullets: ["Czas rzeczywisty na obu telefonach", "Sprawiedliwy podział opieki"],
+    },
+  },
+  tr: {
+    wake: {
+      scene: { title: "Yaşa göre uyanıklık pencereleri", sub: "Yaklaşık değerler, ay ay", weeks: "hf.", months: "ay", minutes: "dakika uyanık", regression: "4. ay gerilemesi", regressionNote: "Uyku değişiyor. Tamamen normal." },
+      kicker: "Uyanıklık pencereleri",
+      paragraphs: [
+        "Moonli, bu yaştaki bir bebeğin genellikle ne kadar uyanık kalabildiğini gösterir; böylece bir sonraki şekerleme seni hazırlıksız yakalamaz.",
+        "4. ay civarında uyku sık sık huzursuzlaşır. Bu bilinen 4. ay gerilemesidir: senin hatan değil, sadece bir gelişim adımı. Moonli örüntüyü görünür kılar, böylece tahmin etmek zorunda kalmazsın.",
+      ],
+      bullets: ["0–12 ay için yaklaşık değerler", "Tahmin yerine örüntüler"],
+    },
+    overview: {
+      scene: { title: "Her şey tek bakışta", sub: "Üç şey, kayıt başına tek dokunuş", more: "…ve çok daha fazlası", chips: ["Büyüme", "Diş çıkarma", "Hastalık", "Süt pompası", "Ek gıda", "Vitaminler", "Aktiviteler", "BLW", "Tarifler"], sleep: "Uyku", sleepUnit: "bugün", food: "Beslenme", foodUnit: "öğün", diapers: "Bezler", diapersUnit: "değiştirildi" },
+      kicker: "Takip",
+      paragraphs: ["Uyku, beslenme ve bezi tek dokunuşla kaydet. Gün, kafandaki beş liste yerine akşam bakabileceğin bir resme dönüşür."],
+      bullets: ["Uyku: gece ve şekerlemeler", "Beslenme: göğüs, biberon, ek gıda", "Bezler: her değişim önemli"],
+    },
+    sync: {
+      scene: { title: "Bir kez öde", sub: "Anne ve baba aynı anda takip eder", parent1: "Anne", parent2: "Baba", evt1: "Uyku başladı", evt2: "Bez değiştirildi" },
+      kicker: "Ebeveyn ekibi",
+      paragraphs: ["Premium için bir kez ödersin. Anne ve baba her biri kendi telefonunda, gerçek zamanlı takip eder; akşam 10'da „son emzirme ne zamandı?“ diye sormaya gerek kalmaz."],
+      bullets: ["İki telefonda gerçek zamanlı", "Bakım işini adil paylaş"],
+    },
+  },
 };
 
 const ScenePlayer = ({ component, inputProps, label }: { component: ComponentType<any>; inputProps: object; label: string }) => {

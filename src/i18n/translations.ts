@@ -1,4 +1,10 @@
-export type Language = "de" | "en" | "es" | "fr" | "ru";
+import legalPl from "./legalPl";
+import legalTr from "./legalTr";
+import uiPl from "./uiPl";
+import uiTr from "./uiTr";
+
+export type Language = "de" | "en" | "es" | "fr" | "ru" | "pl" | "tr";
+
 
 export const languageLabels: Record<Language, string> = {
   de: "Deutsch",
@@ -6,6 +12,8 @@ export const languageLabels: Record<Language, string> = {
   es: "Español",
   fr: "Français",
   ru: "Русский",
+  pl: "Polski",
+  tr: "Türkçe",
 };
 
 export const languageFlags: Record<Language, string> = {
@@ -14,6 +22,8 @@ export const languageFlags: Record<Language, string> = {
   es: "🇪🇸",
   fr: "🇫🇷",
   ru: "🇷🇺",
+  pl: "🇵🇱",
+  tr: "🇹🇷",
 };
 
 const translations: Record<Language, Record<string, string>> = {
@@ -2969,6 +2979,8 @@ const translations: Record<Language, Record<string, string>> = {
     "footer.contact": "Контакт",
     "nav.comingSoon": "Coming Soon",
   },
+  pl: { ...uiPl, ...legalPl },
+  tr: { ...uiTr, ...legalTr },
 };
 
 export default translations;

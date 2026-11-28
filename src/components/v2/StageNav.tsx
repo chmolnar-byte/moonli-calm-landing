@@ -10,7 +10,7 @@ import { scrollToSection, sectionHashPath } from "@/lib/scrollToSection";
 import { useTheme } from "@/theme/ThemeContext";
 import { trackEvent } from "@/lib/analytics";
 
-const languages: Language[] = ["de", "en", "es", "fr", "ru"];
+const languages: Language[] = ["de", "en", "es", "fr", "ru", "pl", "tr"];
 
 const StageNav = () => {
   const { language, setLanguage, t } = useLanguage();

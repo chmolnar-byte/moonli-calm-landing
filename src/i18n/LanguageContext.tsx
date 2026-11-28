@@ -1,10 +1,19 @@
 import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react";
 import translations, { type Language } from "./translations";
 
-const LANGUAGES: Language[] = ["de", "en", "es", "fr", "ru"];
+/** Sprachen mit vollständigen Inhalten (Startseite, Ratgeber). */
+export type ContentLanguage = Exclude<Language, "pl" | "tr">;
+
+/** Für Seiten ohne pl/tr-Inhalte: Englisch als Ausweichsprache. */
+export const toContentLanguage = (lang: Language): ContentLanguage =>
+  lang === "pl" || lang === "tr" ? "en" : lang;
+
+const LANGUAGES: Language[] = ["de", "en", "es", "fr", "ru", "pl", "tr"];
 
 interface LanguageContextType {
   language: Language;
+  /** Wie `language`, aber nur Sprachen mit vollständigen Inhalten (pl/tr → en). */
+  contentLanguage: ContentLanguage;
   setLanguage: (lang: Language) => void;
   needsLanguageChoice: boolean;
   confirmLanguageChoice: (lang: Language) => void;
@@ -30,6 +39,8 @@ export const detectBrowserLanguage = (): Language => {
   if (code.startsWith("es")) return "es";
   if (code.startsWith("fr")) return "fr";
   if (code.startsWith("ru")) return "ru";
+  if (code.startsWith("pl")) return "pl";
+  if (code.startsWith("tr")) return "tr";
   return "en";
 };
 
@@ -62,6 +73,7 @@ const createTranslator = (language: Language) => (key: string) =>
 
 const defaultContext: LanguageContextType = {
   language: "de",
+  contentLanguage: "de",
   setLanguage: () => {},
   needsLanguageChoice: false,
   confirmLanguageChoice: () => {},
@@ -115,7 +127,7 @@ export const LanguageProvider = ({
 
   return (
     <LanguageContext.Provider
-      value={{ language, setLanguage, needsLanguageChoice, confirmLanguageChoice, t }}
+      value={{ language, contentLanguage: toContentLanguage(language), setLanguage, needsLanguageChoice, confirmLanguageChoice, t }}
     >
       {children}
     </LanguageContext.Provider>

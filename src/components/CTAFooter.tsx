@@ -28,7 +28,7 @@ const wakeWindowUrl = assetUrl(shotWakeWindow);
 const blwUrl = assetUrl(shotBlw);
 
 const CTAFooter = () => {
-  const { language, t } = useLanguage();
+  const { language, contentLanguage, t } = useLanguage();
 
   return (
     <footer>
@@ -109,18 +109,18 @@ const CTAFooter = () => {
           <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted-foreground">
             {FOOTER_TOPICS.map((topic) => (
               <li key={topic}>
-                <a href={topicPath(language, topic)} className="hover:text-foreground transition-colors">
-                  {TOPIC_ANCHOR[topic][language]}
+                <a href={topicPath(contentLanguage, topic)} className="hover:text-foreground transition-colors">
+                  {TOPIC_ANCHOR[topic][contentLanguage]}
                 </a>
               </li>
             ))}
             <li>
-              <a href={featuresPath(language)} className="hover:text-foreground transition-colors">
+              <a href={featuresPath(contentLanguage)} className="hover:text-foreground transition-colors">
                 {t("nav.features")}
               </a>
             </li>
             <li>
-              <a href={guidesIndexPath(language)} className="hover:text-foreground transition-colors">
+              <a href={guidesIndexPath(contentLanguage)} className="hover:text-foreground transition-colors">
                 {t("nav.guides")} →
               </a>
             </li>
@@ -140,7 +140,7 @@ const CTAFooter = () => {
               <span>© {new Date().getFullYear()}</span>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-sm text-muted-foreground sm:justify-end">
-              <a href={guidesIndexPath(language)} className="hover:text-foreground transition-colors whitespace-nowrap">{t("nav.guides")}</a>
+              <a href={guidesIndexPath(contentLanguage)} className="hover:text-foreground transition-colors whitespace-nowrap">{t("nav.guides")}</a>
               <a href="/cookies/" className="hover:text-foreground transition-colors whitespace-nowrap">{t("footer.cookies")}</a>
               <button
                 type="button"

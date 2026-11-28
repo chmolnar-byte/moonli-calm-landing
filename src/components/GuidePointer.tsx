@@ -7,8 +7,8 @@ type GuidePointerProps = {
 };
 
 const GuidePointer = ({ topic, grouped = false }: GuidePointerProps) => {
-  const { language } = useLanguage();
-  const link = pointerFor(language, topic);
+  const { contentLanguage } = useLanguage();
+  const link = pointerFor(contentLanguage, topic);
 
   return (
     <a

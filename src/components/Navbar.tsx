@@ -22,14 +22,14 @@ const tabClassName =
 const mobileTabClassName =
   "flex-1 px-1 py-2 rounded-full text-[13px] font-semibold text-foreground/65 hover:text-foreground hover:bg-foreground/5 transition-colors duration-200 text-center pointer-events-auto";
 
-const languages: Language[] = ["de", "en", "es", "fr", "ru"];
+const languages: Language[] = ["de", "en", "es", "fr", "ru", "pl", "tr"];
 
 type NavbarProps = {
   languageHrefs?: Partial<Record<Language, string>>;
 };
 
 const Navbar = ({ languageHrefs }: NavbarProps) => {
-  const { language, setLanguage, t } = useLanguage();
+  const { language, contentLanguage, setLanguage, t } = useLanguage();
   const { theme, toggleTheme } = useTheme();
   const [open, setOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -102,7 +102,7 @@ const Navbar = ({ languageHrefs }: NavbarProps) => {
 
         <div className="hidden items-center justify-center gap-1 lg:flex">
           {NAV_TABS.map((tab) => renderNavTab(tab, tabClassName))}
-          <a href={guidesIndexPath(language)} className={tabClassName}>
+          <a href={guidesIndexPath(contentLanguage)} className={tabClassName}>
             {t("nav.guides")}
           </a>
         </div>
@@ -186,7 +186,7 @@ const Navbar = ({ languageHrefs }: NavbarProps) => {
 
       <div className="relative z-30 flex items-center justify-center gap-1 border-t border-border px-3 py-1.5 lg:hidden">
         {NAV_TABS.map((tab) => renderNavTab(tab, mobileTabClassName))}
-        <a href={guidesIndexPath(language)} className={mobileTabClassName}>
+        <a href={guidesIndexPath(contentLanguage)} className={mobileTabClassName}>
           {t("nav.guides")}
         </a>
       </div>

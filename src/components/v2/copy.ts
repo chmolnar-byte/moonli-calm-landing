@@ -270,6 +270,6 @@ const ru: PageCopy = {
   priceTitle: "Два режима. Один ясный выбор.",
 };
 
-const pages: Record<Language, PageCopy> = { de, en, es, fr, ru };
+const pages: Partial<Record<Language, PageCopy>> = { de, en, es, fr, ru };
 
-export const pageCopy = (language: Language): PageCopy => pages[language] ?? de;
+export const pageCopy = (language: Language): PageCopy => pages[language] ?? en;
