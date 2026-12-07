@@ -3,10 +3,10 @@ topic: sleep-regression
 lang: de
 urlSlug: schlafregression-baby
 title: "Schlafregression beim Baby: Phasen, Dauer, was hilft"
-seoTitle: "Schlafregression Baby: Phasen & Tipps | Moonli"
-description: "Schlafregression erklärt: typische Monate, Anzeichen, wie lange sie dauert – und was du tun kannst, ohne den Abend zu verlängern."
+seoTitle: "Schlafregression Baby: 4, 8, 12 & 18 Monate | Moonli"
+description: "Schlafregression beim Baby erklärt: die Phasen mit 4, 8, 12 und 18 Monaten, typische Anzeichen, wie lange sie dauert (oft 2–6 Wochen) und was hilft."
 pubDate: 2026-11-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-07
 draft: false
 related:
   - sleep-regression-4-months
@@ -26,6 +26,14 @@ sources:
   - name: WHO – Early childhood development
     url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
+  - q: "Wie lange dauert die Schlafregression mit 8 Monaten?"
+    a: "Viele Familien berichten von etwa zwei bis sechs Wochen. Um den achten Monat kommen oft Krabbeln, Fremdeln und manchmal Zähne zusammen. Dann fühlt sich die Phase länger an, auch wenn jede Nacht für sich wieder ruhiger wird."
+  - q: "Was ist die Schlafregression mit 12 Monaten?"
+    a: "Eine unruhigere Phase rund um den ersten Geburtstag, oft mit Laufenlernen, ersten Worten und einem Wechsel bei den Tagschläfchen. Nachts zeigt sie sich als häufigeres Wachwerden. Meist hilft ein kleines, gleichbleibendes Ritual."
+  - q: "Gibt es eine Schlafregression mit 18 Monaten?"
+    a: "Viele Eltern berichten davon. Auslöser sind oft Wille, Trennungsangst, Zähne und ein Schläfchen weniger. Ein kurzes, festes Ritual und dieselbe Reihenfolge helfen mehr als Diskussionen um Mitternacht."
+  - q: "Was hilft bei der Schlafregression mit 8 Monaten?"
+    a: "Kürze das Ritual, statt es zu verlängern, und prüfe das Wachfenster vor dem Schlafen. Üben darf das Baby tagsüber Drehen, Krabbeln und Hochziehen, damit es nachts weniger davon mitnimmt."
   - q: "Was ist eine Schlafregression?"
     a: "Eine Phase, in der ein Baby, das schon besser geschlafen hat, plötzlich wieder öfter wach wird, kürzer döst oder schwerer einschläft. Oft fällt sie mit Entwicklungsschüben zusammen. Es ist kein Beweis, dass ihr etwas „falsch“ gemacht habt."
   - q: "Wann kommen Schlafregressionen?"
@@ -52,21 +60,43 @@ Wissenschaftlich ist vor allem die Veränderung um den vierten Monat gut beschri
 
 ## Typische Monate im Überblick
 
+<div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
+  <p class="mb-4 text-sm font-semibold text-foreground">Schlafregression im Überblick</p>
+  <dl class="grid gap-3 sm:grid-cols-2">
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Rund 4 Monate</dt>
+      <dd class="mt-1 text-sm text-foreground">Schlafaufbau ändert sich, oft die erste große Welle. Dauer: meist 2–6 Wochen.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Rund 8–10 Monate</dt>
+      <dd class="mt-1 text-sm text-foreground">Krabbeln, Fremdeln, oft Zähne. Dauer: meist 2–6 Wochen.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Rund 12 Monate</dt>
+      <dd class="mt-1 text-sm text-foreground">Laufen lernen, erste Worte, Schläfchen wechseln. Dauer: oft 2–4 Wochen.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Rund 18 Monate</dt>
+      <dd class="mt-1 text-sm text-foreground">Wille, Trennungsangst, Zähne. Dauer: oft 2–6 Wochen.</dd>
+    </div>
+  </dl>
+</div>
+
 ### Rund 4 Monate
 
 Oft die erste große Welle. Mehr dazu in der [4-Monats-Schlafregression](/de/ratgeber/schlafregression-4-monate/). Kurz: Der Schlafaufbau ändert sich, viele Babys brauchen klarere Übergänge und kürzere Wachfenster als die Woche davor.
 
-### Rund 8 bis 10 Monate
+### Rund 8 bis 10 Monate: Schlafregression mit 8 Monaten
 
-Trennung, Bewegung, manchmal Beikost und Zähne gleichzeitig. Abende, die schon gut liefen, werden wieder laut. Kürzt die Routine eher, statt sie zu verlängern. Drei vertraute Schritte tragen mehr als ein neues Programm.
+Trennung, Bewegung, manchmal Beikost und Zähne gleichzeitig. Viele Babys üben Krabbeln, Hochziehen und Fremdeln, und das läuft nachts weiter. Die Phase dauert häufig zwei bis sechs Wochen. Abende, die schon gut liefen, werden wieder laut. Kürzt die Routine eher, statt sie zu verlängern. Drei vertraute Schritte tragen mehr als ein neues Programm.
 
-### Rund 12 Monate
+### Rund 12 Monate: Schlafregression mit 12 Monaten
 
 Laufenlernen, Worte, ein Mittagsschlaf weniger – der Tag wird voller. Nachts merkt man das oft als häufigeres Wachwerden. Die [Abendroutine](/de/ratgeber/babyschlaf-routinen/) darf klein bleiben. Der [Blick aufs Wachfenster](/de/ratgeber/wachfenster-baby/) vor dem Ritual verhindert, dass Übermüdung als „Regression“ missverstanden wird.
 
-### Rund 18 Monate
+### Rund 18 Monate: Schlafregression mit 18 Monaten
 
-Wille, Nähe, Träume. Manche Kinder testen Grenzen, andere brauchen nur mehr Beruhigung. Ein festes, kurzes Ritual und dieselbe Reihenfolge helfen mehr als Diskussionen um Mitternacht.
+Wille, Nähe, Träume. Dazu kommen oft Zähne, ein Schläfchen weniger und die erste echte Trennungsangst. Manche Kinder testen Grenzen, andere brauchen nur mehr Beruhigung. Ein festes, kurzes Ritual und dieselbe Reihenfolge helfen mehr als Diskussionen um Mitternacht.
 
 Nicht jedes Baby trifft jede Phase. Manche Familien merken nur die Vierer, andere eher die Achter. Wenn die Tabelle nicht passt, ist das kein Fehler – es ist euer Kind.
 

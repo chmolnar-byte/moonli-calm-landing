@@ -2,11 +2,11 @@
 topic: sleep-regression-4-months
 lang: en
 urlSlug: 4-month-sleep-regression
-title: "4-month sleep regression: signs, duration, tips"
-seoTitle: "4-Month Sleep Regression: What Helps | Moonli"
-description: "4-month sleep regression: typical signs, how long it lasts and what you can do – without stretching the evening. With a look at wake windows and routine."
+title: "4-month sleep regression: duration, signs, tips"
+seoTitle: "4-Month Sleep Regression: How Long & Tips | Moonli"
+description: "4-month sleep regression: when it starts, how long it lasts (often 2–6 weeks), typical signs and tips for the night – without stretching the evening."
 pubDate: 2026-11-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-07
 draft: false
 related:
   - sleep-regression
@@ -26,6 +26,12 @@ sources:
   - name: WHO – Early childhood development
     url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
+  - q: "What helps with the 4-month sleep regression at night?"
+    a: "Keep the night small and the same: dark, quiet, the same short sequence. During the day, check the wake window earlier, because overtiredness makes nights louder. A new method on the first restless evening often makes the night longer."
+  - q: "Can you prevent the 4-month sleep regression?"
+    a: "Not reliably, because it is tied to how sleep matures. You can soften it with a short, steady ritual, a safe sleep space and a look at the wake window before the evening escalates."
+  - q: "How much do 4-month-olds sleep?"
+    a: "As a rough guide, around 12 to 16 hours over 24 hours including naps. That is a frame, not a target. How the day is split shows in the wake windows by age."
   - q: "When does the 4-month sleep regression start?"
     a: "Often sometime between about three and five months – not to the day. Some babies tip earlier, others later. The age on the calendar is a frame, not an appointment."
   - q: "How long does the 4-month sleep regression last?"
@@ -41,6 +47,28 @@ faq:
 For many families the 4-month sleep regression is the first phase in which baby sleep becomes “different”: more waking, shorter naps, harder to put down – even though the last few weeks had seemed easier. Behind it there is often no mistake in your ritual, but sleep that is becoming more grown-up: lighter and deeper parts, more transitions at which your baby notices that they are lying alone in the cot.
 
 You do not need new training on the first restless evening. What holds: a safe sleep space, a small [evening routine](/en/guides/baby-sleep-routine/), and a look at the [wake window](/en/guides/baby-wake-windows/) before you add more steps. The American Academy of Pediatrics keeps to back sleeping, a firm surface and no loose bedding. Restlessness does not change these rules.
+
+<div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
+  <p class="mb-4 text-sm font-semibold text-foreground">At a glance</p>
+  <dl class="grid gap-3 sm:grid-cols-2">
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">When</dt>
+      <dd class="mt-1 text-sm text-foreground">often between 3 and 5 months, not to the day</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Duration</dt>
+      <dd class="mt-1 text-sm text-foreground">many families report 2 to 6 weeks</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Typical</dt>
+      <dd class="mt-1 text-sm text-foreground">more night waking, short naps, harder to put down</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Check first</dt>
+      <dd class="mt-1 text-sm text-foreground">wake window, safe sleep space, a short ritual</dd>
+    </div>
+  </dl>
+</div>
 
 ## Why around the fourth month?
 
