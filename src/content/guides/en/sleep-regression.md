@@ -3,10 +3,10 @@ topic: sleep-regression
 lang: en
 urlSlug: baby-sleep-regression
 title: "Baby sleep regression: stages, duration, what helps"
-seoTitle: "Baby Sleep Regression: Stages & Tips | Moonli"
-description: "Sleep regression explained: typical months, signs, how long it lasts – and what you can do without stretching the evening."
+seoTitle: "Baby Sleep Regression: 4, 8, 12 & 18 Months | Moonli"
+description: "Baby sleep regression explained: the phases at 4, 8, 12 and 18 months, typical signs, how long it lasts (often 2–6 weeks) and what helps."
 pubDate: 2026-11-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-08
 draft: false
 related:
   - sleep-regression-4-months
@@ -34,6 +34,14 @@ faq:
     a: "Often one to six weeks. The 4-month phase is the most pronounced for many families because sleep structure changes for good. If breathing difficulty, fever or very little feeding come on top, that belongs with a professional – not in an app chart."
   - q: "Does Moonli help during a sleep regression?"
     a: "You can see when the last sleep was and whether the wake window had already run out before you stretch the evening. Tracking stays free. A story or an even sound can be the last signal – without the phone lying next to your child."
+  - q: "How long does the sleep regression at 8 months last?"
+    a: "Many families report about two to six weeks. Around the eighth month crawling, stranger anxiety and sometimes teeth often come together. The phase then feels longer, even though each night on its own settles again."
+  - q: "What is the sleep regression at 12 months?"
+    a: "A more restless phase around the first birthday, often with learning to walk, first words and a change in daytime naps. At night it shows up as more frequent waking. A small, consistent ritual usually helps."
+  - q: "Is there a sleep regression at 18 months?"
+    a: "Many parents report one. Triggers are often will, separation anxiety, teeth and one nap fewer. A short, fixed ritual in the same order helps more than debates at midnight."
+  - q: "What helps with the sleep regression at 8 months?"
+    a: "Shorten the ritual instead of lengthening it, and check the wake window before sleep. Let your baby practise turning, crawling and pulling up during the day so less of it carries over into the night."
 ---
 
 ## The short answer
@@ -52,13 +60,35 @@ Scientifically, the change around the fourth month is the best described: sleep 
 
 ## Typical months at a glance
 
+<div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
+  <p class="mb-4 text-sm font-semibold text-foreground">Sleep regression at a glance</p>
+  <dl class="grid gap-3 sm:grid-cols-2">
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Around 4 months</dt>
+      <dd class="mt-1 text-sm text-foreground">Sleep structure changes, often the first big wave. Duration: usually 2–6 weeks.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Around 8–10 months</dt>
+      <dd class="mt-1 text-sm text-foreground">Crawling, stranger anxiety, often teeth. Duration: usually 2–6 weeks.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Around 12 months</dt>
+      <dd class="mt-1 text-sm text-foreground">Learning to walk, first words, naps change. Duration: often 2–4 weeks.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Around 18 months</dt>
+      <dd class="mt-1 text-sm text-foreground">Will, separation anxiety, teeth. Duration: often 2–6 weeks.</dd>
+    </div>
+  </dl>
+</div>
+
 ### Around 4 months
 
 Often the first big wave. You can read more in the [4-month sleep regression](/en/guides/4-month-sleep-regression/) guide. In short: the sleep structure changes, and many babies need clearer transitions and shorter wake windows than the week before.
 
 ### Around 8 to 10 months
 
-Separation, movement, sometimes solids and teething all at once. Evenings that were going well get loud again. Shorten the routine rather than lengthening it. Three familiar steps carry more than a new programme.
+Separation, movement, sometimes solids and teething all at once. Many babies practise crawling, pulling up and stranger anxiety, and the practice carries on at night. The phase often lasts two to six weeks. Evenings that were going well get loud again. Shorten the routine rather than lengthening it. Three familiar steps carry more than a new programme.
 
 ### Around 12 months
 
@@ -66,7 +96,7 @@ Learning to walk, first words, one nap fewer – the day gets fuller. At night y
 
 ### Around 18 months
 
-Will, closeness, dreams. Some children test boundaries, others simply need more reassurance. A fixed, short ritual in the same order helps more than debates at midnight.
+Will, closeness, dreams. On top come teeth, one nap fewer and the first real separation anxiety. Some children test boundaries, others simply need more reassurance. A fixed, short ritual in the same order helps more than debates at midnight.
 
 Not every baby hits every phase. Some families only notice the four-month one, others mostly the eight-month one. If the chart does not fit, that is not a mistake – it is your child.
 

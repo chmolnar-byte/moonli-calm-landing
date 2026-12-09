@@ -3,10 +3,10 @@ topic: sleep-regression
 lang: fr
 urlSlug: regression-sommeil-bebe
 title: "Régression du sommeil chez le bébé : phases, durée, ce qui aide"
-seoTitle: "Régression du sommeil bébé : phases et conseils | Moonli"
-description: "La régression du sommeil expliquée : mois typiques, signes, durée – et ce que tu peux faire sans prolonger la soirée."
+seoTitle: "Régression du sommeil bébé : 4, 8, 12 et 18 mois | Moonli"
+description: "Régression du sommeil du bébé expliquée : phases à 4, 8, 12 et 18 mois, signes typiques, durée (souvent 2 à 6 semaines) et ce qui aide."
 pubDate: 2026-11-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-08
 draft: false
 related:
   - sleep-regression-4-months
@@ -34,6 +34,14 @@ faq:
     a: "Souvent entre une et six semaines. La phase des 4 mois est la plus marquée pour beaucoup de familles, car la structure du sommeil change durablement. Si s'y ajoutent une gêne respiratoire, de la fièvre ou très peu de prises alimentaires, cela relève d'un professionnel, pas d'un tableau dans une appli."
   - q: "Moonli aide-t-il pendant une régression du sommeil ?"
     a: "Tu vois quand a eu lieu la dernière sieste et si la fenêtre d'éveil était déjà dépassée avant de prolonger la soirée. Le suivi reste gratuit. Une histoire ou un son régulier peut être le dernier signal, sans que le téléphone soit posé près de l'enfant."
+  - q: "Combien de temps dure la régression du sommeil de 8 mois ?"
+    a: "Beaucoup de familles parlent de deux à six semaines environ. Vers le huitième mois, le quatre pattes, l'angoisse de l'étranger et parfois les dents arrivent souvent ensemble. La phase paraît alors plus longue, même si chaque nuit, prise seule, se calme à nouveau."
+  - q: "Qu'est-ce que la régression du sommeil de 12 mois ?"
+    a: "Une phase plus agitée autour du premier anniversaire, souvent avec l'apprentissage de la marche, les premiers mots et un changement dans les siestes. La nuit, elle se traduit par des réveils plus fréquents. Un petit rituel constant aide en général."
+  - q: "Existe-t-il une régression du sommeil à 18 mois ?"
+    a: "Beaucoup de parents en parlent. Les déclencheurs sont souvent la volonté, l'angoisse de séparation, les dents et une sieste en moins. Un rituel court et fixe, toujours dans le même ordre, aide davantage que les discussions à minuit."
+  - q: "Qu'est-ce qui aide pendant la régression du sommeil de 8 mois ?"
+    a: "Raccourcis le rituel au lieu de l'allonger, et vérifie la fenêtre d'éveil avant le coucher. Laisse ton bébé s'exercer à se retourner, à ramper et à se hisser debout pendant la journée, pour qu'il en emporte moins dans la nuit."
 ---
 
 ## La réponse courte
@@ -52,13 +60,35 @@ Sur le plan scientifique, le changement autour du quatrième mois est le mieux d
 
 ## Les mois typiques en un coup d'œil
 
+<div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
+  <p class="mb-4 text-sm font-semibold text-foreground">La régression du sommeil en un coup d'œil</p>
+  <dl class="grid gap-3 sm:grid-cols-2">
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Vers 4 mois</dt>
+      <dd class="mt-1 text-sm text-foreground">La structure du sommeil change, souvent la première grande vague. Durée : en général 2 à 6 semaines.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Vers 8–10 mois</dt>
+      <dd class="mt-1 text-sm text-foreground">Quatre pattes, angoisse de l'étranger, souvent les dents. Durée : en général 2 à 6 semaines.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Vers 12 mois</dt>
+      <dd class="mt-1 text-sm text-foreground">Apprentissage de la marche, premiers mots, les siestes changent. Durée : souvent 2 à 4 semaines.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Vers 18 mois</dt>
+      <dd class="mt-1 text-sm text-foreground">Volonté, angoisse de séparation, dents. Durée : souvent 2 à 6 semaines.</dd>
+    </div>
+  </dl>
+</div>
+
 ### Vers 4 mois
 
 Souvent la première grande vague. Tu en trouveras plus dans le guide sur la [régression du sommeil de 4 mois](/fr/guides/regression-sommeil-4-mois/). En bref : la structure du sommeil change, et beaucoup de bébés ont besoin de transitions plus claires et de fenêtres d'éveil plus courtes que la semaine précédente.
 
 ### Vers 8 à 10 mois
 
-Séparation, mouvement, parfois diversification et dents en même temps. Des soirées qui se passaient bien redeviennent bruyantes. Raccourcis plutôt la routine au lieu de l'allonger. Trois étapes familières portent davantage qu'un nouveau programme.
+Séparation, mouvement, parfois diversification et dents en même temps. Beaucoup de bébés s'exercent à marcher à quatre pattes, à se hisser debout et à l'angoisse de l'étranger, et l'entraînement continue la nuit. La phase dure souvent de deux à six semaines. Des soirées qui se passaient bien redeviennent bruyantes. Raccourcis plutôt la routine au lieu de l'allonger. Trois étapes familières portent davantage qu'un nouveau programme.
 
 ### Vers 12 mois
 
@@ -66,7 +96,7 @@ Apprentissage de la marche, premiers mots, une sieste en moins : la journée se 
 
 ### Vers 18 mois
 
-Volonté, besoin de proximité, rêves. Certains enfants testent les limites, d'autres ont simplement besoin de plus de réconfort. Un rituel fixe et court, toujours dans le même ordre, aide davantage que les discussions à minuit.
+Volonté, besoin de proximité, rêves. S'y ajoutent souvent les dents, une sieste en moins et la première vraie angoisse de séparation. Certains enfants testent les limites, d'autres ont simplement besoin de plus de réconfort. Un rituel fixe et court, toujours dans le même ordre, aide davantage que les discussions à minuit.
 
 Tous les bébés ne traversent pas toutes les phases. Certaines familles ne remarquent que celle de quatre mois, d'autres surtout celle de huit. Si le tableau ne correspond pas, ce n'est pas une erreur : c'est votre enfant.
 

@@ -3,10 +3,10 @@ topic: sleep-regression
 lang: es
 urlSlug: regresion-sueno-bebe
 title: "Regresión del sueño en bebés: fases, duración y qué ayuda"
-seoTitle: "Regresión del sueño del bebé: fases y consejos | Moonli"
-description: "La regresión del sueño explicada: meses típicos, señales, cuánto dura – y qué puedes hacer sin alargar la tarde-noche."
+seoTitle: "Regresión del sueño del bebé: 4, 8, 12 y 18 meses | Moonli"
+description: "Regresión del sueño del bebé explicada: las fases a los 4, 8, 12 y 18 meses, señales típicas, cuánto dura (a menudo 2–6 semanas) y qué ayuda."
 pubDate: 2026-11-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-08
 draft: false
 related:
   - sleep-regression-4-months
@@ -34,6 +34,14 @@ faq:
     a: "A menudo entre una y seis semanas. La fase de los 4 meses es para muchas familias la más marcada, porque la estructura del sueño cambia de forma duradera. Si además hay dificultad para respirar, fiebre o apenas come, eso es cosa de un profesional, no de una tabla en una app."
   - q: "¿Ayuda Moonli durante una regresión del sueño?"
     a: "Puedes ver cuándo fue la última siesta y si la ventana de vigilia ya se había pasado antes de alargar la tarde-noche. El seguimiento sigue siendo gratuito. Un cuento o un sonido constante pueden ser la última señal, sin que el móvil esté junto al bebé."
+  - q: "¿Cuánto dura la regresión del sueño de los 8 meses?"
+    a: "Muchas familias hablan de unas dos a seis semanas. Hacia el octavo mes coinciden a menudo el gateo, la ansiedad ante extraños y a veces los dientes. Entonces la fase se hace más larga, aunque cada noche por separado vuelva a calmarse."
+  - q: "¿Qué es la regresión del sueño de los 12 meses?"
+    a: "Una fase más inquieta en torno al primer cumpleaños, a menudo con el aprendizaje de la marcha, las primeras palabras y un cambio en las siestas. De noche se nota en más despertares. Suele ayudar un ritual pequeño y constante."
+  - q: "¿Existe una regresión del sueño a los 18 meses?"
+    a: "Muchos padres hablan de ella. Los desencadenantes suelen ser la voluntad, la ansiedad por separación, los dientes y una siesta menos. Un ritual corto y fijo, siempre en el mismo orden, ayuda más que las discusiones a medianoche."
+  - q: "¿Qué ayuda en la regresión del sueño de los 8 meses?"
+    a: "Acorta el ritual en lugar de alargarlo y revisa la ventana de vigilia antes de dormir. Deja que el bebé practique girarse, gatear y ponerse de pie durante el día, para que de noche se lleve menos de todo eso."
 ---
 
 ## La respuesta corta
@@ -52,13 +60,35 @@ Desde el punto de vista científico, el cambio hacia el cuarto mes es el mejor d
 
 ## Meses típicos de un vistazo
 
+<div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
+  <p class="mb-4 text-sm font-semibold text-foreground">Regresión del sueño de un vistazo</p>
+  <dl class="grid gap-3 sm:grid-cols-2">
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Hacia los 4 meses</dt>
+      <dd class="mt-1 text-sm text-foreground">Cambia la estructura del sueño, suele ser la primera gran oleada. Duración: normalmente 2–6 semanas.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Hacia los 8–10 meses</dt>
+      <dd class="mt-1 text-sm text-foreground">Gateo, ansiedad ante extraños, a menudo dientes. Duración: normalmente 2–6 semanas.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Hacia los 12 meses</dt>
+      <dd class="mt-1 text-sm text-foreground">Aprender a caminar, primeras palabras, cambian las siestas. Duración: a menudo 2–4 semanas.</dd>
+    </div>
+    <div class="rounded-2xl bg-muted/60 p-3.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-primary">Hacia los 18 meses</dt>
+      <dd class="mt-1 text-sm text-foreground">Voluntad, ansiedad por separación, dientes. Duración: a menudo 2–6 semanas.</dd>
+    </div>
+  </dl>
+</div>
+
 ### Hacia los 4 meses
 
 Suele ser la primera gran oleada. Encontrarás más en la guía sobre la [regresión del sueño de los 4 meses](/es/guias/regresion-sueno-4-meses/). En resumen: la estructura del sueño cambia, y muchos bebés necesitan transiciones más claras y ventanas de vigilia más cortas que la semana anterior.
 
 ### Hacia los 8 a 10 meses
 
-Separación, movimiento, a veces alimentación complementaria y dientes a la vez. Las noches que iban bien vuelven a ser ruidosas. Acorta la rutina en lugar de alargarla. Tres pasos conocidos sostienen más que un programa nuevo.
+Separación, movimiento, a veces alimentación complementaria y dientes a la vez. Muchos bebés practican el gateo, ponerse de pie y la ansiedad ante extraños, y siguen practicando de noche. La fase suele durar entre dos y seis semanas. Las noches que iban bien vuelven a ser ruidosas. Acorta la rutina en lugar de alargarla. Tres pasos conocidos sostienen más que un programa nuevo.
 
 ### Hacia los 12 meses
 
@@ -66,7 +96,7 @@ Aprender a caminar, primeras palabras, una siesta menos: el día se llena. Por l
 
 ### Hacia los 18 meses
 
-Voluntad, cercanía, sueños. Algunos niños ponen a prueba los límites, otros simplemente necesitan más consuelo. Un ritual fijo y corto, siempre en el mismo orden, ayuda más que las discusiones a medianoche.
+Voluntad, cercanía, sueños. A ello se suman a menudo los dientes, una siesta menos y la primera ansiedad por separación de verdad. Algunos niños ponen a prueba los límites, otros simplemente necesitan más consuelo. Un ritual fijo y corto, siempre en el mismo orden, ayuda más que las discusiones a medianoche.
 
 No todos los bebés pasan por todas las fases. Algunas familias solo notan la de los cuatro meses, otras sobre todo la de los ocho. Si la tabla no encaja, no es un error: es vuestro hijo o hija.
 
