@@ -521,7 +521,193 @@ const ru: OverviewCopy = {
   },
 };
 
-export const OVERVIEW: Record<GuideLang, OverviewCopy> = { de, en, es, fr, ru };
+const pl: OverviewCopy = {
+  seoTitle: "Funkcje snu, karmienia i rozszerzania diety | Moonli",
+  description:
+    "Sen, karmienie, okna aktywności i rozszerzanie diety. Co robi każda funkcja Moonli i co zostaje na stałe bezpłatne.",
+  h1: "Wszystkie funkcje Moonli",
+  intro:
+    "Moonli zbiera dzień z niemowlakiem w jednym miejscu: sen, karmienia, pieluchy, wzrost i dwoje dorosłych, którzy dzielą się opieką. Śledzenie zostaje bezpłatne. Ten przegląd pokazuje, która funkcja odpowiada na które pytanie.",
+  groups: {
+    day: {
+      title: "Sen, jedzenie i wzrost",
+      intro: "Dzień staje się widoczny bez tabelki i bez abonamentu na śledzenie.",
+    },
+    together: {
+      title: "Oboje rodzice, jeden stan",
+      intro: "Co zapisze jedna osoba, widzi druga. Wiedza o fazach rozwoju leży obok, a nie w osobnej karcie.",
+    },
+    calm: {
+      title: "Spokój bez ekranu w rączce",
+      intro: "Dźwięki, bajki i krótkie rytuały, gdy już nic nie pomaga.",
+    },
+    parents: {
+      title: "Dla osoby, która nie śpi",
+      intro: "Aplikacja nie uśpi dziecka. Może sprawić, że noc będzie dla Was cichsza.",
+    },
+  },
+  features: {
+    "sleep-tracking": {
+      title: "Sen",
+      text: "Początek i koniec snu jednym dotknięciem. Wieczorem widzisz, kiedy skończyła się ostatnia drzemka.",
+    },
+    "wake-windows": {
+      title: "Okna aktywności",
+      text: "Orientacja dopasowana do wieku, kiedy dziecko może znów być zmęczone. Wskazówka, nie przepis.",
+    },
+    reminders: {
+      title: "Przypomnienia",
+      text: "Powiadomienie o następnej drzemce, karmieniu lub przewijaniu. Tylko to, co sami włączycie.",
+    },
+    feeding: {
+      title: "Pierś i butelka",
+      text: "Strona, czas lub ilość zapisane od razu, żeby nocy nie trzeba było odtwarzać z pamięci.",
+    },
+    solids: {
+      title: "Rozszerzanie diety",
+      text: "Zapisuj posiłki, układaj talerz BLW z ponad 100 składników i własnych, a przepisy notuj sam i dziel się nimi ze społecznością.",
+    },
+    growth: {
+      title: "Siatki WHO",
+      text: "Waga i długość na siatkach centylowych, obok snu i jedzenia, a nie w osobnej tabeli.",
+    },
+    "quick-buttons": {
+      title: "Szybkie przyciski",
+      text: "Sam decydujesz, co zapisuje jedno dotknięcie. Pasek wyznacza Wasza codzienność, nie szablon.",
+    },
+    "parent-sync": {
+      title: "Parent-Sync",
+      text: "Oboje rodzice widzą ten sam stan w czasie rzeczywistym. Opieka przestaje siedzieć w głowie jednej osoby.",
+    },
+    "info-hub": {
+      title: "Info-Hub",
+      text: "W jakiej fazie jest dziecko, krótko wyjaśnione, zamiast szukania o trzeciej w nocy.",
+    },
+    stories: {
+      title: "Bajki na dobranoc",
+      text: "Krótkie, spokojne historie na zakończenie dnia.",
+    },
+    "white-noise": {
+      title: "Biały szum i dźwięki",
+      text: "Równy dźwięk w jednym miejscu, gdy cisza jest zbyt niespokojna.",
+    },
+    "quality-time": {
+      title: "Telefon na bok",
+      text: "Przypomnienie, by odłożyć telefon, a przegląd dnia i tak zostaje.",
+    },
+    voices: {
+      title: "Głosy babci i dziadka",
+      text: "Nagraj znajomy głos i odtwórz go, gdy tej osoby nie ma w pokoju.",
+    },
+    "dark-mode": {
+      title: "Tryb ciemny",
+      text: "Ciemny ekran na nocne karmienie, żeby światło nie budziło Cię bardziej, niż to konieczne.",
+    },
+    "three-am": {
+      title: "Klub 3:00 w nocy",
+      text: "Rzut oka na to, że inni rodzice też właśnie nie śpią i zapisują.",
+    },
+    wellbeing: {
+      title: "Sprawdzian energii i krótkie ćwiczenia",
+      text: "Krótkie sprawdzenie, jak się czujesz, plus ćwiczenia oddechowe i odprężające. Ulga, a nie terapia.",
+    },
+  },
+};
+
+const tr: OverviewCopy = {
+  seoTitle: "Uyku, emzirme ve ek gıda özellikleri | Moonli",
+  description:
+    "Uyku, emzirme, uyanık kalma süreleri ve ek gıda. Moonli'nin her özelliği ne işe yarar ve hangileri kalıcı olarak ücretsiz kalır.",
+  h1: "Moonli'nin tüm özellikleri",
+  intro:
+    "Moonli bebekli günü tek bir yerde toplar: uyku, öğünler, bez değişimi, büyüme ve bakımı birlikte üstlenen iki yetişkin. Takip ücretsiz kalır. Bu genel bakış hangi özelliğin hangi soruya yanıt verdiğini gösterir.",
+  groups: {
+    day: {
+      title: "Uyku, yemek ve büyüme",
+      intro: "Gün, tablo tutmadan ve takip için abonelik ödemeden görünür hâle gelir.",
+    },
+    together: {
+      title: "İki ebeveyn, tek kayıt",
+      intro: "Birinin girdiğini diğeri görür. Dönem bilgileri ayrı bir sekmede değil, hemen yanında durur.",
+    },
+    calm: {
+      title: "Elde ekran olmadan sakinlik",
+      intro: "Başka hiçbir şey işe yaramadığında sesler, masallar ve kısa ritüeller.",
+    },
+    parents: {
+      title: "Uyanık olan yetişkin için",
+      intro: "Uygulama bebeği uyutamaz. Ama geceyi sizin için daha sessiz hâle getirebilir.",
+    },
+  },
+  features: {
+    "sleep-tracking": {
+      title: "Uyku",
+      text: "Uykunun başlangıcı ve sonu tek dokunuşla. Akşam son şekerlemenin ne zaman bittiğini görürsünüz.",
+    },
+    "wake-windows": {
+      title: "Uyanık kalma süreleri",
+      text: "Bebeğin ne zaman yeniden yorulabileceğine dair yaşa uygun bir yön. Bir kural değil, bir ölçü.",
+    },
+    reminders: {
+      title: "Hatırlatıcılar",
+      text: "Bir sonraki şekerleme, emzirme ya da bez değişimi için bildirim. Yalnızca açtıklarınız.",
+    },
+    feeding: {
+      title: "Emzirme ve biberon",
+      text: "Taraf, süre ya da miktar kaydedilir; böylece gece hafızadan yeniden kurulmak zorunda kalmaz.",
+    },
+    solids: {
+      title: "Ek gıda",
+      text: "Öğünleri kaydedin, 100'den fazla besin ve kendi eklediklerinizle BLW tabağını doldurun, tarifleri kendiniz yazıp toplulukla paylaşın.",
+    },
+    growth: {
+      title: "WHO eğrileri",
+      text: "Kilo ve boy persentil eğrilerinde, ayrı bir tabloda değil uyku ve beslenmenin yanında.",
+    },
+    "quick-buttons": {
+      title: "Hızlı düğmeler",
+      text: "Tek dokunuşun neyi kaydedeceğine siz karar verirsiniz. Çubuğu bir şablon değil, günlük hayatınız belirler.",
+    },
+    "parent-sync": {
+      title: "Parent-Sync",
+      text: "İki ebeveyn aynı kaydı anında görür. Bakım emeği tek kişinin kafasında kalmaktan çıkar.",
+    },
+    "info-hub": {
+      title: "Info-Hub",
+      text: "Bebeğin hangi dönemde olduğu, gece üçte arama yapmak yerine kısaca açıklanır.",
+    },
+    stories: {
+      title: "Uyku masalları",
+      text: "Günü kapatmak için kısa, uyaranı az hikâyeler.",
+    },
+    "white-noise": {
+      title: "Beyaz gürültü ve sesler",
+      text: "Sessizlik fazla huzursuz geldiğinde tek yerde düzenli bir ses.",
+    },
+    "quality-time": {
+      title: "Telefon bir kenara",
+      text: "Telefonu bırakmanız için bir hatırlatma; günün kaydı yine de korunur.",
+    },
+    voices: {
+      title: "Anneanne ve dedenin sesleri",
+      text: "Tanıdık bir sesi kaydedin ve o kişi odada olmadığında çalın.",
+    },
+    "dark-mode": {
+      title: "Karanlık mod",
+      text: "Gece beslenmeleri için karanlık bir ekran; ışık sizi gereğinden fazla uyandırmasın.",
+    },
+    "three-am": {
+      title: "Gece 3 kulübü",
+      text: "Diğer ebeveynlerin de şu anda uyanık olduğunu ve kayıt tuttuğunu gösteren bir bakış.",
+    },
+    wellbeing: {
+      title: "Enerji kontrolü ve kısa egzersizler",
+      text: "Nasıl olduğunuza dair kısa bir kontrol ve nefes ile dinlenme egzersizleri. Rahatlama sağlar, terapi değildir.",
+    },
+  },
+};
+
+export const OVERVIEW: Record<GuideLang, OverviewCopy> = { de, en, es, fr, ru, pl, tr };
 
 export function isFeatureId(value: string): value is FeatureId {
   return (FEATURE_IDS as readonly string[]).includes(value);

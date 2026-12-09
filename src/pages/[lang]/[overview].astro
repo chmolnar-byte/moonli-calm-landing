@@ -27,6 +27,8 @@ const FEATURES_LINK: Record<GuideLang, string> = {
   es: "Todas las funciones de Moonli",
   fr: "Toutes les fonctions de Moonli",
   ru: "Все функции Moonli",
+  pl: "Wszystkie funkcje Moonli",
+  tr: "Moonli'nin tüm özellikleri",
 };
 
 export function getStaticPaths() {
@@ -103,7 +105,11 @@ const priorityLabel =
         ? "Empieza aquí"
         : lang === "fr"
           ? "Commencer ici"
-          : "Начните здесь";
+          : lang === "pl"
+            ? "Zacznij tutaj"
+            : lang === "tr"
+              ? "Buradan başlayın"
+              : "Начните здесь";
 ---
 
 <GuideLayout

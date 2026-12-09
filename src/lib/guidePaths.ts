@@ -1,4 +1,4 @@
-export const GUIDE_LANGS = ["de", "en", "es", "fr", "ru"] as const;
+export const GUIDE_LANGS = ["de", "en", "es", "fr", "ru", "pl", "tr"] as const;
 
 export type GuideLang = (typeof GUIDE_LANGS)[number];
 
@@ -23,7 +23,7 @@ export const TOPIC_IDS = [
 
 export type TopicId = (typeof TOPIC_IDS)[number];
 
-/** Optional: limit a topic to fewer than all guide languages. Empty = all five. */
+/** Optional: limit a topic to fewer than all guide languages. Empty = all languages. */
 export const LOCAL_TOPIC_LANGS: Partial<Record<TopicId, readonly GuideLang[]>> = {};
 
 export const PUBLISHED_TOPICS = new Set<TopicId>(TOPIC_IDS);
@@ -38,6 +38,8 @@ export const GUIDE_SECTION: Record<GuideLang, string> = {
   es: "guias",
   fr: "guides",
   ru: "gid",
+  pl: "poradniki",
+  tr: "rehber",
 };
 
 export const FEATURES_SLUG: Record<GuideLang, string> = {
@@ -46,6 +48,8 @@ export const FEATURES_SLUG: Record<GuideLang, string> = {
   es: "funciones",
   fr: "fonctions",
   ru: "funktsii",
+  pl: "funkcje",
+  tr: "ozellikler",
 };
 
 export const GUIDE_LOCALE: Record<GuideLang, string> = {
@@ -54,6 +58,8 @@ export const GUIDE_LOCALE: Record<GuideLang, string> = {
   es: "es-ES",
   fr: "fr-FR",
   ru: "ru-RU",
+  pl: "pl-PL",
+  tr: "tr-TR",
 };
 
 export const OG_LOCALE: Record<GuideLang, string> = {
@@ -62,6 +68,8 @@ export const OG_LOCALE: Record<GuideLang, string> = {
   es: "es_ES",
   fr: "fr_FR",
   ru: "ru_RU",
+  pl: "pl_PL",
+  tr: "tr_TR",
 };
 
 export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
@@ -71,6 +79,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "ventanas-de-sueno-bebe",
     fr: "fenetres-d-eveil-bebe",
     ru: "okna-bodrstvovaniya",
+    pl: "okna-aktywnosci-niemowle",
+    tr: "bebek-uyanik-kalma-sureleri",
   },
   "sleep-routines": {
     de: "babyschlaf-routinen",
@@ -78,6 +88,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "rutina-de-sueno-bebe",
     fr: "routine-sommeil-bebe",
     ru: "rezhim-sna-malysha",
+    pl: "rutyna-snu-niemowlaka",
+    tr: "bebek-uyku-rutini",
   },
   "sleep-regression": {
     de: "schlafregression-baby",
@@ -85,6 +97,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "regresion-sueno-bebe",
     fr: "regression-sommeil-bebe",
     ru: "regressiya-sna-malysha",
+    pl: "regresja-snu-niemowle",
+    tr: "bebek-uyku-gerilemesi",
   },
   "sleep-regression-4-months": {
     de: "schlafregression-4-monate",
@@ -92,6 +106,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "regresion-sueno-4-meses",
     fr: "regression-sommeil-4-mois",
     ru: "regressiya-sna-4-mesyatsa",
+    pl: "regresja-snu-4-miesiace",
+    tr: "4-ay-uyku-gerilemesi",
   },
   feeding: {
     de: "stillen-flaschchen-tracken",
@@ -99,6 +115,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "seguimiento-lactancia-biberon",
     fr: "suivi-allaitement-biberon",
     ru: "grudnoe-vskarmlivanie-butilochka",
+    pl: "karmienie-piersia-butelka-sledzenie",
+    tr: "emzirme-biberon-takibi",
   },
   solids: {
     de: "beikost-starten",
@@ -106,6 +124,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "empezar-alimentacion-complementaria",
     fr: "diversification-alimentaire",
     ru: "prikorm",
+    pl: "rozszerzanie-diety",
+    tr: "ek-gidaya-baslama",
   },
   blw: {
     de: "blw-starten",
@@ -113,6 +133,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "blw-empezar",
     fr: "blw-demarrer",
     ru: "blw-nachalo",
+    pl: "blw-jak-zaczac",
+    tr: "blw-nasil-baslanir",
   },
   growth: {
     de: "who-perzentile-baby",
@@ -120,6 +142,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "percentiles-oms-bebe",
     fr: "percentiles-oms-bebe",
     ru: "percentili-voz-rebenok",
+    pl: "siatki-centylowe-who",
+    tr: "who-persentil-egrileri",
   },
   "care-work": {
     de: "care-arbeit-teilen",
@@ -127,6 +151,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "repartir-cuidados",
     fr: "partager-la-charge-mentale",
     ru: "delit-zabotu",
+    pl: "dzielenie-obowiazkow-opieka",
+    tr: "bakim-emegini-paylasmak",
   },
   "night-exhaustion": {
     de: "nachts-wach-erschoepft",
@@ -134,6 +160,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "despierto-de-noche-agotado",
     fr: "reveil-nocturne-epuisement",
     ru: "nochyu-bez-sna",
+    pl: "noc-bez-snu-wyczerpanie",
+    tr: "gece-uyanik-yorgun",
   },
   "calm-screen": {
     de: "beruhigen-ohne-handy",
@@ -141,6 +169,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "calmar-sin-pantalla",
     fr: "apaiser-sans-ecran",
     ru: "uspokoit-bez-ekrana",
+    pl: "uspokajanie-bez-telefonu",
+    tr: "ekransiz-sakinlestirme",
   },
   "vienna-baby-leisure": {
     de: "freizeit-baby-kleinkind-wien",
@@ -148,6 +178,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "ocio-con-bebe-viena",
     fr: "loisirs-bebe-vienne",
     ru: "dosug-s-mladentsem-vena",
+    pl: "atrakcje-z-niemowleciem-wieden",
+    tr: "viyana-bebekle-yapilacaklar",
   },
   "cluster-feeding": {
     de: "cluster-feeding-baby",
@@ -155,6 +187,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "lactancia-en-racimo",
     fr: "tetees-groupees-bebe",
     ru: "klasternoe-kormlenie",
+    pl: "cluster-feeding-niemowle",
+    tr: "kume-beslenme-bebek",
   },
   "weaning-off": {
     de: "abstillen-tipps",
@@ -162,6 +196,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "destete-consejos",
     fr: "sevrage-allaitement",
     ru: "otlucheniye-ot-grudi",
+    pl: "odstawienie-od-piersi",
+    tr: "sutten-kesme-ipuclari",
   },
   "blw-recipes": {
     de: "blw-rezepte",
@@ -169,6 +205,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "recetas-blw",
     fr: "recettes-dme",
     ru: "retsepty-blw",
+    pl: "przepisy-blw",
+    tr: "blw-tarifleri",
   },
   "sleep-regression-18-months": {
     de: "schlafregression-18-monate",
@@ -176,6 +214,8 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     es: "regresion-sueno-18-meses",
     fr: "regression-sommeil-18-mois",
     ru: "regressiya-sna-18-mesyatsev",
+    pl: "regresja-snu-18-miesiecy",
+    tr: "18-ay-uyku-gerilemesi",
   },
 };
 
@@ -187,6 +227,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Ventanas de sueño por edad",
     fr: "Fenêtres d'éveil par âge",
     ru: "Окна бодрствования по возрасту",
+    pl: "Okna aktywności według wieku",
+    tr: "Yaşa göre uyanık kalma süreleri",
   },
   "sleep-routines": {
     de: "Babyschlaf: Abendroutine",
@@ -194,6 +236,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Rutinas de sueño del bebé",
     fr: "Routines de sommeil de bébé",
     ru: "Режим сна малыша",
+    pl: "Rutyna snu niemowlaka",
+    tr: "Bebek uyku rutinleri",
   },
   "sleep-regression": {
     de: "Schlafregression beim Baby",
@@ -201,6 +245,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Regresión del sueño del bebé",
     fr: "Régression de sommeil du bébé",
     ru: "Регрессия сна у малыша",
+    pl: "Regresja snu u niemowlaka",
+    tr: "Bebeklerde uyku gerilemesi",
   },
   "sleep-regression-4-months": {
     de: "4-Monats-Schlafregression",
@@ -208,6 +254,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Regresión del sueño a los 4 meses",
     fr: "Régression de sommeil à 4 mois",
     ru: "Регрессия сна в 4 месяца",
+    pl: "Regresja snu w 4. miesiącu",
+    tr: "4 aylık uyku gerilemesi",
   },
   feeding: {
     de: "Stillprotokoll & Still-App",
@@ -215,6 +263,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Seguimiento de lactancia y biberón",
     fr: "Suivi allaitement et biberon",
     ru: "Грудное вскармливание и бутылочка",
+    pl: "Karmienie piersią i butelką",
+    tr: "Emzirme ve biberon takibi",
   },
   solids: {
     de: "Beikost starten",
@@ -222,6 +272,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Empezar la alimentación complementaria",
     fr: "Commencer la diversification",
     ru: "Начало прикорма",
+    pl: "Rozszerzanie diety",
+    tr: "Ek gıdaya başlama",
   },
   blw: {
     de: "BLW starten",
@@ -229,6 +281,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Empezar con BLW",
     fr: "Démarrer le BLW",
     ru: "Начать BLW",
+    pl: "Jak zacząć BLW",
+    tr: "BLW'ye başlamak",
   },
   growth: {
     de: "WHO-Perzentile verstehen",
@@ -236,6 +290,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Percentiles OMS del bebé",
     fr: "Percentiles OMS du bébé",
     ru: "Перцентили ВОЗ",
+    pl: "Siatki centylowe WHO",
+    tr: "WHO persentil eğrileri",
   },
   "care-work": {
     de: "Care-Arbeit zu zweit teilen",
@@ -243,6 +299,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Repartir los cuidados",
     fr: "Partager la charge mentale",
     ru: "Делить заботу вдвоём",
+    pl: "Dzielenie się opieką we dwoje",
+    tr: "Bakım emeğini paylaşmak",
   },
   "night-exhaustion": {
     de: "Nachts wach und erschöpft",
@@ -250,6 +308,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Despierto de noche y agotado",
     fr: "Réveil nocturne et épuisement",
     ru: "Ночью без сна и без сил",
+    pl: "Noc na nogach i wyczerpanie",
+    tr: "Gece uyanık ve bitkin",
   },
   "calm-screen": {
     de: "Beruhigen ohne Handy",
@@ -257,6 +317,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Calmar sin pantalla",
     fr: "Apaiser sans écran",
     ru: "Успокоить без экрана",
+    pl: "Uspokajanie bez telefonu",
+    tr: "Ekransız sakinleştirme",
   },
   "vienna-baby-leisure": {
     de: "Aktivitäten im Herbst mit Baby in Wien",
@@ -264,6 +326,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Actividades de otoño con bebé en Viena",
     fr: "Activités d'automne avec bébé à Vienne",
     ru: "Осенние занятия с малышом в Вене",
+    pl: "Jesienne atrakcje z niemowlęciem w Wiedniu",
+    tr: "Viyana'da bebekle sonbahar etkinlikleri",
   },
   "cluster-feeding": {
     de: "Cluster Feeding beim Baby",
@@ -271,6 +335,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Lactancia en racimo",
     fr: "Tétées groupées chez le bébé",
     ru: "Кластерное кормление у малыша",
+    pl: "Cluster feeding u niemowlaka",
+    tr: "Bebeklerde küme beslenme",
   },
   "weaning-off": {
     de: "Abstillen: Tipps und Ablauf",
@@ -278,6 +344,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Destete: consejos",
     fr: "Sevrage de l'allaitement",
     ru: "Отлучение от груди",
+    pl: "Odstawienie od piersi: wskazówki",
+    tr: "Sütten kesme: ipuçları",
   },
   "blw-recipes": {
     de: "BLW-Rezepte für den Start",
@@ -285,6 +353,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Recetas BLW para empezar",
     fr: "Recettes DME pour démarrer",
     ru: "Рецепты BLW для старта",
+    pl: "Przepisy BLW na start",
+    tr: "Başlangıç için BLW tarifleri",
   },
   "sleep-regression-18-months": {
     de: "Schlafregression mit 18 Monaten",
@@ -292,6 +362,8 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Regresión del sueño a los 18 meses",
     fr: "Régression du sommeil à 18 mois",
     ru: "Регрессия сна в 18 месяцев",
+    pl: "Regresja snu w 18. miesiącu",
+    tr: "18. ayda uyku gerilemesi",
   },
 };
 
@@ -335,6 +407,8 @@ const FEATURES_LABEL: Record<GuideLang, string> = {
   es: "Todas las funciones",
   fr: "Toutes les fonctions",
   ru: "Все функции",
+  pl: "Wszystkie funkcje",
+  tr: "Tüm özellikler",
 };
 
 export function pointerFor(

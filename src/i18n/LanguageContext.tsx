@@ -1,12 +1,10 @@
 import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react";
 import translations, { type Language } from "./translations";
 
-/** Sprachen mit vollständigen Inhalten (Startseite, Ratgeber). */
-export type ContentLanguage = Exclude<Language, "pl" | "tr">;
+/** Alle Sprachen haben vollständige Inhalte (Startseite, Ratgeber). */
+export type ContentLanguage = Language;
 
-/** Für Seiten ohne pl/tr-Inhalte: Englisch als Ausweichsprache. */
-export const toContentLanguage = (lang: Language): ContentLanguage =>
-  lang === "pl" || lang === "tr" ? "en" : lang;
+export const toContentLanguage = (lang: Language): ContentLanguage => lang;
 
 const LANGUAGES: Language[] = ["de", "en", "es", "fr", "ru", "pl", "tr"];
 

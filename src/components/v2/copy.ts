@@ -270,6 +270,102 @@ const ru: PageCopy = {
   priceTitle: "Два режима. Один ясный выбор.",
 };
 
-const pages: Partial<Record<Language, PageCopy>> = { de, en, es, fr, ru };
+const pl: PageCopy = {
+  navNight: "Noc",
+  navYou: "Dla Ciebie",
+  navPrice: "Ceny",
+  navLoad: "Pobierz",
+  eyebrow: "Dla mam. Od pierwszej nocy.",
+  h1a: "Jest 4:40.",
+  h1b: "Nie musisz",
+  h1c: "niczego pamiętać.",
+  lede: "Sen, karmienie, pieluchy. Jedno dotknięcie. Partner widzi to samo, zanim zdążysz zapytać.",
+  beats: [
+    {
+      time: "04:40",
+      kicker: "Karmienie",
+      title: "Ostatni posiłek jest już zapisany.",
+      body: "Tylko patrzysz. Wpisane, nawet jeśli to nie Ty.",
+      ghost: "KARM",
+    },
+    {
+      time: "07:15",
+      kicker: "Tydzień",
+      title: "Nic do liczenia.",
+      body: "Sen, pieluchy, karmienia. Tydzień leży przed Tobą, bez tabelki.",
+      ghost: "TYDZIEŃ",
+    },
+    {
+      time: "Teraz",
+      kicker: "Twoje dziecko",
+      title: "Widzisz, jaka faza właśnie trwa.",
+      body: "Bez szukania o trzeciej w nocy. W Info-Hubie, dopasowane do wieku.",
+      ghost: "FAZA",
+    },
+  ],
+  youTitle: "Wpół do piątej. I nie musisz nikogo budzić, żeby zapytać.",
+  youBody: "Moonli jest dla mamy, która ma wszystko pod kontrolą, nawet gdy głowa jest pełna.",
+  facts: [
+    { label: "Jedno dotknięcie", text: "Sen, karmienie, pieluchy. Tak, jak naprawdę wygląda Wasza noc." },
+    { label: "Oboje", text: "Partner widzi to samo. Na żywo, na swoim telefonie." },
+    { label: "0 €", text: "Śledzenie zostaje. Bez abonamentu, bez drobnego druku przy śnie." },
+  ],
+  freeKicker: "Na zawsze",
+  freeTitle: "Śledzenie zostaje bezpłatne.",
+  freeBody: "Bo każda mama ma prawo wiedzieć, kiedy dziecko spało. Bez opłaty miesięcznej.",
+  closeTitle: "Pobierz, zanim nadejdzie kolejna noc.",
+  closeBody: "Bezpłatnie na iOS i Androida. Zrobione w Wiedniu.",
+  priceTitle: "Dwa tryby. Jeden jasny wybór.",
+};
+
+const tr: PageCopy = {
+  navNight: "Gece",
+  navYou: "Senin için",
+  navPrice: "Fiyatlar",
+  navLoad: "İndir",
+  eyebrow: "Anneler için. İlk geceden itibaren.",
+  h1a: "Saat 4:40.",
+  h1b: "Hiçbir şeyi",
+  h1c: "aklında tutmana gerek yok.",
+  lede: "Uyku, emzirme, bez. Tek dokunuş. Sen sormadan eşin aynı tabloyu görür.",
+  beats: [
+    {
+      time: "04:40",
+      kicker: "Emzirme",
+      title: "Son öğün zaten kayıtlı.",
+      body: "Sadece bakıyorsun. Sen yapmamış olsan bile kaydedilmiş.",
+      ghost: "EMZİR",
+    },
+    {
+      time: "07:15",
+      kicker: "Hafta",
+      title: "Toplanacak bir şey yok.",
+      body: "Uyku, bez, emzirme. Hafta tablo olmadan önünde duruyor.",
+      ghost: "HAFTA",
+    },
+    {
+      time: "Şimdi",
+      kicker: "Bebeğin",
+      title: "Hangi dönemde olduğunu görüyorsun.",
+      body: "Gece üçte arama yapmak yok. Info-Hub'da, yaşa uygun.",
+      ghost: "DÖNEM",
+    },
+  ],
+  youTitle: "Beşe yarım var. Sormak için kimseyi uyandırman gerekmiyor.",
+  youBody: "Moonli, kafası dolu olsa bile genel resmi elinde tutan anne için.",
+  facts: [
+    { label: "Tek dokunuş", text: "Uyku, emzirme, bez. Geceniz gerçekte nasıl geçiyorsa öyle." },
+    { label: "İkiniz de", text: "Eşin aynı tabloyu görür. Canlı, kendi telefonunda." },
+    { label: "0 €", text: "Takip kalır. Abonelik yok, uykunun üzerinde küçük puntolu şart yok." },
+  ],
+  freeKicker: "Sonsuza dek",
+  freeTitle: "Takip ücretsiz kalır.",
+  freeBody: "Çünkü her anne bebeğin ne zaman uyuduğunu bilebilmeli. Aylık ücret olmadan.",
+  closeTitle: "Bir sonraki gece gelmeden edin.",
+  closeBody: "iOS ve Android'de ücretsiz. Viyana'da yapıldı.",
+  priceTitle: "İki mod. Net bir seçim.",
+};
+
+const pages: Partial<Record<Language, PageCopy>> = { de, en, es, fr, ru, pl, tr };
 
 export const pageCopy = (language: Language): PageCopy => pages[language] ?? en;

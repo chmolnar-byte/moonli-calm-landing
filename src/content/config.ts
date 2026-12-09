@@ -1,6 +1,6 @@
 import { defineCollection, z } from "astro:content";
 
-const guideLang = z.enum(["de", "en", "es", "fr", "ru"]);
+const guideLang = z.enum(["de", "en", "es", "fr", "ru", "pl", "tr"]);
 
 const blogBase = {
   title: z.string(),

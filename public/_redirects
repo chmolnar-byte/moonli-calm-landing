@@ -31,6 +31,10 @@ https://www.moonli.net/*  https://moonli.net/:splat  301!
 /fr/  /fr/guides/  301
 /ru   /ru/gid/  301
 /ru/  /ru/gid/  301
+/pl   /pl/poradniki/  301
+/pl/  /pl/poradniki/  301
+/tr   /tr/rehber/  301
+/tr/  /tr/rehber/  301
 /ratgeber  /de/ratgeber/  301
 /ratgeber/  /de/ratgeber/  301
 /guides  /en/guides/  301

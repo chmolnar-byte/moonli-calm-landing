@@ -32,13 +32,13 @@ export function canonicalUrl(input: string): string {
 }
 
 const GUIDE_PATH =
-  /^\/(de\/ratgeber|en\/guides|es\/guias|fr\/guides|ru\/gid)(\/[a-z0-9-]+)?\/$/;
+  /^\/(de\/ratgeber|en\/guides|es\/guias|fr\/guides|ru\/gid|pl\/poradniki|tr\/rehber)(\/[a-z0-9-]+)?\/$/;
 
 const OVERVIEW_PATH =
-  /^\/(de\/funktionen|en\/features|es\/funciones|fr\/fonctions|ru\/funktsii)\/$/;
+  /^\/(de\/funktionen|en\/features|es\/funciones|fr\/fonctions|ru\/funktsii|pl\/funkcje|tr\/ozellikler)\/$/;
 
 const COMPARE_PATH =
-  /^\/(de\/vergleich|en\/compare|es\/comparacion|fr\/comparaison|ru\/sravnenie)\/[a-z0-9-]+\/$/;
+  /^\/(de\/vergleich|en\/compare|es\/comparacion|fr\/comparaison|ru\/sravnenie|pl\/porownanie|tr\/karsilastirma)\/[a-z0-9-]+\/$/;
 
 export function isIndexableUrl(url: string): boolean {
   const canonical = canonicalUrl(url);

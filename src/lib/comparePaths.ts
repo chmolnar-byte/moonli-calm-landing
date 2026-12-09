@@ -17,6 +17,8 @@ export const COMPARE_SECTION: Record<GuideLang, string> = {
   es: "comparacion",
   fr: "comparaison",
   ru: "sravnenie",
+  pl: "porownanie",
+  tr: "karsilastirma",
 };
 
 export const COMPARE_SLUGS: Record<CompareId, Record<GuideLang, string>> = {
@@ -26,6 +28,8 @@ export const COMPARE_SLUGS: Record<CompareId, Record<GuideLang, string>> = {
     es: "napper-huckleberry",
     fr: "napper-huckleberry",
     ru: "napper-huckleberry",
+    pl: "napper-huckleberry",
+    tr: "napper-huckleberry",
   },
 };
 
@@ -76,6 +80,6 @@ export function compareGuideSectionLabel(lang: GuideLang): string {
 
 /** Used by sitemap filter. */
 export const COMPARE_PATH_RE =
-  /^\/(de\/vergleich|en\/compare|es\/comparacion|fr\/comparaison|ru\/sravnenie)\/[a-z0-9-]+\/$/;
+  /^\/(de\/vergleich|en\/compare|es\/comparacion|fr\/comparaison|ru\/sravnenie|pl\/porownanie|tr\/karsilastirma)\/[a-z0-9-]+\/$/;
 
 export { SITE_ORIGIN, GUIDE_LANGS };
