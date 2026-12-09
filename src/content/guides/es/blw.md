@@ -103,3 +103,5 @@ Las dos personas que dan de comer ven el mismo estado: qué se ha probado y qué
 Elige con el pediatra o la matrona un alimento blando y fácil de agarrar. Ofrécelo sin necesidad de que el plato acabe vacío. Marca en la lista lo que hubo. Basta una frase: entró bien, entró poco, después nada llamativo.
 
 Al final de la semana tienes una lista corta en vez de mala conciencia. La leche sigue siendo la base: continúa con el [registro de lactancia y biberón](/es/guias/seguimiento-lactancia-biberon/). Para el inicio general sin foco en BLW: [Empezar la alimentación complementaria](/es/guias/empezar-alimentacion-complementaria/). Y si la tarde se vuelve inquieta después de comer: [rutina de sueño del bebé](/es/guias/rutina-de-sueno-bebe/).
+
+Para ideas sencillas que cocinar, mira [recetas BLW para empezar](/es/guias/recetas-blw/).

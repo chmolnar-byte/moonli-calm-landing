@@ -98,6 +98,8 @@ Apprentissage de la marche, premiers mots, une sieste en moins : la journée se 
 
 Volonté, besoin de proximité, rêves. S'y ajoutent souvent les dents, une sieste en moins et la première vraie angoisse de séparation. Certains enfants testent les limites, d'autres ont simplement besoin de plus de réconfort. Un rituel fixe et court, toujours dans le même ordre, aide davantage que les discussions à minuit.
 
+Plus sur la phase de 18 mois : [régression du sommeil à 18 mois](/fr/guides/regression-sommeil-18-mois/).
+
 Tous les bébés ne traversent pas toutes les phases. Certaines familles ne remarquent que celle de quatre mois, d'autres surtout celle de huit. Si le tableau ne correspond pas, ce n'est pas une erreur : c'est votre enfant.
 
 ## Ce qui aide pendant ces semaines

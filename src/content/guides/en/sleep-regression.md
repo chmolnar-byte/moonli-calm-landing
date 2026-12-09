@@ -98,6 +98,8 @@ Learning to walk, first words, one nap fewer – the day gets fuller. At night y
 
 Will, closeness, dreams. On top come teeth, one nap fewer and the first real separation anxiety. Some children test boundaries, others simply need more reassurance. A fixed, short ritual in the same order helps more than debates at midnight.
 
+More on the phase around 18 months: [18-month sleep regression](/en/guides/18-month-sleep-regression/).
+
 Not every baby hits every phase. Some families only notice the four-month one, others mostly the eight-month one. If the chart does not fit, that is not a mistake – it is your child.
 
 ## What helps in these weeks

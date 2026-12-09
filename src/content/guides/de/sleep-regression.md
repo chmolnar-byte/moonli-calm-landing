@@ -98,6 +98,8 @@ Laufenlernen, Worte, ein Mittagsschlaf weniger – der Tag wird voller. Nachts m
 
 Wille, Nähe, Träume. Dazu kommen oft Zähne, ein Schläfchen weniger und die erste echte Trennungsangst. Manche Kinder testen Grenzen, andere brauchen nur mehr Beruhigung. Ein festes, kurzes Ritual und dieselbe Reihenfolge helfen mehr als Diskussionen um Mitternacht.
 
+Mehr zur Phase um 18 Monate: [Schlafregression mit 18 Monaten](/de/ratgeber/schlafregression-18-monate/).
+
 Nicht jedes Baby trifft jede Phase. Manche Familien merken nur die Vierer, andere eher die Achter. Wenn die Tabelle nicht passt, ist das kein Fehler – es ist euer Kind.
 
 ## Was in diesen Wochen hilft

@@ -104,3 +104,5 @@ Wenn du der Person, die geschlafen hat, den Morgen erklären müsstest, ist der 
 Wenn Monate später der Löffel dazukommt, liegt die Beikost neben der Milch. Dann trackst du die Mahlzeit, füllst den Teller für BLW und schreibst Rezepte auf, die ihr in die Community geben könnt – Schritt für Schritt im Ratgeber [Beikost starten](/de/ratgeber/beikost-starten/). Bis dahin trägt dieses Stillprotokoll die Nächte.
 
 Für den Abendablauf nach der letzten Mahlzeit: [Babyschlaf und Abendroutine](/de/ratgeber/babyschlaf-routinen/). Für die Abstände dazwischen: [Wachfenster nach Alter](/de/ratgeber/wachfenster-baby/). Wenn die Nächte plötzlich unruhiger werden: [Schlafregression beim Baby](/de/ratgeber/schlafregression-baby/).
+
+Wenn dein Baby abends in kurzen Abständen trinken will, lies [Cluster Feeding erklärt](/de/ratgeber/cluster-feeding-baby/). Und wenn du irgendwann aufhören möchtest: [Abstillen: Tipps und Ablauf](/de/ratgeber/abstillen-tipps/).

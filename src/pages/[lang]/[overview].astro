@@ -10,6 +10,7 @@ import {
   GUIDE_SECTION,
   TOPIC_ANCHOR,
   TOPIC_IDS,
+  featuresPath,
   guidePath,
   isGuideLang,
   isTopicId,
@@ -19,6 +20,14 @@ import {
 import { GUIDE_UI } from "@/lib/guideUi";
 import { comparePath } from "@/lib/comparePaths";
 import { COMPARE_HUB_TEASER } from "@/lib/compareNapperHuckleberry";
+
+const FEATURES_LINK: Record<GuideLang, string> = {
+  de: "Alle Funktionen von Moonli",
+  en: "All Moonli features",
+  es: "Todas las funciones de Moonli",
+  fr: "Toutes les fonctions de Moonli",
+  ru: "Все функции Moonli",
+};
 
 export function getStaticPaths() {
   const features = GUIDE_LANGS.map((lang) => ({
@@ -138,6 +147,14 @@ const priorityLabel =
           </a>
         </p>
       )}
+      <p class="not-prose mb-10 text-sm leading-relaxed text-muted-foreground">
+        <a
+          href={featuresPath(lang)}
+          class="font-semibold text-foreground underline-offset-4 hover:underline"
+        >
+          {FEATURES_LINK[lang]}
+        </a>
+      </p>
       <ul class="not-prose grid gap-6 sm:grid-cols-2">
         {cards.map((card) => (
           <li>

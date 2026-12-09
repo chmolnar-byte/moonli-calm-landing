@@ -4,7 +4,7 @@ lang: fr
 urlSlug: regression-sommeil-4-mois
 title: "Régression du sommeil de 4 mois : signes, durée, conseils"
 seoTitle: "Régression du sommeil à 4 mois : ce qui aide | Moonli"
-description: "Régression du sommeil de 4 mois : signes typiques, durée et ce que tu peux faire sans prolonger la soirée. Avec un regard sur les fenêtres d'éveil et la routine."
+description: "Régression du sommeil de 4 mois : signes typiques, durée et ce que tu peux faire sans prolonger la soirée, avec fenêtres d'éveil et routine."
 pubDate: 2026-11-08
 updatedDate: 2026-11-08
 draft: false

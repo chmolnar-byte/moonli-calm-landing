@@ -103,3 +103,5 @@ Beide, die füttern, sehen denselben Stand: was schon probiert wurde, was neu is
 Such mit der Fachperson ein Lebensmittel, das weich und greifbar ist. Biete es an, ohne den Teller leer bekommen zu müssen. Hak in der Liste ab, was dabei war. Ein Satz reicht: kam an, kam kaum an, danach unauffällig.
 
 Am Ende der Woche hast du eine kurze Liste statt eines schlechten Gewissens. Milch bleibt Fundament – weiter im [Stillprotokoll](/de/ratgeber/stillen-flaschchen-tracken/). Allgemeiner Einstieg ohne BLW-Fokus: [Beikost starten](/de/ratgeber/beikost-starten/). Und wenn der Abend nach dem Essen unruhig wird: [Babyschlaf-Routine](/de/ratgeber/babyschlaf-routinen/).
+
+Einfache Ideen zum Nachkochen findest du unter [BLW-Rezepte für den Start](/de/ratgeber/blw-rezepte/).

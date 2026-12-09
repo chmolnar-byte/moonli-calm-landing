@@ -97,3 +97,5 @@ A nudge toward the next feed is possible. It stays off until you turn it on. Som
 Log only what you can do with one hand: side or amount, and the time that is already now. In the morning you see the gaps as a row. You recognise an evening cluster because several short entries sit close together, not because you feel bad about it.
 
 If you would otherwise have to explain the morning to the person who slept, the entry is already there. The question at the breakfast table gets shorter. What remains is how you both are. Which side it was at 2:40 does not have to be lifted out of anyone's memory.
+
+If your baby wants to feed in short intervals in the evening, read [cluster feeding explained](/en/guides/cluster-feeding-baby/). And if you would like to stop at some point: [weaning from breastfeeding](/en/guides/weaning-from-breastfeeding/).

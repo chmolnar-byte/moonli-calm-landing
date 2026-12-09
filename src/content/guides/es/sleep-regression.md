@@ -98,6 +98,8 @@ Aprender a caminar, primeras palabras, una siesta menos: el día se llena. Por l
 
 Voluntad, cercanía, sueños. A ello se suman a menudo los dientes, una siesta menos y la primera ansiedad por separación de verdad. Algunos niños ponen a prueba los límites, otros simplemente necesitan más consuelo. Un ritual fijo y corto, siempre en el mismo orden, ayuda más que las discusiones a medianoche.
 
+Más sobre la fase de los 18 meses: [regresión del sueño a los 18 meses](/es/guias/regresion-sueno-18-meses/).
+
 No todos los bebés pasan por todas las fases. Algunas familias solo notan la de los cuatro meses, otras sobre todo la de los ocho. Si la tabla no encaja, no es un error: es vuestro hijo o hija.
 
 ## Qué ayuda en estas semanas

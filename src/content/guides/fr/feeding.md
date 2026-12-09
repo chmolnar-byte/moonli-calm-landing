@@ -97,3 +97,5 @@ Une indication vers le prochain repas est possible. Elle reste éteinte tant que
 Note seulement ce que tu peux faire d'une main : le côté ou la quantité, et l'heure qui est déjà là. Le matin, tu vois les écarts en ligne. Tu reconnais un groupe du soir parce que plusieurs entrées courtes sont proches, pas parce que tu te sens mal.
 
 Si tu devrais autrement expliquer le matin à la personne qui a dormi, l'entrée est déjà là. La question à la table du petit-déjeuner raccourcit. Ce qui reste, c'est comment vous allez. Quel côté c'était à 2 h 40 n'a plus à sortir de la mémoire de personne.
+
+Si ton bébé veut téter à intervalles rapprochés le soir, lis [les tétées groupées expliquées](/fr/guides/tetees-groupees-bebe/). Et si tu souhaites arrêter un jour : [le sevrage de l'allaitement](/fr/guides/sevrage-allaitement/).

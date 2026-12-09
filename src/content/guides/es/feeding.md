@@ -97,3 +97,5 @@ Un aviso de la siguiente toma es posible. Se queda apagado hasta que lo activái
 Anota solo lo que puedes hacer con una mano: lado o cantidad, y la hora que ya es ahora. Por la mañana ves los intervalos en fila. Reconoces un racimo de la tarde porque varias entradas cortas quedan juntas, no porque te sientas mal.
 
 Si tendrías que explicarle la mañana a quien durmió, la entrada ya está. La pregunta en la mesa del desayuno se acorta. Lo que queda es cómo estáis. Qué lado era a las 2:40 ya no tiene que salir de la memoria de nadie.
+
+Si tu bebé quiere mamar a ratos seguidos por la tarde, lee [la lactancia en racimo explicada](/es/guias/lactancia-en-racimo/). Y si quieres dejarlo en algún momento: [destete: consejos](/es/guias/destete-consejos/).

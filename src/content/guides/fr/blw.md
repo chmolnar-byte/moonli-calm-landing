@@ -3,7 +3,7 @@ topic: blw
 lang: fr
 urlSlug: blw-demarrer
 title: "Démarrer la DME : aliments à main, liste, sans pression"
-seoTitle: "Démarrer la DME (BLW) : liste d'ingrédients et conseils | Moonli"
+seoTitle: "Démarrer la DME (BLW) : liste et conseils | Moonli"
 description: "Démarrer le BLW : ce qu'est la diversification menée par l'enfant, comment noter les ingrédients et où la liste Moonli s'arrête avant les recettes."
 pubDate: 2026-11-08
 updatedDate: 2026-11-08
@@ -103,3 +103,5 @@ Les deux personnes qui donnent à manger voient le même état : ce qui a été 
 Choisissez avec le pédiatre ou la sage-femme un aliment tendre et facile à saisir. Proposez-le sans avoir besoin que l'assiette finisse vide. Cochez dans la liste ce qui était là. Une phrase suffit : bien passé, à peine passé, rien de particulier ensuite.
 
 À la fin de la semaine, vous avez une courte liste au lieu d'une mauvaise conscience. Le lait reste la base : poursuivez avec le [suivi de l'allaitement et du biberon](/fr/guides/suivi-allaitement-biberon/). Pour le démarrage général sans focus BLW : [Démarrer la diversification alimentaire](/fr/guides/diversification-alimentaire/). Et si la soirée devient agitée après le repas : [routine de sommeil du bébé](/fr/guides/routine-sommeil-bebe/).
+
+Pour des idées simples à cuisiner, vois [recettes DME pour démarrer](/fr/guides/recettes-dme/).

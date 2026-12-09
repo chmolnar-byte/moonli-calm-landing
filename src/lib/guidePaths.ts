@@ -15,6 +15,10 @@ export const TOPIC_IDS = [
   "care-work",
   "night-exhaustion",
   "calm-screen",
+  "cluster-feeding",
+  "weaning-off",
+  "blw-recipes",
+  "sleep-regression-18-months",
 ] as const;
 
 export type TopicId = (typeof TOPIC_IDS)[number];
@@ -145,6 +149,34 @@ export const TOPIC_SLUGS: Record<TopicId, Record<GuideLang, string>> = {
     fr: "loisirs-bebe-vienne",
     ru: "dosug-s-mladentsem-vena",
   },
+  "cluster-feeding": {
+    de: "cluster-feeding-baby",
+    en: "cluster-feeding-baby",
+    es: "lactancia-en-racimo",
+    fr: "tetees-groupees-bebe",
+    ru: "klasternoe-kormlenie",
+  },
+  "weaning-off": {
+    de: "abstillen-tipps",
+    en: "weaning-from-breastfeeding",
+    es: "destete-consejos",
+    fr: "sevrage-allaitement",
+    ru: "otlucheniye-ot-grudi",
+  },
+  "blw-recipes": {
+    de: "blw-rezepte",
+    en: "blw-recipes",
+    es: "recetas-blw",
+    fr: "recettes-dme",
+    ru: "retsepty-blw",
+  },
+  "sleep-regression-18-months": {
+    de: "schlafregression-18-monate",
+    en: "18-month-sleep-regression",
+    es: "regresion-sueno-18-meses",
+    fr: "regression-sommeil-18-mois",
+    ru: "regressiya-sna-18-mesyatsev",
+  },
 };
 
 /** Anchor text. Matches the search phrase in the target H1. */
@@ -232,6 +264,34 @@ export const TOPIC_ANCHOR: Record<TopicId, Record<GuideLang, string>> = {
     es: "Actividades de otoño con bebé en Viena",
     fr: "Activités d'automne avec bébé à Vienne",
     ru: "Осенние занятия с малышом в Вене",
+  },
+  "cluster-feeding": {
+    de: "Cluster Feeding beim Baby",
+    en: "Cluster feeding in babies",
+    es: "Lactancia en racimo",
+    fr: "Tétées groupées chez le bébé",
+    ru: "Кластерное кормление у малыша",
+  },
+  "weaning-off": {
+    de: "Abstillen: Tipps und Ablauf",
+    en: "Weaning from breastfeeding",
+    es: "Destete: consejos",
+    fr: "Sevrage de l'allaitement",
+    ru: "Отлучение от груди",
+  },
+  "blw-recipes": {
+    de: "BLW-Rezepte für den Start",
+    en: "BLW recipes to start",
+    es: "Recetas BLW para empezar",
+    fr: "Recettes DME pour démarrer",
+    ru: "Рецепты BLW для старта",
+  },
+  "sleep-regression-18-months": {
+    de: "Schlafregression mit 18 Monaten",
+    en: "Sleep regression at 18 months",
+    es: "Regresión del sueño a los 18 meses",
+    fr: "Régression du sommeil à 18 mois",
+    ru: "Регрессия сна в 18 месяцев",
   },
 };
 

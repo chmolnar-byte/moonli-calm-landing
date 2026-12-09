@@ -103,3 +103,5 @@ Both people who feed see the same status: what has been tried, what is new. That
 Pick one food with your doctor or midwife that is soft and easy to hold. Offer it without needing the plate to end up empty. Tick off in the list what was there. One sentence is enough: it landed, it barely landed, nothing unusual afterwards.
 
 At the end of the week you have a short list instead of a bad conscience. Milk stays the foundation, so carry on with the [breastfeeding and bottle log](/en/guides/track-breastfeeding-bottles/). For the general start without a BLW focus: [Starting solids](/en/guides/starting-solids/). And if the evening gets restless after eating: [baby sleep routine](/en/guides/baby-sleep-routine/).
+
+For simple ideas to cook, see [BLW recipes to start](/en/guides/blw-recipes/).

@@ -6,13 +6,32 @@ import { SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
 
 const path = "/de/gute-nacht-geschichten/";
 const canonical = canonicalUrl(path);
-const title = "Gute-Nacht-Geschichten zum Vorlesen: gratis lesen | Moonli";
+const title = "Gute-Nacht-Geschichten und Schlaflieder zum Vorlesen | Moonli";
 const description =
-  "Kurze Gute-Nacht-Geschichten zum Vorlesen für Babys und Kleinkinder: eine Geschichte komplett zum Lesen, die weiteren mit Bildern in der Moonli-App. Alle gratis lesbar. Dazu Tipps fürs Vorlesen.";
+  "Gute-Nacht-Geschichten und Schlaflieder für Babys und Kleinkinder: eine Geschichte komplett, weitere in der Moonli-App, dazu Liedtexte und Tipps.";
 
 const APP_STORE = "https://apps.apple.com/us/app/moonli-baby-parent-assistant/id6762447948";
 const PLAY_STORE = "https://play.google.com/store/apps/details?id=com.christian.moonli&hl=de";
 const [firstStory, ...moreStories] = STORIES_DE;
+
+const LULLABIES = [
+  {
+    title: "Guten Abend, gut' Nacht (Brahms-Wiegenlied)",
+    lines: ["Guten Abend, gut' Nacht,", "mit Rosen bedacht,", "mit Näglein besteckt,", "schlüpf unter die Deck'.", "Morgen früh, wenn Gott will,", "wirst du wieder geweckt."],
+  },
+  {
+    title: "Schlaf, Kindlein, schlaf",
+    lines: ["Schlaf, Kindlein, schlaf!", "Der Vater hüt' die Schaf,", "die Mutter schüttelt's Bäumelein,", "da fällt herab ein Träumelein.", "Schlaf, Kindlein, schlaf!"],
+  },
+  {
+    title: "Weißt du, wie viel Sternlein stehen",
+    lines: ["Weißt du, wie viel Sternlein stehen", "an dem blauen Himmelszelt?", "Weißt du, wie viel Wolken gehen", "weithin über alle Welt?", "Gott, der Herr, hat sie gezählet,", "dass ihm auch nicht eines fehlet", "an der ganzen großen Zahl."],
+  },
+  {
+    title: "Der Mond ist aufgegangen",
+    lines: ["Der Mond ist aufgegangen,", "die goldnen Sternlein prangen", "am Himmel hell und klar;", "der Wald steht schwarz und schweiget,", "und aus den Wiesen steiget", "der weiße Nebel wunderbar."],
+  },
+];
 
 const minutes = (words: number) => Math.max(1, Math.round(words / 110));
 
@@ -113,6 +132,9 @@ const jsonLd = {
             <span class="text-muted-foreground"> · {minutes(s.words)} Min.</span>
           </li>
         ))}
+        <li>
+          <a class="text-foreground underline-offset-4 hover:underline" href="#schlaflieder">Schlaflieder zum Singen</a>
+        </li>
       </ol>
     </section>
 
@@ -182,6 +204,24 @@ const jsonLd = {
       <a class="inline-flex items-center rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90" href={APP_STORE} rel="noopener">Gratis im App Store laden</a>
       <a class="inline-flex items-center rounded-full border border-border bg-card px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted" href={PLAY_STORE} rel="noopener">Gratis bei Google Play laden</a>
     </p>
+
+    <section class="mt-14" id="schlaflieder" aria-labelledby="schlaflieder-h">
+      <h2 id="schlaflieder-h" class="text-2xl font-bold text-foreground">Schlaflieder zum Singen</h2>
+      <p class="mt-2 text-muted-foreground leading-relaxed">
+        Ein Schlaflied braucht keine schöne Stimme. Singe leise, langsam und immer dasselbe Lied, dann wird es zum Signal fürs Einschlafen.
+        Hier die ersten Strophen von vier bekannten Wiegenliedern, die seit langer Zeit überliefert sind.
+      </p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2">
+        {LULLABIES.map((l) => (
+          <div class="rounded-3xl border border-border bg-card p-5">
+            <h3 class="text-lg font-bold text-foreground">{l.title}</h3>
+            <p class="mt-3 leading-relaxed text-foreground">
+              {l.lines.map((line, i) => (<Fragment>{line}{i < l.lines.length - 1 && <br />}</Fragment>))}
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
 
     <section class="mt-14 rounded-3xl border border-border bg-card p-6 sm:p-8" aria-labelledby="bananien">
       <h2 id="bananien" class="text-2xl font-bold text-foreground">Sturm über Bananien</h2>
