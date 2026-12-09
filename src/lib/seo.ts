@@ -8,6 +8,7 @@ const INDEXABLE_PATHS = [
   "/cookies",
   "/data-deletion",
   "/bananien",
+  "/de/gute-nacht-geschichten",
 ] as const;
 
 export const INDEXABLE_URLS = new Set(

@@ -122,7 +122,7 @@ Im Info-Hub siehst du, in welcher Entwicklungsphase das Baby ungefähr steckt. D
 
 ### Ein ruhiges Signal zum Schluss
 
-White Noise oder eine kurze Geschichte können das letzte Signal sein. Du hältst das Telefon, das Kind nicht. Wenn gar nichts mehr geht, ist das ein Griff – kein Versprechen, dass danach Ruhe ist.
+White Noise oder eine [kurze Geschichte zum Vorlesen](/de/gute-nacht-geschichten/) können das letzte Signal sein. Du hältst das Telefon, das Kind nicht. Wenn gar nichts mehr geht, ist das ein Griff – kein Versprechen, dass danach Ruhe ist.
 
 ## Was du diese Woche weglassen kannst
 
