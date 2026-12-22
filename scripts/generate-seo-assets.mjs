@@ -11,19 +11,26 @@ const side = Math.round(width * 0.7);
 const offset = Math.round((width - side) / 2);
 const ring = await sharp(logoPath).extract({ left: offset, top: offset, width: side, height: side }).png().toBuffer();
 
-const round = async (size) =>
-  sharp(await sharp(ring).resize(size, size).png().toBuffer())
+// Browser tabs are 16 px: only moon and capybara, no ring and no lettering.
+const markSide = Math.round(width * 0.38);
+const mark = await sharp(logoPath)
+  .extract({ left: Math.round(width * 0.4975 - markSide / 2), top: Math.round(width * 0.4415 - markSide / 2), width: markSide, height: markSide })
+  .png()
+  .toBuffer();
+
+const round = async (size, source = ring) =>
+  sharp(await sharp(source).resize(size, size).png().toBuffer())
     .composite([{ input: Buffer.from(`<svg width="${size}" height="${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${size / 2}"/></svg>`), blend: "dest-in" }])
     .png({ compressionLevel: 9 })
     .toBuffer();
 
 await sharp(ring).resize(192, 192).webp({ quality: 88, effort: 6 }).toFile(path.resolve("src/assets/logo.webp"));
-await writeFile(path.join(publicDir, "favicon.png"), await round(96));
+await writeFile(path.join(publicDir, "favicon.png"), await round(96, mark));
 await sharp(logoPath).resize(180, 180).png({ compressionLevel: 9 }).toFile(path.join(publicDir, "apple-touch-icon.png"));
 
 // favicon.ico: header, one directory entry per size, then the PNGs themselves.
 const icoSizes = [16, 32, 48];
-const icoImages = await Promise.all(icoSizes.map(round));
+const icoImages = await Promise.all(icoSizes.map((size) => round(size, mark)));
 const icoHead = Buffer.alloc(6 + 16 * icoSizes.length);
 icoHead.writeUInt16LE(1, 2);
 icoHead.writeUInt16LE(icoSizes.length, 4);
