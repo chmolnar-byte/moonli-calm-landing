@@ -333,7 +333,6 @@ const uiPl: Record<string, string> = {
   "cookies.banner.analyticsLabel": "Opcjonalne analityczne pliki cookie",
   "cookies.banner.analyticsDesc": "Pomaga nam anonimowo zrozumieć, jak korzysta się z Moonli, abyśmy mogli ulepszać aplikację dla rodzin.",
 
-  "lang.prompt.title": "Wybierz język",
   "lang.prompt.text": "W jakim języku chcesz widzieć Moonli?",
   "lang.prompt.continue": "Dalej",
   "lang.mediaNote": "Przykładowe zdjęcia i filmy na tej stronie są po niemiecku. Sama aplikacja działa także w Twoim języku.",

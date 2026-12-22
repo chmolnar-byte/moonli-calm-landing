@@ -1,15 +1,13 @@
 import { motion } from "framer-motion";
 import logo from "@/assets/logo.webp";
 import { assetUrl } from "@/lib/assetUrl";
-import translations from "@/i18n/translations";
+import de from "@/i18n/messages/de";
+import en from "@/i18n/messages/en";
 import AppProviders from "@/components/react/AppProviders";
 import PageShell from "@/components/react/PageShell";
 import { motionInitial } from "@/lib/motion";
 
 const EmailConfirmedPage = () => {
-  const de = translations.de;
-  const en = translations.en;
-
   return (
     <AppProviders>
       <PageShell className="flex items-center justify-center p-6">

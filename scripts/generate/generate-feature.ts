@@ -36,7 +36,7 @@ interface RotationFile {
 }
 
 function loadGermanTranslation(key: string): string {
-  const translationsPath = join(process.cwd(), "src/i18n/translations.ts");
+  const translationsPath = join(process.cwd(), "src/i18n/messages/de.ts");
   const source = readFileSync(translationsPath, "utf-8");
   const escaped = key.replace(/\./g, "\\.");
   const match = source.match(new RegExp(`"${escaped}":\\s*"([^"]+)"`));

@@ -15,9 +15,9 @@ import ImageLightbox from "@/components/ImageLightbox";
 import MagneticCta from "@/components/MagneticCta";
 import LeafAccent from "@/components/LeafAccent";
 import Hero3D from "@/components/hero3d/Hero3D";
-import dashboardWeekly from "@/assets/hero-wochenbericht.png";
-import dashboardGrowth from "@/assets/hero-entwicklung.png";
-import dashboardHome from "@/assets/hero-sleep.png";
+import dashboardWeekly from "@/assets/hero-wochenbericht.webp";
+import dashboardGrowth from "@/assets/hero-entwicklung.webp";
+import dashboardHome from "@/assets/hero-sleep.webp";
 import { assetUrl } from "@/lib/assetUrl";
 import { easeOut, motionInitial, scrollSpring } from "@/lib/motion";
 import { detectStoreTarget, PAGE_STORE_TARGET, type StoreTarget } from "@/lib/storeLink";
@@ -222,7 +222,7 @@ const HeroSection = () => {
       className="relative flex flex-1 flex-col justify-center overflow-visible pb-3 pt-[8.5rem] lg:pt-24"
     >
       <LeafAccent
-        src="/leaves/hanging.png"
+        src="/leaves/hanging.webp"
         className="page-leaf page-leaf-fade-top -left-12 top-8 z-0 hidden w-[200px] sm:block sm:w-[240px]"
       />
 

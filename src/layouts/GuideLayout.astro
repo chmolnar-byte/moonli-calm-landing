@@ -1,8 +1,9 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
 import GuideChrome from "@/components/react/GuideChrome";
-import sleepShot from "@/assets/hero-sleep.png";
-import weeklyShot from "@/assets/hero-wochenbericht.png";
+import { chromeMessages } from "@/i18n/chromeMessages";
+import sleepShot from "@/assets/hero-sleep.webp";
+import weeklyShot from "@/assets/hero-wochenbericht.webp";
 import { assetUrl } from "@/lib/assetUrl";
 import { SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
 import { guideVisual } from "@/lib/guideVisuals";
@@ -167,7 +168,7 @@ const jsonLd = { "@context": "https://schema.org", "@graph": graph };
 
   <div class="guide-root linen relative min-h-screen bg-gradient-page text-foreground">
     <div class="night-sky-stars fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></div>
-    <GuideChrome client:load language={lang} languageHrefs={languageHrefs} />
+    <GuideChrome client:load language={lang} messages={chromeMessages(lang)} languageHrefs={languageHrefs} />
 
     <main class:list={["relative z-10 container px-4 pb-16 pt-36 lg:pt-28", wide ? "max-w-5xl" : "max-w-3xl"]}>
       <nav class="mb-6 text-sm text-muted-foreground" aria-label="Breadcrumb">

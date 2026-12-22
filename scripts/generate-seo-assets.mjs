@@ -1,18 +1,44 @@
+import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
 const publicDir = path.resolve("public");
 const logoPath = path.resolve("src/assets/logo.png");
 
-await sharp(logoPath)
-  .resize(96, 96, { fit: "inside", withoutEnlargement: true })
-  .png()
-  .toFile(path.join(publicDir, "favicon.png"));
+const { width } = await sharp(logoPath).metadata();
+// The gold ring plus its glow; the wide navy margin around it only costs size in small icons.
+const side = Math.round(width * 0.7);
+const offset = Math.round((width - side) / 2);
+const ring = await sharp(logoPath).extract({ left: offset, top: offset, width: side, height: side }).png().toBuffer();
 
-await sharp(logoPath)
-  .resize(180, 180, { fit: "inside", withoutEnlargement: true })
-  .png()
-  .toFile(path.join(publicDir, "apple-touch-icon.png"));
+const round = async (size) =>
+  sharp(await sharp(ring).resize(size, size).png().toBuffer())
+    .composite([{ input: Buffer.from(`<svg width="${size}" height="${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${size / 2}"/></svg>`), blend: "dest-in" }])
+    .png({ compressionLevel: 9 })
+    .toBuffer();
+
+await sharp(ring).resize(192, 192).webp({ quality: 88, effort: 6 }).toFile(path.resolve("src/assets/logo.webp"));
+await writeFile(path.join(publicDir, "favicon.png"), await round(96));
+await sharp(logoPath).resize(180, 180).png({ compressionLevel: 9 }).toFile(path.join(publicDir, "apple-touch-icon.png"));
+
+// favicon.ico: header, one directory entry per size, then the PNGs themselves.
+const icoSizes = [16, 32, 48];
+const icoImages = await Promise.all(icoSizes.map(round));
+const icoHead = Buffer.alloc(6 + 16 * icoSizes.length);
+icoHead.writeUInt16LE(1, 2);
+icoHead.writeUInt16LE(icoSizes.length, 4);
+let icoOffset = icoHead.length;
+icoSizes.forEach((size, i) => {
+  const at = 6 + 16 * i;
+  icoHead.writeUInt8(size, at);
+  icoHead.writeUInt8(size, at + 1);
+  icoHead.writeUInt16LE(1, at + 4);
+  icoHead.writeUInt16LE(32, at + 6);
+  icoHead.writeUInt32LE(icoImages[i].length, at + 8);
+  icoHead.writeUInt32LE(icoOffset, at + 12);
+  icoOffset += icoImages[i].length;
+});
+await writeFile(path.join(publicDir, "favicon.ico"), Buffer.concat([icoHead, ...icoImages]));
 
 const ogSvg = `
 <svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
@@ -38,14 +64,11 @@ const ogSvg = `
   <text x="92" y="485" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="500" fill="#d7eee9">Für ruhigere Nächte und entspanntere Tage.</text>
 </svg>`;
 
-const logoBuffer = await sharp(logoPath)
-  .resize(250, 250, { fit: "inside", withoutEnlargement: true })
-  .png()
-  .toBuffer();
+const logoBuffer = await round(360);
 
 await sharp(Buffer.from(ogSvg))
-  .composite([{ input: logoBuffer, left: 860, top: 190 }])
-  .png({ compressionLevel: 9 })
+  .composite([{ input: logoBuffer, left: 780, top: 135 }])
+  .png({ compressionLevel: 9, palette: true, quality: 92 })
   .toFile(path.join(publicDir, "og-image.png"));
 
-console.log("Generated favicon.png, apple-touch-icon.png and og-image.png");
+console.log("Generated logo.webp, favicon.png, favicon.ico, apple-touch-icon.png and og-image.png");

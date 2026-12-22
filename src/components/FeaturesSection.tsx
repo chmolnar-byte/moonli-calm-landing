@@ -128,7 +128,8 @@ const FeaturesSection = () => {
                 poster={current.video.poster}
                 webm={current.video.webm}
                 mp4={current.video.mp4}
-                className={cn("demo-phone feature-stage-phone relative", current.video.maskClass)}
+                className="demo-phone feature-stage-phone relative"
+                maskClass={current.video.maskClass}
               />
             </div>
 
@@ -215,7 +216,8 @@ const FeaturesSection = () => {
                   poster={current.video.poster}
                   webm={current.video.webm}
                   mp4={current.video.mp4}
-                  className={cn("demo-phone feature-stage-phone relative", current.video.maskClass)}
+                  className="demo-phone feature-stage-phone relative"
+                maskClass={current.video.maskClass}
                 />
               </div>
             </div>

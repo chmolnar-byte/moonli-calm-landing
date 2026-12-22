@@ -1,5 +1,5 @@
 import { useLanguage, detectBrowserLanguage } from "@/i18n/LanguageContext";
-import translations, { languageFlags, languageLabels } from "@/i18n/translations";
+import { languageFlags, languageLabels, languagePromptTitles } from "@/i18n/translations";
 
 // Unaufdringlicher Hinweis statt Vollbild-Dialog: Die Seite bleibt sofort
 // benutzbar. Er erscheint nur, wenn die Browsersprache nicht Deutsch ist.
@@ -9,8 +9,7 @@ const LanguagePrompt = () => {
   if (!needsLanguageChoice) return null;
 
   const detected = detectBrowserLanguage();
-  const title =
-    translations[detected]?.["lang.prompt.title"] ?? translations.en["lang.prompt.title"];
+  const title = languagePromptTitles[detected];
 
   return (
     <div

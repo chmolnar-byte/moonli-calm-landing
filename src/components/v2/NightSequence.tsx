@@ -1,8 +1,8 @@
 import { Apple, Play } from "lucide-react";
 import { useRef } from "react";
-import sleepShot from "@/assets/hero-sleep.png";
-import weeklyShot from "@/assets/hero-wochenbericht.png";
-import growthShot from "@/assets/hero-entwicklung.png";
+import sleepShot from "@/assets/hero-sleep.webp";
+import weeklyShot from "@/assets/hero-wochenbericht.webp";
+import growthShot from "@/assets/hero-entwicklung.webp";
 import { assetUrl } from "@/lib/assetUrl";
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/constants/storeUrls";
 import { gsap, useGSAP } from "@/lib/gsapClient";

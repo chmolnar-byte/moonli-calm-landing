@@ -1,5 +1,6 @@
 ---
 import "@/index.css";
+import fontUrl from "@/assets/fonts/league-spartan-latin-wght-normal.woff2?url";
 import { SITE_ORIGIN, canonicalUrl as toCanonical } from "@/lib/seo";
 
 interface Props {
@@ -74,6 +75,7 @@ const canonicalUrl = toCanonical(canonical ?? Astro.url.pathname);
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" type="application/xml" href={`${SITE_ORIGIN}/sitemap-index.xml`} />
+    <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.png`} type="image/png" />
     <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL}apple-touch-icon.png`} />
 

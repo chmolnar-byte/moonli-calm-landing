@@ -8,6 +8,8 @@ const LeafAccent = ({ src, className = "" }: LeafAccentProps) => (
     src={src}
     alt=""
     aria-hidden="true"
+    loading="lazy"
+    decoding="async"
     draggable={false}
     className={className}
   />

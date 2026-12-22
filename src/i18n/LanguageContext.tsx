@@ -1,5 +1,6 @@
-import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react";
-import translations, { type Language } from "./translations";
+import { createContext, useContext, useState, useCallback, useEffect, useRef, type ReactNode } from "react";
+import de from "./messages/de";
+import { loadMessages, type Language, type Messages } from "./translations";
 
 /** Alle Sprachen haben vollständige Inhalte (Startseite, Ratgeber). */
 export type ContentLanguage = Language;
@@ -66,8 +67,7 @@ const readStoredLanguage = (): Language => {
   return "de";
 };
 
-const createTranslator = (language: Language) => (key: string) =>
-  translations[language]?.[key] ?? translations.de[key] ?? key;
+const createTranslator = (messages: Messages) => (key: string) => messages[key] ?? de[key] ?? key;
 
 const defaultContext: LanguageContextType = {
   language: "de",
@@ -75,25 +75,46 @@ const defaultContext: LanguageContextType = {
   setLanguage: () => {},
   needsLanguageChoice: false,
   confirmLanguageChoice: () => {},
-  t: createTranslator("de"),
+  t: createTranslator(de),
 };
 
 export const LanguageProvider = ({
   children,
   language: pageLanguage,
+  messages: pageMessages,
 }: {
   children: ReactNode;
   language?: Language;
+  /** Texte zur festen Seitensprache, vom Server mitgegeben. */
+  messages?: Messages;
 }) => {
   const locked = pageLanguage !== undefined;
-  const [language, setLanguageState] = useState<Language>(pageLanguage ?? readStoredLanguage);
+  // Sprache und Texte wechseln gemeinsam, damit nie zwei Sprachen gemischt erscheinen.
+  const [{ language, messages }, setActive] = useState<{ language: Language; messages: Messages }>({
+    language: pageLanguage ?? "de",
+    messages: pageMessages ?? de,
+  });
+  const requested = useRef<Language>(language);
   const [needsLanguageChoice, setNeedsLanguageChoice] = useState(false);
+
+  const switchTo = useCallback((lang: Language) => {
+    requested.current = lang;
+    loadMessages[lang]()
+      .then((next) => {
+        if (requested.current === lang) setActive({ language: lang, messages: next });
+      })
+      .catch(() => {
+        // Offline: bisherige Sprache bleibt stehen.
+      });
+  }, []);
 
   useEffect(() => {
     if (locked) return;
+    const stored = readStoredLanguage();
+    if (stored !== "de") switchTo(stored);
     // Nur Besuchern mit nicht-deutscher Browsersprache einen Hinweis zeigen.
     setNeedsLanguageChoice(!readHasLanguageChoice() && detectBrowserLanguage() !== "de");
-  }, [locked]);
+  }, [locked, switchTo]);
 
   const markChoice = useCallback((lang: Language) => {
     try {
@@ -107,21 +128,21 @@ export const LanguageProvider = ({
 
   const setLanguage = useCallback(
     (lang: Language) => {
-      setLanguageState(lang);
+      switchTo(lang);
       markChoice(lang);
     },
-    [markChoice],
+    [markChoice, switchTo],
   );
 
   const confirmLanguageChoice = useCallback(
     (lang: Language) => {
-      setLanguageState(lang);
+      switchTo(lang);
       markChoice(lang);
     },
-    [markChoice],
+    [markChoice, switchTo],
   );
 
-  const t = useCallback((key: string) => createTranslator(language)(key), [language]);
+  const t = useCallback((key: string) => createTranslator(messages)(key), [messages]);
 
   return (
     <LanguageContext.Provider

@@ -1,21 +1,12 @@
-import { useEffect, useRef, type ComponentType } from "react";
-import { Player, type PlayerRef } from "@remotion/player";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { useReducedMotion } from "framer-motion";
 import { useLanguage } from "@/i18n/LanguageContext";
 import type { Language } from "@/i18n/translations";
 import { cn } from "@/lib/utils";
-import {
-  OverviewScene,
-  ParentSyncScene,
-  SCENE_FPS,
-  SCENE_FRAMES,
-  SCENE_SIZE,
-  SCENE_STILL,
-  WakeWindowScene,
-  type OverviewCopy,
-  type SyncCopy,
-  type WakeCopy,
-} from "./scenes";
+import type { OverviewCopy, SyncCopy, WakeCopy } from "./scenes";
+import type { SceneName } from "./ScenePlayer";
+
+const ScenePlayer = lazy(() => import("./ScenePlayer"));
 
 type Row<T> = { scene: T; kicker: string; paragraphs: string[]; bullets: string[] };
 type Copy = { wake: Row<WakeCopy>; overview: Row<OverviewCopy>; sync: Row<SyncCopy> };
@@ -184,54 +175,46 @@ const copy: Record<Language, Copy> = {
   },
 };
 
-const ScenePlayer = ({ component, inputProps, label }: { component: ComponentType<any>; inputProps: object; label: string }) => {
-  const ref = useRef<PlayerRef>(null);
+const SceneTile = ({ scene, copy, label }: { scene: SceneName; copy: object; label: string }) => {
   const wrap = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(false);
   const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     const el = wrap.current;
-    if (!el || reduceMotion) return;
+    if (!el) return;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) ref.current?.play();
-        else ref.current?.pause();
+        if (!entry.isIntersecting) return;
+        setNear(true);
+        io.disconnect();
       },
-      { threshold: 0.35 },
+      { rootMargin: "700px 0px" },
     );
     io.observe(el);
     return () => io.disconnect();
-  }, [reduceMotion]);
+  }, []);
 
   return (
     <div
       ref={wrap}
       role="img"
       aria-label={label}
-      className="overflow-hidden rounded-[2rem] border border-border/60 shadow-[0_24px_60px_-28px_hsl(24_24%_12%/0.5)]"
+      className="aspect-square overflow-hidden rounded-[2rem] border border-border/60 bg-[radial-gradient(circle_at_30%_20%,#2b3270,#1b2046_65%)] shadow-[0_24px_60px_-28px_hsl(24_24%_12%/0.5)]"
     >
-      <Player
-        ref={ref}
-        component={component}
-        inputProps={inputProps}
-        durationInFrames={SCENE_FRAMES}
-        fps={SCENE_FPS}
-        compositionWidth={SCENE_SIZE}
-        compositionHeight={SCENE_SIZE}
-        loop
-        controls={false}
-        clickToPlay={false}
-        initialFrame={reduceMotion ? SCENE_STILL : 0}
-        style={{ width: "100%", aspectRatio: "1 / 1" }}
-      />
+      {near && (
+        <Suspense fallback={null}>
+          <ScenePlayer scene={scene} copy={copy} reduceMotion={!!reduceMotion} />
+        </Suspense>
+      )}
     </div>
   );
 };
 
-const StoryRow = <T,>({ row, component, flip }: { row: Row<T>; component: ComponentType<any>; flip?: boolean }) => (
+const StoryRow = <T,>({ row, scene, flip }: { row: Row<T>; scene: SceneName; flip?: boolean }) => (
   <div className="grid items-center gap-8 md:grid-cols-2 md:gap-14">
     <div className={cn("mx-auto w-full max-w-[560px]", flip && "md:order-2")}>
-      <ScenePlayer component={component} inputProps={{ copy: row.scene }} label={(row.scene as { title: string }).title} />
+      <SceneTile scene={scene} copy={row.scene as object} label={(row.scene as { title: string }).title} />
     </div>
     <div className={cn("max-w-[48ch]", flip && "md:order-1 md:justify-self-end")}>
       <p className="text-sm font-semibold uppercase tracking-[0.12em] text-primary">{row.kicker}</p>
@@ -262,9 +245,9 @@ const StoryScenes = () => {
     <section className="relative py-16 sm:py-24">
       <div className="container">
         <div className="space-y-16 sm:space-y-24">
-          <StoryRow row={c.wake} component={WakeWindowScene} />
-          <StoryRow row={c.overview} component={OverviewScene} flip />
-          <StoryRow row={c.sync} component={ParentSyncScene} />
+          <StoryRow row={c.wake} scene="wake" />
+          <StoryRow row={c.overview} scene="overview" flip />
+          <StoryRow row={c.sync} scene="sync" />
         </div>
       </div>
     </section>

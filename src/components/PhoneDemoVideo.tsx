@@ -1,5 +1,5 @@
 import { Play } from "lucide-react";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type PhoneDemoVideoProps = {
   label: string;
@@ -7,6 +7,8 @@ type PhoneDemoVideoProps = {
   webm: string;
   mp4: string;
   className?: string;
+  /** CSS mask built from the poster image, so it is held back together with it. */
+  maskClass?: string;
 };
 
 const PhoneDemoVideo = ({
@@ -15,9 +17,27 @@ const PhoneDemoVideo = ({
   webm,
   mp4,
   className = "",
+  maskClass = "",
 }: PhoneDemoVideoProps) => {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
+  const [near, setNear] = useState(false);
+
+  // <video poster> has no native lazy loading: hold it back until the phone is close to the screen.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setNear(true);
+        io.disconnect();
+      },
+      { rootMargin: "800px 0px" },
+    );
+    io.observe(video);
+    return () => io.disconnect();
+  }, []);
 
   const start = () => {
     const video = videoRef.current;
@@ -32,11 +52,11 @@ const PhoneDemoVideo = ({
   };
 
   return (
-    <div className={className}>
+    <div className={near ? `${className} ${maskClass}` : className}>
       <video
         ref={videoRef}
-        className="pointer-events-none select-none"
-        poster={poster}
+        className="pointer-events-none aspect-[540/1106] select-none"
+        poster={near ? poster : undefined}
         muted
         loop
         playsInline

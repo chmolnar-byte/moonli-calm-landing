@@ -1,8 +1,8 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { useReducedMotion, type MotionValue } from "framer-motion";
-import sleepImg from "@/assets/hero-sleep.png";
-import weeklyImg from "@/assets/hero-wochenbericht.png";
-import growthImg from "@/assets/hero-entwicklung.png";
+import sleepImg from "@/assets/hero-sleep.webp";
+import weeklyImg from "@/assets/hero-wochenbericht.webp";
+import growthImg from "@/assets/hero-entwicklung.webp";
 import { assetUrl } from "@/lib/assetUrl";
 import { useTheme } from "@/theme/ThemeContext";
 
@@ -33,8 +33,21 @@ const Hero3D = ({ progress, fallback }: Props) => {
   const [visible, setVisible] = useState(true);
   const wrapRef = useRef<HTMLDivElement>(null);
 
+  // The flat phones are already on screen. Fetch the heavy scene only once the page itself is done,
+  // and not at all when the visitor asked to save data.
   useEffect(() => {
-    setWebgl(supportsWebGL());
+    const { connection } = navigator as Navigator & { connection?: { saveData?: boolean } };
+    if (connection?.saveData) return;
+    let timer = 0;
+    const start = () => {
+      timer = window.setTimeout(() => setWebgl(supportsWebGL()), 300);
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => {
+      window.removeEventListener("load", start);
+      window.clearTimeout(timer);
+    };
   }, []);
 
   useEffect(() => {

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import GuideChrome from "@/components/react/GuideChrome";
+import { chromeMessages } from "@/i18n/chromeMessages";
 import { STORIES_DE } from "@/lib/storiesDe";
 import { SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
 
@@ -104,7 +105,7 @@ const jsonLd = {
   ogLocale="de_AT"
   jsonLd={jsonLd}
 >
-  <GuideChrome client:load language="de" languageHrefs={{ de: path }} />
+  <GuideChrome client:load language="de" messages={chromeMessages("de")} languageHrefs={{ de: path }} />
   <main class="container max-w-3xl py-28 md:py-32 px-4">
     <nav class="mb-6 text-sm text-muted-foreground" aria-label="Breadcrumb">
       <ol class="flex flex-wrap items-center gap-2">

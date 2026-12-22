@@ -1,5 +1,5 @@
 import { AbsoluteFill, Easing, Img, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import sleepShot from "@/assets/hero-sleep.png";
+import sleepShot from "@/assets/hero-sleep.webp";
 import { assetUrl } from "@/lib/assetUrl";
 
 export const SCENE_SIZE = 720;

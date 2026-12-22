@@ -333,7 +333,6 @@ const uiTr: Record<string, string> = {
   "cookies.banner.analyticsLabel": "İsteğe bağlı analiz çerezleri",
   "cookies.banner.analyticsDesc": "Moonli'nin nasıl kullanıldığını anonim olarak anlamamıza yardımcı olur; böylece uygulamayı aileler için geliştirebiliriz.",
 
-  "lang.prompt.title": "Dil seç",
   "lang.prompt.text": "Moonli'yi hangi dilde görmek istersin?",
   "lang.prompt.continue": "Devam",
   "lang.mediaNote": "Bu sayfadaki örnek görseller ve videolar Almancadır. Uygulamanın kendisi senin dilinde de çalışır.",
