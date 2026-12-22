@@ -3,6 +3,8 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
+  useRef,
   useState,
   type ReactNode,
 } from "react";
@@ -20,6 +22,9 @@ const CHOICE_KEY = "moonli_theme_choice_v2";
 
 const NIGHT_FROM_HOUR = 19;
 const NIGHT_UNTIL_HOUR = 7;
+
+/** useLayoutEffect warns when rendering on the server. */
+const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
@@ -73,10 +78,20 @@ const defaultContext: ThemeContextType = {
 };
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setThemeState] = useState<Theme>(readStoredTheme);
+  // The first render must match the server (always light), otherwise React throws the page away and
+  // rebuilds it. The real theme follows before the browser paints; <html> already has it from BaseLayout.
+  const [theme, setThemeState] = useState<Theme>("light");
+  const hydrated = useRef(false);
 
-  useEffect(() => {
-    applyThemeClass(theme);
+  useIsomorphicLayoutEffect(() => {
+    if (hydrated.current) {
+      applyThemeClass(theme);
+      return;
+    }
+    hydrated.current = true;
+    const real = readStoredTheme();
+    applyThemeClass(real);
+    setThemeState(real);
   }, [theme]);
 
   // Follow the clock while the page stays open: re-evaluate every minute.

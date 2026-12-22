@@ -10,6 +10,8 @@ type SceneProps = {
   /** When false the render loop stops, so an off-screen hero costs no GPU time. */
   active?: boolean;
   dark?: boolean;
+  /** Called once the phones have really been drawn. */
+  onReady?: () => void;
   textures: { sleep: string; weekly: string; growth: string };
 };
 
@@ -225,7 +227,8 @@ const Phone = ({ texture, body, shadow, position, rotation, scale = 1 }: PhonePr
   </group>
 );
 
-const Rig = ({ progress, textures }: SceneProps) => {
+const Rig = ({ progress, textures, onReady }: SceneProps) => {
+  const frames = useRef(0);
   const group = useRef<THREE.Group>(null);
   const left = useRef<THREE.Group>(null);
   const right = useRef<THREE.Group>(null);
@@ -245,6 +248,8 @@ const Rig = ({ progress, textures }: SceneProps) => {
   useEffect(() => () => { body.dispose(); shadow.dispose(); }, [body, shadow]);
 
   useFrame((state, delta) => {
+    // The third tick means two full frames are on screen, shaders and textures included.
+    if (frames.current < 3 && ++frames.current === 3) onReady?.();
     // On phones the canvas starts further down the page, so it is seen mid-scroll: move less to keep all three in frame.
     const p = progress.get() * (state.size.width / state.size.height < 0.9 ? 0.3 : 1);
     const px = state.pointer.x;
@@ -279,7 +284,7 @@ const Rig = ({ progress, textures }: SceneProps) => {
   );
 };
 
-const Hero3DScene = ({ progress, textures, active = true, dark = false }: SceneProps) => (
+const Hero3DScene = ({ progress, textures, active = true, dark = false, onReady }: SceneProps) => (
   <Canvas
     frameloop={active ? "always" : "never"}
     dpr={Math.min(2, Math.max(1.5, window.devicePixelRatio))}
@@ -296,7 +301,7 @@ const Hero3DScene = ({ progress, textures, active = true, dark = false }: SceneP
     <Clouds dark={dark} />
     <Sparkles count={50} scale={[7, 6, 3]} size={3} speed={0.3} color={dark ? "#ffe9b8" : "#e2a04e"} opacity={0.8} />
     <Suspense fallback={null}>
-      <Rig progress={progress} textures={textures} />
+      <Rig progress={progress} textures={textures} onReady={onReady} />
     </Suspense>
   </Canvas>
 );

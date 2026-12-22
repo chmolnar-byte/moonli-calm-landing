@@ -608,6 +608,11 @@
     background-repeat: no-repeat;
   }
 
+  /* The server always sends the light wrapper: at night, stay dark until the script swaps it for .night-sky. */
+  .dark .linen.bg-gradient-page:not(.guide-root) {
+    background: hsl(232 35% 10%);
+  }
+
   .magic-card {
     --magic-from: hsl(14 48% 46%);
     --magic-to: hsl(28 36% 62%);

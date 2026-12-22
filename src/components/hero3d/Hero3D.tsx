@@ -31,6 +31,8 @@ const Hero3D = ({ progress, fallback }: Props) => {
   const { theme } = useTheme();
   const [webgl, setWebgl] = useState<boolean | null>(null);
   const [visible, setVisible] = useState(true);
+  const [ready, setReady] = useState(false);
+  const [showFallback, setShowFallback] = useState(true);
   const wrapRef = useRef<HTMLDivElement>(null);
 
   // The flat phones are already on screen. Fetch the heavy scene only once the page itself is done,
@@ -58,9 +60,14 @@ const Hero3D = ({ progress, fallback }: Props) => {
     return () => io.disconnect();
   }, [webgl, reduceMotion]);
 
-  if (reduceMotion || webgl === null) return <>{fallback}</>;
+  // Keep the flat phones until the 3D ones are drawn, then drop them once the crossfade is over.
+  useEffect(() => {
+    if (!ready) return;
+    const id = window.setTimeout(() => setShowFallback(false), 700);
+    return () => window.clearTimeout(id);
+  }, [ready]);
 
-  if (!webgl) {
+  if (webgl === false && !reduceMotion) {
     return (
       <video
         className="mx-auto block aspect-square w-full max-w-[520px] rounded-[2rem]"
@@ -82,9 +89,18 @@ const Hero3D = ({ progress, fallback }: Props) => {
       role="img"
       aria-label="Moonli App unter dem Mond"
     >
-      <Suspense fallback={fallback}>
-        <Hero3DScene progress={progress} textures={textures} active={visible} dark={theme === "dark"} />
-      </Suspense>
+      {showFallback && (
+        <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-500 ${ready ? "pointer-events-none opacity-0" : ""}`}>
+          {fallback}
+        </div>
+      )}
+      {webgl && !reduceMotion && (
+        <div className={`absolute inset-0 transition-opacity duration-500 ${ready ? "" : "pointer-events-none opacity-0"}`}>
+          <Suspense fallback={null}>
+            <Hero3DScene progress={progress} textures={textures} active={visible} dark={theme === "dark"} onReady={() => setReady(true)} />
+          </Suspense>
+        </div>
+      )}
     </div>
   );
 };
