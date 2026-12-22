@@ -34,12 +34,12 @@ const CTAFooter = () => {
     <footer>
       <section id="download" className="py-16 md:py-24">
         <div className="container">
-          <div className="grid overflow-hidden rounded-[1.75rem] bg-[hsl(24_18%_12%)] lg:grid-cols-[minmax(0,1fr)_minmax(280px,0.92fr)]">
+          <div className="grid overflow-hidden night-surface rounded-[1.75rem] lg:grid-cols-[minmax(0,1fr)_minmax(280px,0.92fr)]">
             <div className="flex flex-col justify-center px-7 py-10 sm:px-12 sm:py-14 lg:py-16 lg:pr-8">
               <h2 className="max-w-[16ch] text-balance text-display-md text-[hsl(36_28%_96%)]">
                 {t("cta.title")}
               </h2>
-              <p className="mt-4 max-w-[34ch] text-base leading-relaxed text-[hsl(36_18%_78%)] sm:text-lg">
+              <p className="mt-4 max-w-[34ch] text-base leading-relaxed text-muted-foreground sm:text-lg">
                 {t("cta.subtitle")}
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

@@ -232,9 +232,9 @@ const HeroSection = () => {
             initial={motionInitial}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.55, ease: easeOut }}
-            className="text-left max-w-xl"
+            className="text-left"
           >
-            <h1 className="text-display-lg mb-4 text-balance text-foreground">
+            <h1 className="text-display-lg mb-5 text-balance text-foreground lg:text-[clamp(2.6rem,4.3vw,3.85rem)]">
               {t("hero.headline1")}
               <br />
               <span className="text-primary">{t("hero.headline2")}</span>

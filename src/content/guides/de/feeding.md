@@ -56,7 +56,7 @@ Was selten hilft: jede kleine Pause einzeln, eine Notiz zur Farbe eines Milchfle
 
 ### Stillprotokoll in der Nacht
 
-Nachts zählt, dass der Tipp groß genug ist für eine Hand, die schon das Baby hält. Ein Knopf für links, rechts oder Flasche ist dafür da. Du musst nicht tippen, während getrunken wird, und du musst auch nicht höflich eine ganze Maske ausfüllen. Ein Tipp, wenn es vorbei ist, reicht. Der Rest der Nacht darf dunkel bleiben.
+Nachts zählt, dass der Button groß genug ist für eine Hand, die schon das Baby hält. Ein Knopf für links, rechts oder Flasche ist dafür da. Du musst nicht tippen, während getrunken wird, und du musst auch nicht höflich eine ganze Maske ausfüllen. Einmal tippen, wenn es vorbei ist, reicht. Der Rest der Nacht darf dunkel bleiben.
 
 ### Derselbe Stand am Morgen
 
@@ -89,7 +89,7 @@ Seite, Dauer oder Menge stehen neben Schlaf und Windeln. Du siehst den Tag als F
 
 ### Quick-Buttons für die eine Hand
 
-Du legst fest, was ein Tipp erfasst. Wenn ihr nachts fast nur die Seite braucht, ist genau das der Knopf. Die Leiste folgt eurem Ablauf, nicht einer Vorlage, die für eine andere Familie gebaut wurde.
+Du legst fest, was ein Fingertipp erfasst. Wenn ihr nachts fast nur die Seite braucht, ist genau das der Knopf. Die Leiste folgt eurem Ablauf, nicht einer Vorlage, die für eine andere Familie gebaut wurde.
 
 ### Eine Erinnerung, wenn ihr sie wollt
 

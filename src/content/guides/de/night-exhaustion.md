@@ -52,7 +52,7 @@ Der NHS nennt Anzeichen, bei denen aus Müdigkeit etwas wird, das Hilfe braucht:
 
 ### Der Bildschirm bleibt dunkel
 
-Beim Stillen oder bei der Flasche muss das Telefon oft trotzdem her, weil dort die Zeit steht. Ein heller Grund macht die Augen und oft auch den Kopf wacher, als du es in dieser Minute brauchst. Dark Mode ist derselbe Tipp, weniger Licht. Du siehst die Zahl. Das Zimmer bleibt Nacht.
+Beim Stillen oder bei der Flasche muss das Telefon oft trotzdem her, weil dort die Zeit steht. Ein heller Grund macht die Augen und oft auch den Kopf wacher, als du es in dieser Minute brauchst. Dark Mode ist derselbe Fingertipp, weniger Licht. Du siehst die Zahl. Das Zimmer bleibt Nacht.
 
 ### Der Stand ist schon geschrieben
 

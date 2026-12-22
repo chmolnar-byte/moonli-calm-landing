@@ -1,6 +1,7 @@
 import PhoneDemoVideo from "@/components/PhoneDemoVideo";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { cn } from "@/lib/utils";
+import { Plus } from "lucide-react";
 import { useState } from "react";
 
 type StageVideo = {
@@ -121,11 +122,7 @@ const FeaturesSection = () => {
           </div>
 
           <div key={current.id} className="feature-swap">
-            <div className="relative mt-8 flex justify-center">
-              <div
-                aria-hidden
-                className="pointer-events-none absolute left-1/2 top-1/2 h-[108%] w-[108%] -translate-x-1/2 -translate-y-1/2 opacity-70 [background-image:radial-gradient(hsl(var(--foreground)/0.18)_0.7px,transparent_0.7px)] [background-size:14px_14px] [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_72%)]"
-              />
+            <div className="feature-stage-panel relative mt-8 flex justify-center rounded-[2rem] py-8">
               <PhoneDemoVideo
                 label={current.title}
                 poster={current.video.poster}
@@ -166,9 +163,8 @@ const FeaturesSection = () => {
                   aria-controls="feature-stage"
                   onClick={() => setActive(index)}
                   className={cn(
-                    "feature-topic group block w-full border-t border-border py-3.5 text-left sm:py-4",
-                    index === stages.length - 1 && "border-b",
-                    selected && "feature-topic--active border-foreground",
+                    "feature-topic group relative block w-full rounded-[1.5rem] border border-transparent px-7 py-4 text-left",
+                    selected && "feature-topic--active my-2 border-border bg-card py-7 shadow-[0_20px_44px_-32px_hsl(24_24%_12%/0.5)]",
                   )}
                 >
                   <span
@@ -176,11 +172,14 @@ const FeaturesSection = () => {
                       "feature-topic-title block font-semibold tracking-[-0.035em]",
                       selected
                         ? "text-[1.7rem] leading-[1.05] text-foreground sm:text-[2.15rem]"
-                        : "text-xl text-foreground/40 sm:text-2xl",
+                        : "pr-10 text-xl text-foreground/70 sm:text-2xl",
                     )}
                   >
                     {stage.title}
                   </span>
+                  {!selected && (
+                    <Plus className="absolute right-7 top-1/2 h-5 w-5 -translate-y-1/2 text-primary" aria-hidden />
+                  )}
                   {selected && (
                     <span className="mt-3 block max-w-[46ch]">
                       <span className="block text-sm font-semibold text-primary">{stage.kicker}</span>
@@ -188,9 +187,11 @@ const FeaturesSection = () => {
                         {stage.desc}
                       </span>
                       {stage.notes && (
-                        <span className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-foreground/75">
+                        <span className="mt-4 flex flex-wrap gap-2 text-sm font-semibold text-foreground/80">
                           {stage.notes.map((note) => (
-                            <span key={note}>{note}</span>
+                            <span key={note} className="rounded-full bg-foreground/[0.06] px-3 py-1.5">
+                              {note}
+                            </span>
                           ))}
                         </span>
                       )}
@@ -207,18 +208,16 @@ const FeaturesSection = () => {
             aria-labelledby={`feature-tab-${current.id}`}
             className="order-1 flex justify-center lg:order-2"
           >
-            <div key={current.id} className="feature-swap relative">
-              <div
-                aria-hidden
-                className="pointer-events-none absolute left-1/2 top-1/2 h-[108%] w-[108%] -translate-x-1/2 -translate-y-1/2 opacity-70 [background-image:radial-gradient(hsl(var(--foreground)/0.18)_0.7px,transparent_0.7px)] [background-size:14px_14px] [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_72%)]"
-              />
-              <PhoneDemoVideo
-                label={current.title}
-                poster={current.video.poster}
-                webm={current.video.webm}
-                mp4={current.video.mp4}
-                className={cn("demo-phone feature-stage-phone relative", current.video.maskClass)}
-              />
+            <div className="feature-stage-panel rounded-[2.5rem] px-14 py-10 xl:px-20">
+              <div key={current.id} className="feature-swap relative">
+                <PhoneDemoVideo
+                  label={current.title}
+                  poster={current.video.poster}
+                  webm={current.video.webm}
+                  mp4={current.video.mp4}
+                  className={cn("demo-phone feature-stage-phone relative", current.video.maskClass)}
+                />
+              </div>
             </div>
           </div>
         </div>

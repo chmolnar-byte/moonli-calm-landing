@@ -39,7 +39,7 @@ const de: PageCopy = {
   h1a: "Es ist 4:40.",
   h1b: "Du musst dir",
   h1c: "nichts merken.",
-  lede: "Schlaf, Stillen, Windeln. Ein Tipp. Dein Partner sieht denselben Stand, noch bevor du fragst.",
+  lede: "Schlaf, Stillen, Windeln. Einmal tippen. Dein Partner sieht denselben Stand, noch bevor du fragst.",
   beats: [
     {
       time: "04:40",
@@ -66,7 +66,7 @@ const de: PageCopy = {
   youTitle: "Halb fünf. Und du musst niemanden wecken, um zu fragen.",
   youBody: "Moonli ist für die Mutter, die den Überblick hat, auch wenn der Kopf voll ist.",
   facts: [
-    { label: "Ein Tipp", text: "Schlaf, Stillen, Windeln. So, wie eure Nacht wirklich läuft." },
+    { label: "Einmal tippen", text: "Schlaf, Stillen, Windeln. So, wie eure Nacht wirklich läuft." },
     { label: "Beide", text: "Dein Partner sieht denselben Stand. Live, auf seinem Handy." },
     { label: "0 €", text: "Das Tracking bleibt. Ohne Abo, ohne Kleingedrucktes am Schlaf." },
   ],

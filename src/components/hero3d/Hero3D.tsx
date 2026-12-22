@@ -4,6 +4,7 @@ import sleepImg from "@/assets/hero-sleep.png";
 import weeklyImg from "@/assets/hero-wochenbericht.png";
 import growthImg from "@/assets/hero-entwicklung.png";
 import { assetUrl } from "@/lib/assetUrl";
+import { useTheme } from "@/theme/ThemeContext";
 
 const Hero3DScene = lazy(() => import("./Hero3DScene"));
 
@@ -27,6 +28,7 @@ type Props = { progress: MotionValue<number>; fallback: ReactNode };
 /** WebGL hero; falls back to the flat phone mockup for reduced motion or no WebGL. */
 const Hero3D = ({ progress, fallback }: Props) => {
   const reduceMotion = useReducedMotion();
+  const { theme } = useTheme();
   const [webgl, setWebgl] = useState<boolean | null>(null);
   const [visible, setVisible] = useState(true);
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -63,12 +65,12 @@ const Hero3D = ({ progress, fallback }: Props) => {
   return (
     <div
       ref={wrapRef}
-      className="relative mx-auto h-[460px] w-full sm:-mx-16 sm:h-[700px] sm:w-[calc(100%+8rem)] [mask-image:radial-gradient(ellipse_at_center,black_52%,transparent_76%)]"
+      className="relative mx-auto h-[460px] w-full sm:-mx-16 sm:h-[700px] sm:w-[calc(100%+8rem)] [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,black_9%,black_91%,transparent),linear-gradient(to_bottom,transparent,black_9%,black_91%,transparent)]"
       role="img"
       aria-label="Moonli App unter dem Mond"
     >
       <Suspense fallback={fallback}>
-        <Hero3DScene progress={progress} textures={textures} active={visible} />
+        <Hero3DScene progress={progress} textures={textures} active={visible} dark={theme === "dark"} />
       </Suspense>
     </div>
   );

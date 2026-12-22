@@ -61,7 +61,7 @@ Viele Baby-Apps verlangen **10–16 € pro Monat** nur für Schlaftracking und 
 
 ### Schlaftracking & Tagesüberblick
 
-- Tagschlaf und Nachtschlaf mit einem Tipp starten und stoppen  
+- Tagschlaf und Nachtschlaf mit einem Fingertipp starten und stoppen  
 - Stillen, Fläschchen, Windeln und Wachstum am selben Ort  
 - Übersicht, wann dein Baby heute schon geschlafen hat – ohne Tabellen-Chaos  
 

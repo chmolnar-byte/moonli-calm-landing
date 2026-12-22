@@ -287,7 +287,7 @@
     margin: 0;
     border: 0;
     padding: 0;
-    background: hsl(24 16% 12% / 0.22);
+    background: hsl(24 16% 12% / 0.04);
     cursor: pointer;
     transition: background 180ms var(--ease-out);
   }
@@ -297,8 +297,8 @@
     align-items: center;
     gap: 0.4rem;
     border-radius: 999px;
-    background: hsl(36 42% 97% / 0.94);
-    color: hsl(24 16% 16%);
+    background: hsl(14 52% 48%);
+    color: hsl(36 42% 98%);
     padding: 0.5rem 0.9rem 0.5rem 0.72rem;
     font-size: 0.72rem;
     font-weight: 700;
@@ -319,7 +319,7 @@
 
   @media (hover: hover) and (pointer: fine) {
     .demo-play:hover {
-      background: hsl(24 16% 12% / 0.34);
+      background: hsl(24 16% 12% / 0.14);
     }
 
     .demo-play--pause:hover {
@@ -333,7 +333,7 @@
 
   @media (min-width: 1024px) {
     .feature-stage-phone {
-      width: min(34vw, 380px);
+      width: min(26vw, 310px);
     }
   }
 
@@ -368,8 +368,7 @@
 
   @media (hover: hover) and (pointer: fine) {
     .feature-topic:not(.feature-topic--active):hover {
-      border-color: hsl(var(--foreground) / 0.45);
-      background: hsl(var(--foreground) / 0.028);
+      background: hsl(var(--foreground) / 0.04);
     }
 
     .feature-topic:not(.feature-topic--active):hover .feature-topic-title {
@@ -387,6 +386,44 @@
     .feature-topic:not(.feature-topic--active):hover .feature-topic-title {
       transform: none;
     }
+  }
+
+  .feature-stage-panel {
+    background:
+      radial-gradient(circle at 50% 38%, hsl(40 80% 92%), transparent 62%),
+      linear-gradient(165deg, hsl(22 66% 84%), hsl(30 58% 88%));
+  }
+
+  .dark .feature-stage-panel,
+  .night-sky .feature-stage-panel {
+    background:
+      radial-gradient(circle at 50% 38%, hsl(232 34% 30%), transparent 64%),
+      linear-gradient(165deg, hsl(232 32% 19%), hsl(232 34% 15%));
+  }
+
+  /* Night surface shared by the "moments" band and the download panel; same navy as the app scenes. */
+  .night-surface {
+    --foreground: 40 60% 95%;
+    --muted-foreground: 228 26% 80%;
+    --card: 232 32% 23%;
+    --border: 230 28% 34%;
+    --primary: 18 72% 71%;
+    --primary-foreground: 232 44% 15%;
+    color: hsl(var(--foreground));
+    background:
+      radial-gradient(48rem 28rem at 88% 0%, hsl(258 48% 58% / 0.28), transparent 70%),
+      radial-gradient(60rem 40rem at 12% 0%, hsl(231 42% 32%), transparent 72%),
+      hsl(232 44% 18%);
+  }
+
+  .dark .night-surface,
+  .night-sky .night-surface {
+    --card: 232 30% 20%;
+    --border: 230 25% 30%;
+    --primary: 165 24% 62%;
+    background:
+      radial-gradient(48rem 28rem at 88% 0%, hsl(258 40% 58% / 0.16), transparent 70%),
+      hsl(232 36% 14%);
   }
 
   .promise-band {
@@ -451,40 +488,6 @@
     .quote-card {
       transition: none;
     }
-  }
-
-  .pricing-flag {
-    position: absolute;
-    top: 1.15rem;
-    right: 0;
-    z-index: 3;
-    margin: 0;
-    filter: drop-shadow(-8px 8px 12px hsl(24 28% 22% / 0.18));
-    pointer-events: none;
-  }
-
-  .pricing-flag-body {
-    display: block;
-    background: hsl(14 48% 42%);
-    color: hsl(36 42% 97%);
-    padding: 0.48rem 0.9rem 0.48rem 1.2rem;
-    font-size: 0.8125rem;
-    font-weight: 650;
-    letter-spacing: -0.015em;
-    line-height: 1;
-    white-space: nowrap;
-    clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%);
-  }
-
-  .dark .pricing-flag,
-  .night-sky .pricing-flag {
-    filter: drop-shadow(-8px 10px 14px hsl(232 40% 2% / 0.45));
-  }
-
-  .dark .pricing-flag-body,
-  .night-sky .pricing-flag-body {
-    background: hsl(var(--primary));
-    color: hsl(var(--primary-foreground));
   }
 
   .demo-phone--tracking {
@@ -584,8 +587,9 @@
 
   .linen .bg-gradient-page,
   .linen.bg-gradient-page {
-    background-color: hsl(36 22% 93%);
-    background-image: radial-gradient(ellipse at 78% 0%, hsl(14 42% 52% / 0.09), transparent 46%);
+    background-color: hsl(38 44% 94%);
+    background-image: radial-gradient(64rem 44rem at 78% 4rem, hsl(20 72% 66% / 0.2), transparent 72%);
+    background-repeat: no-repeat;
   }
 
   .magic-card {
@@ -643,52 +647,6 @@
 
   .night-sky .card-leaf {
     opacity: 0.42;
-  }
-
-  .pricing-flag {
-    position: absolute;
-    top: 0;
-    right: 0;
-    z-index: 12;
-    width: 7.25rem;
-  }
-
-  .pricing-flag__body {
-    background: hsl(var(--primary));
-    color: hsl(var(--primary-foreground));
-    text-align: center;
-    padding: 1rem 0.5rem 0.8rem;
-    font-size: 0.92rem;
-    font-weight: 800;
-    line-height: 1.12;
-    letter-spacing: 0.045em;
-    text-transform: uppercase;
-  }
-
-  .pricing-flag__notch {
-    width: 0;
-    height: 0;
-    margin: 0 auto;
-    border-left: 3.625rem solid transparent;
-    border-right: 3.625rem solid transparent;
-    border-top: 0.9rem solid hsl(var(--primary));
-  }
-
-  @media (min-width: 640px) {
-    .pricing-flag {
-      width: 8.75rem;
-    }
-
-    .pricing-flag__body {
-      padding: 1.15rem 0.55rem 0.9rem;
-      font-size: 1.05rem;
-    }
-
-    .pricing-flag__notch {
-      border-left-width: 4.375rem;
-      border-right-width: 4.375rem;
-      border-top-width: 1.05rem;
-    }
   }
 
   .night-sky {
@@ -812,7 +770,7 @@
   }
 
   .nav-glass {
-    background: hsl(36 22% 93% / 0.9);
+    background: hsl(38 44% 95% / 0.88);
     backdrop-filter: blur(18px) saturate(1.15);
     -webkit-backdrop-filter: blur(18px) saturate(1.15);
     border-bottom: 1px solid hsl(30 14% 70% / 0.45);

@@ -198,7 +198,7 @@ Ohne Notiz ist um halb neun alles weg. Wann war das letzte Schläfchen? Vor dem 
   </figure>
 </div>
 
-### Schlaf mit einem Tipp erfassen
+### Schlaf mit einem Fingertipp erfassen
 
 Du startest den Schlaf, wenn er wirklich beginnt, und stoppst ihn, wenn die Augen wieder offen sind. Stillen, Fläschchen, Windeln und Wachstum liegen daneben. Der Tag wird ein Bild, das du abends ansehen kannst, statt fünf Listen im Kopf zu halten.
 

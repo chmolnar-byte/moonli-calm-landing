@@ -10,6 +10,7 @@ import {
   SCENE_FPS,
   SCENE_FRAMES,
   SCENE_SIZE,
+  SCENE_STILL,
   WakeWindowScene,
   type OverviewCopy,
   type SyncCopy,
@@ -31,15 +32,15 @@ const copy: Record<Language, Copy> = {
       bullets: ["Richtwerte von 0 bis 12 Monaten", "Muster statt Rätselraten"],
     },
     overview: {
-      scene: { title: "Alles im Blick", sub: "Drei Dinge, ein Tipp pro Eintrag", more: "… und noch vieles mehr", chips: ["Wachstum", "Zahnen", "Krankheiten", "Abpumpen", "Beikost", "Vitamine", "Aktivitäten", "BLW", "Rezepte"], sleep: "Schlaf", sleepUnit: "heute", food: "Ernährung", foodUnit: "Mahlzeiten", diapers: "Windeln", diapersUnit: "gewechselt" },
+      scene: { title: "Alles im Blick", sub: "Einmal tippen, schon eingetragen", more: "… und noch vieles mehr", chips: ["Wachstum", "Zahnen", "Krankheiten", "Abpumpen", "Beikost", "Vitamine", "Aktivitäten", "BLW", "Rezepte"], sleep: "Schlaf", sleepUnit: "heute", food: "Ernährung", foodUnit: "Mahlzeiten", diapers: "Windeln", diapersUnit: "gewechselt" },
       kicker: "Tracking",
-      paragraphs: ["Schlaf, Ernährung und Windeln erfasst du mit einem Tipp. Der Tag wird ein Bild, das ihr abends ansehen könnt, statt fünf Listen im Kopf."],
+      paragraphs: ["Schlaf, Ernährung und Windeln erfasst du mit einem Fingertipp. Der Tag wird ein Bild, das ihr abends ansehen könnt, statt fünf Listen im Kopf."],
       bullets: ["Schlaf: Nacht und Schläfchen", "Ernährung: Stillen, Flasche, Beikost", "Windeln: jeder Wechsel zählt"],
     },
     sync: {
-      scene: { title: "1× bezahlen", sub: "Mama und Papa tracken gleichzeitig", parent1: "Mama", parent2: "Papa", evt1: "Schlaf gestartet", evt2: "Windel gewechselt" },
+      scene: { title: "Beide wissen Bescheid", sub: "Mama und Papa tracken gleichzeitig", parent1: "Mama", parent2: "Papa", evt1: "Schlaf gestartet", evt2: "Windel gewechselt" },
       kicker: "Eltern-Team",
-      paragraphs: ["Ihr bezahlt Premium einmal. Mama und Papa tracken jeweils auf dem eigenen Handy, in Echtzeit, ohne Nachfragen um 22 Uhr."],
+      paragraphs: ["Mama trägt ein, Papa sieht es sofort, und umgekehrt. Jeder auf dem eigenen Handy, in Echtzeit, ohne Nachfragen um 22 Uhr."],
       bullets: ["Echtzeit auf beiden Handys", "Care-Arbeit fair teilen"],
     },
   },
@@ -60,9 +61,9 @@ const copy: Record<Language, Copy> = {
       bullets: ["Sleep: night and naps", "Feeding: breast, bottle, solids", "Diapers: every change counts"],
     },
     sync: {
-      scene: { title: "Pay once", sub: "Mom and Dad track at the same time", parent1: "Mom", parent2: "Dad", evt1: "Sleep started", evt2: "Diaper changed" },
+      scene: { title: "Both always in the loop", sub: "Mom and Dad track at the same time", parent1: "Mom", parent2: "Dad", evt1: "Sleep started", evt2: "Diaper changed" },
       kicker: "Parent team",
-      paragraphs: ["You pay for Premium once. Mom and Dad each track on their own phone, in real time, with no \"when was the last feed?\" at 10 pm."],
+      paragraphs: ["Mom logs it, Dad sees it right away, and the other way round. Each on their own phone, in real time, with no \"when was the last feed?\" at 10 pm."],
       bullets: ["Real time on both phones", "Share care work fairly"],
     },
   },
@@ -83,9 +84,9 @@ const copy: Record<Language, Copy> = {
       bullets: ["Sueño: noche y siestas", "Comida: pecho, biberón, sólidos", "Pañales: cada cambio cuenta"],
     },
     sync: {
-      scene: { title: "Paga una vez", sub: "Mamá y papá registran a la vez", parent1: "Mamá", parent2: "Papá", evt1: "Sueño iniciado", evt2: "Pañal cambiado" },
+      scene: { title: "Los dos siempre al tanto", sub: "Mamá y papá registran a la vez", parent1: "Mamá", parent2: "Papá", evt1: "Sueño iniciado", evt2: "Pañal cambiado" },
       kicker: "Equipo de padres",
-      paragraphs: ["Pagáis Premium una sola vez. Mamá y papá registran cada uno en su móvil, en tiempo real, sin preguntar a las 22:00 cuándo fue la última toma."],
+      paragraphs: ["Mamá lo anota, papá lo ve al momento, y al revés. Cada uno en su móvil, en tiempo real, sin preguntar a las 22:00 cuándo fue la última toma."],
       bullets: ["Tiempo real en ambos móviles", "Reparto justo de cuidados"],
     },
   },
@@ -106,9 +107,9 @@ const copy: Record<Language, Copy> = {
       bullets: ["Sommeil : nuit et siestes", "Repas : sein, biberon, diversification", "Couches : chaque change compte"],
     },
     sync: {
-      scene: { title: "Payez une fois", sub: "Maman et papa notent en même temps", parent1: "Maman", parent2: "Papa", evt1: "Sommeil démarré", evt2: "Couche changée" },
+      scene: { title: "Tous les deux au courant", sub: "Maman et papa notent en même temps", parent1: "Maman", parent2: "Papa", evt1: "Sommeil démarré", evt2: "Couche changée" },
       kicker: "Équipe de parents",
-      paragraphs: ["Vous payez Premium une seule fois. Maman et papa notent chacun sur leur téléphone, en temps réel, sans demander à 22 h quand était le dernier repas."],
+      paragraphs: ["Maman note, papa le voit aussitôt, et inversement. Chacun sur son téléphone, en temps réel, sans demander à 22 h quand était le dernier repas."],
       bullets: ["Temps réel sur les deux téléphones", "Partager équitablement les soins"],
     },
   },
@@ -129,9 +130,9 @@ const copy: Record<Language, Copy> = {
       bullets: ["Сон: ночь и дневные сны", "Питание: грудь, бутылочка, прикорм", "Подгузники: каждая смена на счету"],
     },
     sync: {
-      scene: { title: "Платите один раз", sub: "Мама и папа ведут записи одновременно", parent1: "Мама", parent2: "Папа", evt1: "Сон начался", evt2: "Подгузник сменён" },
+      scene: { title: "Оба всегда в курсе", sub: "Мама и папа ведут записи одновременно", parent1: "Мама", parent2: "Папа", evt1: "Сон начался", evt2: "Подгузник сменён" },
       kicker: "Команда родителей",
-      paragraphs: ["Вы платите за Premium один раз. Мама и папа ведут записи каждый на своём телефоне, в реальном времени, без вопросов в 22:00."],
+      paragraphs: ["Мама записывает, папа сразу видит, и наоборот. Каждый на своём телефоне, в реальном времени, без вопросов в 22:00."],
       bullets: ["Реальное время на обоих телефонах", "Справедливо делить заботу"],
     },
   },
@@ -152,9 +153,9 @@ const copy: Record<Language, Copy> = {
       bullets: ["Sen: noc i drzemki", "Karmienie: pierś, butelka, posiłki stałe", "Pieluchy: każda zmiana się liczy"],
     },
     sync: {
-      scene: { title: "Płacisz raz", sub: "Mama i tata trackują jednocześnie", parent1: "Mama", parent2: "Tata", evt1: "Sen rozpoczęty", evt2: "Pielucha zmieniona" },
+      scene: { title: "Oboje na bieżąco", sub: "Mama i tata trackują jednocześnie", parent1: "Mama", parent2: "Tata", evt1: "Sen rozpoczęty", evt2: "Pielucha zmieniona" },
       kicker: "Zespół rodziców",
-      paragraphs: ["Za Premium płacisz raz. Mama i tata trackują każde na swoim telefonie, w czasie rzeczywistym, bez pytania o 22:00, kiedy było ostatnie karmienie."],
+      paragraphs: ["Mama zapisuje, tata od razu to widzi, i odwrotnie. Każde na swoim telefonie, w czasie rzeczywistym, bez pytania o 22:00, kiedy było ostatnie karmienie."],
       bullets: ["Czas rzeczywisty na obu telefonach", "Sprawiedliwy podział opieki"],
     },
   },
@@ -175,9 +176,9 @@ const copy: Record<Language, Copy> = {
       bullets: ["Uyku: gece ve şekerlemeler", "Beslenme: göğüs, biberon, ek gıda", "Bezler: her değişim önemli"],
     },
     sync: {
-      scene: { title: "Bir kez öde", sub: "Anne ve baba aynı anda takip eder", parent1: "Anne", parent2: "Baba", evt1: "Uyku başladı", evt2: "Bez değiştirildi" },
+      scene: { title: "İkiniz de her şeyden haberdar", sub: "Anne ve baba aynı anda takip eder", parent1: "Anne", parent2: "Baba", evt1: "Uyku başladı", evt2: "Bez değiştirildi" },
       kicker: "Ebeveyn ekibi",
-      paragraphs: ["Premium için bir kez ödersin. Anne ve baba her biri kendi telefonunda, gerçek zamanlı takip eder; akşam 10'da „son emzirme ne zamandı?“ diye sormaya gerek kalmaz."],
+      paragraphs: ["Anne kaydeder, baba anında görür; tersi de geçerli. Herkes kendi telefonunda, gerçek zamanlı takip eder; akşam 10'da „son emzirme ne zamandı?“ diye sormaya gerek kalmaz."],
       bullets: ["İki telefonda gerçek zamanlı", "Bakım işini adil paylaş"],
     },
   },
@@ -207,7 +208,7 @@ const ScenePlayer = ({ component, inputProps, label }: { component: ComponentTyp
       ref={wrap}
       role="img"
       aria-label={label}
-      className="overflow-hidden rounded-[2rem] border border-border/60 shadow-[0_24px_60px_-28px_hsl(var(--foreground)/0.5)]"
+      className="overflow-hidden rounded-[2rem] border border-border/60 shadow-[0_24px_60px_-28px_hsl(24_24%_12%/0.5)]"
     >
       <Player
         ref={ref}
@@ -220,7 +221,7 @@ const ScenePlayer = ({ component, inputProps, label }: { component: ComponentTyp
         loop
         controls={false}
         clickToPlay={false}
-        initialFrame={reduceMotion ? SCENE_FRAMES - 1 : 0}
+        initialFrame={reduceMotion ? SCENE_STILL : 0}
         style={{ width: "100%", aspectRatio: "1 / 1" }}
       />
     </div>

@@ -25,7 +25,7 @@ const LandingSurface = () => {
       className={`${isDark ? "night-sky" : "linen"} min-h-[100dvh] bg-gradient-page text-foreground`}
     >
       <div className="night-sky-stars fixed inset-0 z-0 pointer-events-none" />
-      <div className="pointer-events-none fixed inset-0 z-0 opacity-[0.22] mix-blend-multiply dark:mix-blend-soft-light dark:opacity-40">
+      <div className="pointer-events-none fixed inset-0 z-0 opacity-[0.09] mix-blend-multiply dark:mix-blend-soft-light dark:opacity-40">
         <NoiseTexture />
       </div>
 

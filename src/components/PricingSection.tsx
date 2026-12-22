@@ -81,15 +81,18 @@ const PricingSection = () => {
             </div>
           </MagicCard>
 
-          <div className="relative h-full">
-            <p className="pricing-flag">
-              <span className="pricing-flag-body">{t("pricing.premium.trialLead")}</span>
-            </p>
+          <div className="h-full">
             <MagicCard beam className="h-full">
               <div className="flex flex-1 flex-col bg-[radial-gradient(120%_55%_at_100%_0%,hsl(var(--primary)/0.12),transparent_62%)] p-7 sm:p-8">
-                <p className="inline-flex self-start rounded-full bg-primary/15 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-primary">
-                  {t("pricing.premium.mostSelected")}
-                </p>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="rounded-full bg-primary/15 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-primary">
+                    {t("pricing.premium.mostSelected")}
+                  </p>
+                  <p className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold leading-none text-primary-foreground shadow-[0_10px_22px_-12px_hsl(var(--primary))]">
+                    <Gift className="h-4 w-4 shrink-0" aria-hidden />
+                    {t("pricing.premium.trialLead")}
+                  </p>
+                </div>
                 <h3 className="mt-4 text-[30px] font-semibold leading-tight tracking-tight text-foreground">Moonli Premium</h3>
                 <div className="mt-2 flex items-end gap-1">
                   <span className="text-[46px] leading-none font-semibold text-foreground">5 €</span>

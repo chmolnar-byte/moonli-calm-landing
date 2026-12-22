@@ -84,7 +84,7 @@ const de: OverviewCopy = {
   features: {
     "sleep-tracking": {
       title: "Schlaf",
-      text: "Schlafbeginn und -ende mit einem Tipp. Am Abend siehst du, wann das letzte Schläfchen war.",
+      text: "Schlafbeginn und -ende mit einem Fingertipp. Am Abend siehst du, wann das letzte Schläfchen war.",
     },
     "wake-windows": {
       title: "Wachfenster",
@@ -108,7 +108,7 @@ const de: OverviewCopy = {
     },
     "quick-buttons": {
       title: "Quick-Buttons",
-      text: "Du legst fest, was ein Tipp erfasst. Der Alltag bestimmt die Leiste, nicht eine Vorlage.",
+      text: "Du legst fest, was ein Fingertipp erfasst. Der Alltag bestimmt die Leiste, nicht eine Vorlage.",
     },
     "parent-sync": {
       title: "Parent-Sync",
