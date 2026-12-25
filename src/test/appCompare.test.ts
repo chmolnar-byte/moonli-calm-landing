@@ -17,6 +17,10 @@ describe.each(["pregnancy", "baby"] as Phase[])("App-Vergleich %s", (phase) => {
     expect(after).toEqual(before);
   });
 
+  it("empfiehlt keine App, die es noch nicht gibt", () => {
+    expect(rank(defaultAnswers(phase)).some((r) => r.app.comingSoon)).toBe(false);
+  });
+
   it("filtert Sprache, Abo-Zwang und TK", () => {
     const list = rank({ ...defaultAnswers(phase), germanOnly: true, freeOnly: true, tk: false });
     expect(list.length).toBeGreaterThan(5);

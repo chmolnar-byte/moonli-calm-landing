@@ -30,6 +30,7 @@ const winners = [
   { label: "Funktionsumfang", app: winner({ priority: "needs" }) },
   { label: "Deutschland, Österreich, Schweiz", app: winner({ priority: "regional" }) },
 ];
+const soon = apps.some((a) => a.id === "moonli" && a.comingSoon);
 const share = moonliWinShare(phase);
 const sharePct = Math.round((share.wins / share.total) * 100);
 
@@ -100,7 +101,7 @@ const PRIORITIES: { value: Weight | "balanced"; label: string }[] = [
     <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">{c.intro}</p>
     <p class="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
       <strong>Werbung in eigener Sache:</strong> Moonli ist unsere App. Deshalb stehen die <a href="#regeln" class={link}>Regeln</a>
-      offen auf dieser Seite, und Moonli gewinnt nicht immer. Stand: {checked}.
+      offen auf dieser Seite{soon ? ". Moonli Schwangerschaft ist demnächst verfügbar und zählt bis dahin nicht mit." : ", und Moonli gewinnt nicht immer."} Stand: {checked}.
     </p>
 
     <section id="fragebogen" class="mt-8 rounded-[1.75rem] border border-border bg-card p-5 shadow-sm sm:p-8" aria-label="Fragebogen">
@@ -182,7 +183,9 @@ const PRIORITIES: { value: Weight | "balanced"; label: string }[] = [
       </dl>
       <p class="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
         Wir haben alle {share.total.toLocaleString("de-DE")} Kombinationen aus bis zu drei Wünschen, Schwerpunkt und Budget durchgerechnet.
-        Moonli liegt in {sharePct} % davon auf Platz 1, sonst gewinnt eine andere App.
+        {soon
+          ? "Moonli Schwangerschaft ist noch nicht dabei, weil sie erst demnächst verfügbar ist."
+          : `Moonli liegt in ${sharePct} % davon auf Platz 1, sonst gewinnt eine andere App.`}
       </p>
     </section>
 
@@ -190,8 +193,8 @@ const PRIORITIES: { value: Weight | "balanced"; label: string }[] = [
       <h2 id="neu" class="text-2xl font-bold text-balance text-[hsl(36_28%_96%)]">{c.newsTitle}</h2>
       {c.news.map((p) => <p class="mt-3 max-w-2xl leading-relaxed text-[hsl(36_28%_88%)]">{p}</p>)}
       <div class="mt-6 flex flex-wrap gap-3">
-        <a href={APP_STORE_URL} data-store="app_store" class={`${btn} bg-primary text-primary-foreground hover:bg-primary/90`}>Moonli im App Store</a>
-        <a href={GOOGLE_PLAY_URL} data-store="google_play" class={`${btn} border border-white/30 text-[hsl(36_28%_96%)] hover:bg-white/10`}>Moonli bei Google Play</a>
+        <a href={APP_STORE_URL} data-store="app_store" class={`${btn} bg-primary text-primary-foreground hover:bg-primary/90`}>{soon ? "Moonli Baby" : "Moonli"} im App Store</a>
+        <a href={GOOGLE_PLAY_URL} data-store="google_play" class={`${btn} border border-white/30 text-[hsl(36_28%_96%)] hover:bg-white/10`}>{soon ? "Moonli Baby" : "Moonli"} bei Google Play</a>
       </div>
     </section>
 
@@ -212,6 +215,7 @@ const PRIORITIES: { value: Weight | "balanced"; label: string }[] = [
               <tr class:list={["border-t border-border align-top text-muted-foreground", a.id === "moonli" && "bg-primary/[0.08]"]}>
                 <th scope="row" class="px-4 py-3 font-semibold text-foreground">
                   <a href={`#${a.id}`} class="underline-offset-4 hover:underline">{a.name}</a>
+                  {a.comingSoon && <span class="mt-1 block text-xs font-medium text-muted-foreground">demnächst verfügbar</span>}
                 </th>
                 <td class="px-4 py-3">{a.price}</td>
                 <td class="px-4 py-3">{a.ads ? "Ja" : "Nein"}</td>
@@ -245,7 +249,7 @@ const PRIORITIES: { value: Weight | "balanced"; label: string }[] = [
           <tbody>
             {apps.map((a) => (
               <tr class="border-t border-border">
-                <th scope="row" class="sticky left-0 z-10 bg-card px-4 py-3 text-left font-semibold text-foreground">{a.name}</th>
+                <th scope="row" class="sticky left-0 z-10 bg-card px-4 py-3 text-left font-semibold text-foreground">{a.name}{a.comingSoon && <span class="mt-1 block text-xs font-medium text-muted-foreground">demnächst</span>}</th>
                 {features.map(([key]) => {
                   const tier = a.features[key];
                   const mark = tier ? tierMark[tier] : { sign: "–", text: "nicht genannt" };
@@ -268,14 +272,14 @@ const PRIORITIES: { value: Weight | "balanced"; label: string }[] = [
         {apps.map((a) => (
           <article id={a.id} class="scroll-mt-28 py-7">
             <h3 class="text-xl font-bold text-foreground">
-              {a.name}{a.id === "moonli" && <span class="ml-2 text-sm font-medium text-muted-foreground">unsere App</span>}
+              {a.name}{a.id === "moonli" && <span class="ml-2 text-sm font-medium text-muted-foreground">unsere App{a.comingSoon && ", demnächst verfügbar"}</span>}
             </h3>
             <p class="mt-1 text-sm text-muted-foreground">{a.maker}, {a.seat}. {a.price}.</p>
             <p class="mt-3 leading-relaxed text-muted-foreground"><strong class="text-foreground">Gut: </strong>{a.good}</p>
             <p class="mt-2 leading-relaxed text-muted-foreground"><strong class="text-foreground">Weniger gut: </strong>{a.bad}</p>
             <p class="mt-2 leading-relaxed text-muted-foreground"><strong class="text-foreground">Passt für: </strong>{a.fit}</p>
             <a href={a.store} rel={a.id === "moonli" ? undefined : "nofollow noopener"} target="_blank" class="mt-3 inline-block text-sm font-semibold text-foreground underline underline-offset-4 hover:text-primary">
-              {a.name} im App Store
+              {a.comingSoon ? "Moonli Baby" : a.name} im App Store
             </a>
           </article>
         ))}

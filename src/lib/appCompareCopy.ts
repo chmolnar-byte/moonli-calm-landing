@@ -28,21 +28,21 @@ export const PAGE_COPY: Record<Phase, Copy> = {
     crumb: "Schwangerschafts-Apps",
     h1: `Die besten Schwangerschafts-Apps ${COMPARE_YEAR}`,
     intro:
-      "Beantworte vier kurze Fragen, dann siehst du, welche von 15 Apps zu dir passt, was sie kann und was sie kostet.",
+      "Beantworte vier kurze Fragen, dann siehst du, welche App zu dir passt, was sie kann und was sie kostet.",
     otherLink: "Baby schon da? Zum Vergleich der Baby-Apps",
-    newsTitle: "Neu: Moonli Schwangerschaft ist komplett kostenlos",
+    newsTitle: "Demnächst verfügbar: Moonli Schwangerschaft",
     news: [
-      "Mit Version 3.0 bekommt Moonli einen eigenen Teil für die Schwangerschaft. Lebensmittel-Ampel, Wehenmesser, Geburtsplan, Packlisten und Namenssuche zu zweit kosten nichts.",
-      "Fristen, Behörden, Elternzeit und Geld sind für Deutschland, Österreich und die Schweiz aufbereitet. Papa bekommt eine eigene Startseite und einen Geburtsbegleiter mit Notfallzeichen.",
+      "Mit Version 3.0 bekommt Moonli einen eigenen Teil für die Schwangerschaft. Lebensmittel-Ampel, Wehenmesser, Geburtsplan, Packlisten und Namenssuche zu zweit werden nichts kosten.",
+      "Fristen, Behörden, Elternzeit und Geld bereiten wir für Deutschland, Österreich und die Schweiz auf. Papa bekommt eine eigene Startseite und einen Geburtsbegleiter mit Notfallzeichen.",
     ],
     faq: [
       {
         q: "Welche Schwangerschafts-App ist wirklich kostenlos?",
-        a: "Ohne kostenpflichtige Funktionen kommen laut Store und Anbieter Moonli Schwangerschaft, Preglife, ELTERN und TK-BabyZeit (nur für TK-Versicherte) aus, auf Englisch auch BabyCenter und What to Expect. Bei Babelli kosten nur die Kurse etwas. Bis auf TK-BabyZeit zeigen alle diese Apps Werbung.",
+        a: "Ohne kostenpflichtige Funktionen kommen laut Store Preglife, ELTERN und TK-BabyZeit (nur für TK-Versicherte) aus, auf Englisch auch BabyCenter und What to Expect. Bei Babelli kosten nur die Kurse etwas. Bis auf TK-BabyZeit zeigen alle diese Apps Werbung. Moonli Schwangerschaft ist demnächst verfügbar und wird ebenfalls kostenlos sein.",
       },
       {
         q: "Welche Schwangerschafts-App eignet sich für Paare?",
-        a: "Moonli hat eine eigene Startseite für Papa, geteilte Aufgaben und eine Namenssuche mit gemeinsamen Treffern. Babelli gleicht Namen und Tagebuch mit dem Partner ab. HiMommy hat dafür die Begleit-App HiDaddy, bei Flo gehört der Partnerzugang zu Premium.",
+        a: "Babelli gleicht Namen und Tagebuch mit dem Partner ab. HiMommy hat dafür die Begleit-App HiDaddy, bei Flo gehört der Partnerzugang zu Premium. Moonli Schwangerschaft ist demnächst verfügbar und bekommt eine eigene Startseite für Papa, geteilte Aufgaben und eine Namenssuche mit gemeinsamen Treffern.",
       },
       {
         q: "Gibt es Keleya noch?",

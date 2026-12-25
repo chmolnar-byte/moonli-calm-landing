@@ -52,6 +52,8 @@ export const FEATURES = {
 } as const;
 
 export type AppEntry = {
+  /** Noch nicht im Store: steht als „demnächst“ in den Tabellen und zählt in keiner Rangliste. Beim Release entfernen. */
+  comingSoon?: boolean;
   id: string;
   name: string;
   store: string;
@@ -90,11 +92,12 @@ export const PREGNANCY_APPS: AppEntry[] = [
   {
     ...moonliBase,
     name: "Moonli Schwangerschaft",
+    comingSoon: true,
     model: "free",
-    price: "Schwangerschaftsteil komplett kostenlos",
+    price: "Demnächst verfügbar, dann komplett kostenlos",
     features: all("free", "weeks food kicks labor bag birthplan names partner admin after"),
-    good: "Alle Werkzeuge der Schwangerschaft sind gratis: Lebensmittel-Ampel mit über 100 Einträgen, Wehenmesser, Geburtsplan, Packlisten und ein Gesamtplan mit 65 Aufgaben für beide. Fristen, Behörden und Elternzeit gibt es für Deutschland, Österreich und die Schweiz. Papa hat eine eigene Startseite, und nach der Geburt wird daraus die Baby-App.",
-    bad: "Der Schwangerschaftsteil ist neu und hat noch kaum Store-Bewertungen. Es gibt kein 3D-Modell, keinen Geburtsvorbereitungskurs und kein Forum. Die Erklärvideos sind bisher nur auf Deutsch.",
+    good: "Geplant für Version 3.0, alles gratis: Lebensmittel-Ampel mit über 100 Einträgen, Wehenmesser, Geburtsplan, Packlisten und ein Gesamtplan mit 65 Aufgaben für beide. Dazu kommen Fristen, Behörden und Elternzeit für Deutschland, Österreich und die Schweiz und eine eigene Startseite für Papa. Nach der Geburt wird daraus die Baby-App.",
+    bad: "Der Schwangerschaftsteil ist noch nicht verfügbar. Es gibt kein 3D-Modell, keinen Geburtsvorbereitungskurs und kein Forum. Die Erklärvideos gibt es zum Start nur auf Deutsch.",
     fit: "Paare, die sich gemeinsam vorbereiten und dafür nichts zahlen wollen.",
   },
   {
@@ -386,6 +389,7 @@ export function rank(answers: Answers): Result[] {
   const sum = Object.values(weights).reduce((a, b) => a + b, 0);
 
   return APPS[answers.phase]
+    .filter((app) => !app.comingSoon)
     .filter((app) => (answers.tk || !app.tkOnly) && (!answers.germanOnly || app.german))
     .filter((app) => !(answers.freeOnly && app.model === "subscription"))
     .map((app) => {
