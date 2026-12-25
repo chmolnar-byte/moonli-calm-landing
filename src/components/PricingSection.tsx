@@ -30,8 +30,8 @@ const PlanRow = ({ label, state = "included", strong = false }: { label: string;
 const PricingSection = () => {
   const { t } = useLanguage();
 
-  const freeIncluded = [t("pricing.p.free.in1"), t("pricing.free.kb.title"), t("pricing.p.free.in3")];
-  const freeExcluded = ["noads", "partner", "kids", "solids"].map((key) => t(`pricing.p.prem.${key}`));
+  const freeIncluded = [t("pricing.p.free.in1"), t("pricing.p.free.nap"), t("pricing.free.kb.title"), t("pricing.p.free.in3")];
+  const freeExcluded = ["noads", "partner", "kids", "solids", "window"].map((key) => t(`pricing.p.prem.${key}`));
   const premiumItems = ["noads", "partner", "kids", "solids", "window", "report", "media", "parent"];
 
   return (

@@ -17,6 +17,7 @@ const FOOTER_TOPICS: TopicId[] = [
   "blw",
   "growth",
 ];
+import { COMPARE_PAGE_PATH } from "@/lib/appCompareCopy";
 import { OPEN_COOKIE_SETTINGS_EVENT } from "@/lib/cookieConsent";
 
 const bandGhost =
@@ -114,6 +115,20 @@ const CTAFooter = () => {
                 </a>
               </li>
             ))}
+            {contentLanguage === "de" && (
+              <>
+                <li>
+                  <a href={COMPARE_PAGE_PATH.pregnancy} className="hover:text-foreground transition-colors">
+                    Schwangerschafts-Apps im Vergleich
+                  </a>
+                </li>
+                <li>
+                  <a href={COMPARE_PAGE_PATH.baby} className="hover:text-foreground transition-colors">
+                    Baby-Apps im Vergleich
+                  </a>
+                </li>
+              </>
+            )}
             <li>
               <a href={featuresPath(contentLanguage)} className="hover:text-foreground transition-colors">
                 {t("nav.features")}

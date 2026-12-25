@@ -103,4 +103,4 @@ Zum Tag davor gehört oft auch, wann die letzte Mahlzeit war: mehr dazu im [Stil
 
 Wenn die Nächte plötzlich unruhiger werden: [Schlafregression beim Baby](/de/ratgeber/schlafregression-baby/) und die [4-Monats-Schlafregression](/de/ratgeber/schlafregression-4-monate/).
 
-Wenn du Napper oder Huckleberry gegen Moonli abwägst: [Kosten und Funktionen transparent vergleichen](/de/vergleich/napper-huckleberry/).
+Wenn du Napper oder Huckleberry gegen Moonli abwägst: [Kosten und Funktionen transparent vergleichen](/de/vergleich/napper-huckleberry/). Mehr Auswahl bietet der [Vergleich von 15 Baby-Apps](/de/vergleich/beste-baby-apps/).

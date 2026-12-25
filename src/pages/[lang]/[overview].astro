@@ -19,6 +19,7 @@ import {
 } from "@/lib/guidePaths";
 import { GUIDE_UI } from "@/lib/guideUi";
 import { comparePath } from "@/lib/comparePaths";
+import { COMPARE_PAGE_PATH, COMPARE_YEAR } from "@/lib/appCompareCopy";
 import { COMPARE_HUB_TEASER } from "@/lib/compareNapperHuckleberry";
 
 const FEATURES_LINK: Record<GuideLang, string> = {
@@ -150,6 +151,17 @@ const priorityLabel =
             class="font-semibold text-foreground underline-offset-4 hover:underline"
           >
             {COMPARE_HUB_TEASER[lang].link}
+          </a>
+        </p>
+      )}
+      {isIndex && lang === "de" && (
+        <p class="not-prose mb-10 text-sm leading-relaxed text-muted-foreground">
+          Welche App passt zu dir? Mit Fragebogen:{" "}
+          <a href={COMPARE_PAGE_PATH.pregnancy} class="font-semibold text-foreground underline-offset-4 hover:underline">
+            Beste Schwangerschafts-Apps {COMPARE_YEAR}
+          </a>{" "}und{" "}
+          <a href={COMPARE_PAGE_PATH.baby} class="font-semibold text-foreground underline-offset-4 hover:underline">
+            Beste Baby-Apps {COMPARE_YEAR}
           </a>
         </p>
       )}

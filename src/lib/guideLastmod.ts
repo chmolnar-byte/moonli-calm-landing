@@ -2,6 +2,8 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import { SITE_ORIGIN } from "./seo";
+import { APPS_CHECKED_AT } from "./appCompare";
+import { COMPARE_PAGE_PATH } from "./appCompareCopy";
 import {
   FEATURES_SLUG,
   GUIDE_LANGS,
@@ -71,6 +73,9 @@ function index(): Map<string, string> {
   for (const lang of GUIDE_LANGS) {
     cache.set(`/${lang}/${FEATURES_SLUG[lang]}`, "2026-10-02");
     cache.set(`/${lang}/${GUIDE_SECTION[lang]}`, "2026-10-02");
+  }
+  for (const path of Object.values(COMPARE_PAGE_PATH)) {
+    cache.set(path.replace(/\/+$/, ""), APPS_CHECKED_AT);
   }
   return cache;
 }

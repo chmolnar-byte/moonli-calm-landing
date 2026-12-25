@@ -1,7 +1,7 @@
 import type { GuideLang } from "./guidePaths";
 import { topicPath } from "./guidePaths";
 
-export const COMPARE_CHECKED_AT = "2026-11-02";
+export const COMPARE_CHECKED_AT = "2026-12-25";
 
 type Cell = { napper: string; huckleberry: string; moonli: string };
 type Faq = { q: string; a: string };
@@ -75,22 +75,22 @@ const sharedPrices = {
   },
   paid: {
     napper: {
-      de: 'Unlimited ca. <strong class="text-foreground">69,99 USD / Jahr</strong>',
-      en: 'Unlimited about <strong class="text-foreground">$69.99 / year</strong>',
-      es: 'Unlimited aprox. <strong class="text-foreground">69,99 USD / año</strong>',
-      fr: 'Unlimited env. <strong class="text-foreground">69,99 USD / an</strong>',
-      ru: 'Unlimited ≈ <strong class="text-foreground">69,99 USD / год</strong>',
-      pl: "Unlimited ok. <strong class=\"text-foreground\">69,99 USD / rok</strong>",
-      tr: "Unlimited yaklaşık <strong class=\"text-foreground\">69,99 USD / yıl</strong>",
+      de: 'Unlimited <strong class="text-foreground">44,99 € / Jahr</strong>',
+      en: 'Unlimited <strong class="text-foreground">€44.99 / year</strong>',
+      es: 'Unlimited <strong class="text-foreground">44,99 € / año</strong>',
+      fr: 'Unlimited <strong class="text-foreground">44,99 € / an</strong>',
+      ru: 'Unlimited <strong class="text-foreground">44,99 € / год</strong>',
+      pl: 'Unlimited <strong class="text-foreground">44,99 € / rok</strong>',
+      tr: 'Unlimited <strong class="text-foreground">44,99 € / yıl</strong>',
     },
     huckleberry: {
-      de: 'Plus ca. <strong class="text-foreground">11,99 USD / Monat</strong> · Premium darüber',
-      en: 'Plus about <strong class="text-foreground">$11.99 / month</strong> · Premium above that',
-      es: 'Plus aprox. <strong class="text-foreground">11,99 USD / mes</strong> · Premium por encima',
-      fr: 'Plus env. <strong class="text-foreground">11,99 USD / mois</strong> · Premium au-dessus',
-      ru: 'Plus ≈ <strong class="text-foreground">11,99 USD / месяц</strong> · Premium выше',
-      pl: "Plus ok. <strong class=\"text-foreground\">11,99 USD / miesiąc</strong> · wyżej Premium",
-      tr: "Plus yaklaşık <strong class=\"text-foreground\">11,99 USD / ay</strong> · üstünde Premium",
+      de: 'Plus <strong class="text-foreground">69,99 € / Jahr</strong><span class="mt-1 block text-xs">oder ab 11,99 € / Monat · Premium ab 118,99 € / Jahr</span>',
+      en: 'Plus <strong class="text-foreground">€69.99 / year</strong><span class="mt-1 block text-xs">or from €11.99 / month · Premium from €118.99 / year</span>',
+      es: 'Plus <strong class="text-foreground">69,99 € / año</strong><span class="mt-1 block text-xs">o desde 11,99 € / mes · Premium desde 118,99 € / año</span>',
+      fr: 'Plus <strong class="text-foreground">69,99 € / an</strong><span class="mt-1 block text-xs">ou dès 11,99 € / mois · Premium dès 118,99 € / an</span>',
+      ru: 'Plus <strong class="text-foreground">69,99 € / год</strong><span class="mt-1 block text-xs">или от 11,99 € / месяц · Premium от 118,99 € / год</span>',
+      pl: 'Plus <strong class="text-foreground">69,99 € / rok</strong><span class="mt-1 block text-xs">lub od 11,99 € / miesiąc · Premium od 118,99 € / rok</span>',
+      tr: 'Plus <strong class="text-foreground">69,99 € / yıl</strong><span class="mt-1 block text-xs">veya aylık 11,99 €’dan, Premium yıllık 118,99 €’dan başlayan fiyatlarla</span>',
     },
     moonli: {
       de: "<strong>5 € / Monat</strong> im Jahresabo<span class=\"mt-1 block text-xs text-muted-foreground\">oder 7 € / Monat monatlich kündbar · 1 Monat testen</span>",
@@ -104,22 +104,22 @@ const sharedPrices = {
   },
   yearly: {
     napper: {
-      de: "~70 USD Unlimited",
-      en: "~$70 Unlimited",
-      es: "~70 USD Unlimited",
-      fr: "~70 USD Unlimited",
-      ru: "~70 USD Unlimited",
-      pl: "~70 USD Unlimited",
-      tr: "~70 USD Unlimited",
+      de: '44,99 € Unlimited',
+      en: '€44.99 Unlimited',
+      es: '44,99 € Unlimited',
+      fr: '44,99 € Unlimited',
+      ru: '44,99 € Unlimited',
+      pl: '44,99 € Unlimited',
+      tr: '44,99 € Unlimited',
     },
     huckleberry: {
-      de: "~144 USD Plus (12×11,99)",
-      en: "~$144 Plus (12×11.99)",
-      es: "~144 USD Plus (12×11,99)",
-      fr: "~144 USD Plus (12×11,99)",
-      ru: "~144 USD Plus (12×11,99)",
-      pl: "~144 USD Plus (12×11,99)",
-      tr: "~144 USD Plus (12×11,99)",
+      de: '69,99 € Plus',
+      en: '€69.99 Plus',
+      es: '69,99 € Plus',
+      fr: '69,99 € Plus',
+      ru: '69,99 € Plus',
+      pl: '69,99 € Plus',
+      tr: '69,99 € Plus',
     },
     moonli: {
       de: "<strong>~60 €</strong> Premium Jahresabo – oder <strong>0 €</strong>",
@@ -154,7 +154,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   de: {
     seoTitle: "Moonli vs Napper vs Huckleberry: Kosten & Funktionen",
     description:
-      "Transparenter Vergleich: Was kostet Napper, Huckleberry und Moonli – und welche Features bleiben bei Moonli dauerhaft kostenlos? Stand November 2026.",
+      "Transparenter Vergleich: Was kostet Napper, Huckleberry und Moonli – und welche Features bleiben bei Moonli dauerhaft kostenlos? Stand Dezember 2026.",
     kicker: "Vergleich",
     breadcrumbHome: "Start",
     breadcrumbGuides: "Ratgeber",
@@ -163,7 +163,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `Du suchst eine <strong class="text-foreground font-semibold">Napper-Alternative</strong> oder vergleichst Huckleberry? Hier stehen Kosten und Funktionen nebeneinander – ohne Marketing-Nebel. Stand der Konkurrenzpreise: ${COMPARE_CHECKED_AT} (Quellen verlinkt; Beträge können sich ändern).`,
     costsTitle: "Kosten im Überblick",
     costsLead:
-      "Der größte Unterschied: Bei Moonli bleibt das Kern-Tracking dauerhaft gratis. Bei Napper und Huckleberry sitzen Schlafplan, Vorhersagen und viele Statistiken hinter dem Abo.",
+      "Basis-Tracking gibt es bei allen drei Apps gratis. Moonli und Napper geben auch ohne Abo eine Schlaf-Orientierung nach Alter. Persönliche Schlafprognosen kosten bei allen dreien extra.",
     priceCol: "Preis",
     recommended: "Empfohlen",
     freeRow: "Free",
@@ -174,7 +174,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("de", "yearly"),
     sourceLabel: "Quelle",
     costsNoteHtml:
-      'USD-Preise der Konkurrenz ohne Umrechnung und ohne Store-Steuern. Moonli-Preise wie auf <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
+      'Napper laut Website, Huckleberry laut deutschem App Store. Je nach Land und Store können andere Preise und Pakete gelten. Moonli-Preise wie auf <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
     featuresTitle: "Funktionen: worauf es ankommt",
     featuresLead:
       "Napper und Huckleberry sind stark bei Schlafplänen und Vorhersagen. Moonli ist stark, wenn ihr den Tag zu zweit trackt, Stillen und später Beikost braucht – und nicht für jedes Statistik-Feature zahlen wollt.",
@@ -185,7 +185,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "Schlafplan / Vorhersage",
         napper: "Stärke: altersbasierter Plan & Personalisierung",
         huckleberry: "Stärke: SweetSpot® & Schedule Creator (Plus/Premium)",
-        moonli: "Wachfenster-Orientierung & Tagesplan (Premium)",
+        moonli: "Nächstes Schläfchen nach Alter · kostenlos. Tagesansicht & persönliches Schlaffenster · Premium",
       },
       { label: "Stillen & Flasche", napper: "Tracking möglich", huckleberry: "Tracking möglich", moonli: "Stillprotokoll · kostenlos" },
       { label: "Beikost / BLW", napper: "Eher Nebenrolle", huckleberry: "Logging möglich, kein BLW-Fokus", moonli: "Teller, 100+ Zutaten, eigene Rezepte" },
@@ -214,7 +214,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "Für wen welche App?",
     forWhom: [
       { name: "Napper", text: ", wenn ihr vor allem einen festen Schlafplan und Vorhersagen wollt und dafür ein Jahresabo akzeptiert." },
-      { name: "Huckleberry", text: ", wenn ihr SweetSpot®, Insights und ggf. Expert-Pläne sucht und den monatlichen US-Preis mitgeht." },
+      { name: "Huckleberry", text: ", wenn ihr SweetSpot®, Insights und ggf. Expert-Pläne sucht und dafür ein Abo bezahlt." },
       {
         name: "Moonli",
         text: ", wenn Tracking dauerhaft kostenlos bleiben soll, beide Eltern denselben Stand brauchen, Stillen sowie später Beikost/BLW genauso zählen wie Schlaf – und die Daten in der EU liegen sollen.",
@@ -254,7 +254,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   en: {
     seoTitle: "Moonli vs Napper vs Huckleberry: pricing & features",
     description:
-      "A clear comparison of Napper, Huckleberry and Moonli – what you pay, what stays free, and where data is hosted. Checked November 2026.",
+      "A clear comparison of Napper, Huckleberry and Moonli – what you pay, what stays free, and where data is hosted. Checked December 2026.",
     kicker: "Compare",
     breadcrumbHome: "Home",
     breadcrumbGuides: "Guides",
@@ -263,7 +263,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `Looking for a <strong class="text-foreground font-semibold">Napper alternative</strong> or weighing Huckleberry? Costs and features side by side – no marketing fog. Competitor prices checked ${COMPARE_CHECKED_AT} (sources linked; amounts can change).`,
     costsTitle: "Pricing at a glance",
     costsLead:
-      "The big difference: Moonli keeps core tracking free forever. With Napper and Huckleberry, schedules, predictions and many stats sit behind a subscription.",
+      "All three apps offer basic tracking for free. Moonli and Napper also give age-based sleep guidance without a subscription. Personal sleep predictions cost extra in all three.",
     priceCol: "Price",
     recommended: "Recommended",
     freeRow: "Free",
@@ -274,7 +274,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("en", "yearly"),
     sourceLabel: "Source",
     costsNoteHtml:
-      'Competitor USD prices without FX conversion or store taxes. Moonli prices as on <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
+      'Napper as listed on its website, Huckleberry as listed in the German App Store. Prices and packages can differ by country and store. Moonli prices as on <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
     featuresTitle: "Features that matter",
     featuresLead:
       "Napper and Huckleberry shine at sleep schedules and predictions. Moonli shines when you track together, need feeding later solids/BLW, and do not want to pay for every stats feature.",
@@ -285,7 +285,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "Schedule / prediction",
         napper: "Strength: age-based plan & personalization",
         huckleberry: "Strength: SweetSpot® & Schedule Creator (Plus/Premium)",
-        moonli: "Wake-window guidance & day plan (Premium)",
+        moonli: "Next nap by age · free. Full day view & personal sleep window · Premium",
       },
       { label: "Breastfeeding & bottles", napper: "Tracking available", huckleberry: "Tracking available", moonli: "Feeding log · free" },
       { label: "Solids / BLW", napper: "Secondary", huckleberry: "Logging possible, not BLW-first", moonli: "Plate, 100+ ingredients, own recipes" },
@@ -314,7 +314,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "Which app for whom?",
     forWhom: [
       { name: "Napper", text: " if you mainly want a firm sleep schedule and predictions and accept a yearly subscription." },
-      { name: "Huckleberry", text: " if you want SweetSpot®, insights and maybe expert plans and accept the US monthly price." },
+      { name: "Huckleberry", text: " if you want SweetSpot®, insights and maybe expert plans and accept a subscription." },
       {
         name: "Moonli",
         text: " if tracking should stay free forever, both parents need the same view, feeding and later solids/BLW matter as much as sleep – and you want data hosted in the EU.",
@@ -354,7 +354,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   es: {
     seoTitle: "Moonli vs Napper vs Huckleberry: precios y funciones",
     description:
-      "Comparación clara de Napper, Huckleberry y Moonli: qué pagas, qué sigue gratis y dónde se alojan los datos. Revisado noviembre 2026.",
+      "Comparación clara de Napper, Huckleberry y Moonli: qué pagas, qué sigue gratis y dónde se alojan los datos. Revisado diciembre 2026.",
     kicker: "Comparación",
     breadcrumbHome: "Inicio",
     breadcrumbGuides: "Guías",
@@ -363,7 +363,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `¿Buscas una <strong class="text-foreground font-semibold">alternativa a Napper</strong> o comparas Huckleberry? Costes y funciones lado a lado, sin niebla de marketing. Precios de la competencia revisados el ${COMPARE_CHECKED_AT} (fuentes enlazadas; pueden cambiar).`,
     costsTitle: "Costes de un vistazo",
     costsLead:
-      "La gran diferencia: en Moonli el seguimiento esencial sigue gratis para siempre. En Napper y Huckleberry, planes, predicciones y muchas estadísticas van tras la suscripción.",
+      "Las tres apps ofrecen el seguimiento básico gratis. Moonli y Napper también orientan sobre el sueño según la edad sin suscripción. Las predicciones de sueño personales se pagan en las tres.",
     priceCol: "Precio",
     recommended: "Recomendado",
     freeRow: "Gratis",
@@ -374,7 +374,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("es", "yearly"),
     sourceLabel: "Fuente",
     costsNoteHtml:
-      'Precios USD de la competencia sin conversión ni impuestos de tienda. Precios Moonli en <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
+      'Napper según su web, Huckleberry según la App Store alemana. Los precios y paquetes pueden variar según el país y la tienda. Precios Moonli en <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
     featuresTitle: "Funciones que importan",
     featuresLead:
       "Napper y Huckleberry destacan en planes y predicciones de sueño. Moonli destaca si trackeáis en pareja, necesitáis lactancia y luego BLW, y no queréis pagar cada estadística.",
@@ -385,7 +385,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "Plan / predicción",
         napper: "Fuerte: plan por edad y personalización",
         huckleberry: "Fuerte: SweetSpot® y Schedule Creator (Plus/Premium)",
-        moonli: "Orientación de ventanas de sueño y plan del día (Premium)",
+        moonli: "Próxima siesta según la edad · gratis. Vista del día y ventana de sueño personal · Premium",
       },
       { label: "Lactancia y biberón", napper: "Seguimiento posible", huckleberry: "Seguimiento posible", moonli: "Registro de tomas · gratis" },
       { label: "Complementaria / BLW", napper: "Secundario", huckleberry: "Registro posible, sin foco BLW", moonli: "Plato, +100 ingredientes, recetas propias" },
@@ -414,7 +414,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "¿Para quién cada app?",
     forWhom: [
       { name: "Napper", text: " si queréis sobre todo un plan de sueño fijo y predicciones y aceptáis un abono anual." },
-      { name: "Huckleberry", text: " si buscáis SweetSpot®, insights y quizá planes expert y asumís el precio mensual US." },
+      { name: "Huckleberry", text: " si buscáis SweetSpot®, insights y quizá planes expert y aceptáis una suscripción." },
       {
         name: "Moonli",
         text: " si el tracking debe seguir gratis, ambos padres necesitan la misma vista, la lactancia y luego el BLW importan tanto como el sueño – y los datos deben estar en la UE.",
@@ -454,7 +454,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   fr: {
     seoTitle: "Moonli vs Napper vs Huckleberry : prix et fonctions",
     description:
-      "Comparaison claire de Napper, Huckleberry et Moonli – ce que vous payez, ce qui reste gratuit, et où sont hébergées les données. Vérifié novembre 2026.",
+      "Comparaison claire de Napper, Huckleberry et Moonli – ce que vous payez, ce qui reste gratuit, et où sont hébergées les données. Vérifié décembre 2026.",
     kicker: "Comparaison",
     breadcrumbHome: "Accueil",
     breadcrumbGuides: "Guides",
@@ -463,7 +463,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `Vous cherchez une <strong class="text-foreground font-semibold">alternative à Napper</strong> ou comparez Huckleberry ? Coûts et fonctions côte à côte, sans brouillard marketing. Prix concurrents vérifiés le ${COMPARE_CHECKED_AT} (sources liées ; montants susceptibles de changer).`,
     costsTitle: "Les coûts en un coup d’œil",
     costsLead:
-      "La grande différence : chez Moonli, le suivi essentiel reste gratuit pour toujours. Chez Napper et Huckleberry, planning, prédictions et beaucoup de stats sont derrière l’abonnement.",
+      "Les trois apps proposent le suivi de base gratuitement. Moonli et Napper donnent aussi des repères de sommeil selon l’âge sans abonnement. Les prédictions de sommeil personnalisées sont payantes dans les trois.",
     priceCol: "Prix",
     recommended: "Recommandé",
     freeRow: "Gratuit",
@@ -474,7 +474,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("fr", "yearly"),
     sourceLabel: "Source",
     costsNoteHtml:
-      'Prix USD des concurrents sans conversion ni taxes store. Prix Moonli sur <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
+      'Napper d’après son site, Huckleberry d’après l’App Store allemand. Prix et formules peuvent varier selon le pays et le store. Prix Moonli sur <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
     featuresTitle: "Les fonctions qui comptent",
     featuresLead:
       "Napper et Huckleberry excellent sur les plannings et prédictions de sommeil. Moonli brille si vous suivez à deux, avez besoin de l’allaitement puis du BLW, et ne voulez pas payer chaque statistique.",
@@ -485,7 +485,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "Planning / prédiction",
         napper: "Point fort : plan selon l’âge & personnalisation",
         huckleberry: "Point fort : SweetSpot® & Schedule Creator (Plus/Premium)",
-        moonli: "Repères de fenêtres d’éveil & plan du jour (Premium)",
+        moonli: "Prochaine sieste selon l’âge · gratuit. Vue de la journée et fenêtre de sommeil personnalisée · Premium",
       },
       { label: "Allaitement & biberon", napper: "Suivi possible", huckleberry: "Suivi possible", moonli: "Journal des tétées · gratuit" },
       { label: "Diversification / BLW", napper: "Secondaire", huckleberry: "Journal possible, pas BLW-first", moonli: "Assiette, 100+ aliments, recettes perso" },
@@ -514,7 +514,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "Pour qui quelle app ?",
     forWhom: [
       { name: "Napper", text: " si vous voulez surtout un planning sommeil ferme et des prédictions, et acceptez un abonnement annuel." },
-      { name: "Huckleberry", text: " si vous voulez SweetSpot®, des insights et éventuellement des plans experts, au tarif mensuel US." },
+      { name: "Huckleberry", text: " si vous voulez SweetSpot®, des insights et éventuellement des plans experts, avec un abonnement." },
       {
         name: "Moonli",
         text: " si le suivi doit rester gratuit, les deux parents ont besoin de la même vue, l’allaitement puis le BLW comptent autant que le sommeil – et les données doivent rester dans l’UE.",
@@ -554,7 +554,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   ru: {
     seoTitle: "Moonli vs Napper vs Huckleberry: цены и функции",
     description:
-      "Прозрачное сравнение Napper, Huckleberry и Moonli: сколько стоит, что остаётся бесплатным и где хранятся данные. Проверено в ноябре 2026.",
+      "Прозрачное сравнение Napper, Huckleberry и Moonli: сколько стоит, что остаётся бесплатным и где хранятся данные. Проверено в декабре 2026.",
     kicker: "Сравнение",
     breadcrumbHome: "Главная",
     breadcrumbGuides: "Гид",
@@ -563,7 +563,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `Ищете <strong class="text-foreground font-semibold">альтернативу Napper</strong> или сравниваете Huckleberry? Цены и функции рядом — без маркетингового тумана. Цены конкурентов проверены ${COMPARE_CHECKED_AT} (источники по ссылкам; суммы могут меняться).`,
     costsTitle: "Цены одним взглядом",
     costsLead:
-      "Главное отличие: в Moonli базовый трекинг остаётся бесплатным навсегда. У Napper и Huckleberry планы, прогнозы и много статистики — за подпиской.",
+      "Базовый трекинг бесплатен во всех трёх приложениях. Moonli и Napper также без подписки дают ориентиры сна по возрасту. Персональные прогнозы сна платные во всех трёх.",
     priceCol: "Цена",
     recommended: "Рекомендуем",
     freeRow: "Бесплатно",
@@ -574,7 +574,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("ru", "yearly"),
     sourceLabel: "Источник",
     costsNoteHtml:
-      'USD-цены конкурентов без конвертации и налогов стора. Цены Moonli: <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
+      'Napper — по данным сайта, Huckleberry — по данным немецкого App Store. Цены и пакеты зависят от страны и магазина. Цены Moonli: <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
     featuresTitle: "Функции, которые важны",
     featuresLead:
       "Napper и Huckleberry сильны в планах сна и прогнозах. Moonli — когда трекаете вдвоём, нужны кормление и позже прикорм/BLW, и не хотите платить за каждую статистику.",
@@ -585,7 +585,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "План / прогноз",
         napper: "Сильная сторона: план по возрасту и персонализация",
         huckleberry: "Сильная сторона: SweetSpot® и Schedule Creator (Plus/Premium)",
-        moonli: "Ориентиры окон бодрствования и план дня (Premium)",
+        moonli: "Следующий сон по возрасту · бесплатно. Обзор дня и персональное окно сна · Premium",
       },
       { label: "Грудное и бутылочка", napper: "Трекинг возможен", huckleberry: "Трекинг возможен", moonli: "Дневник кормлений · бесплатно" },
       { label: "Прикорм / BLW", napper: "Второстепенно", huckleberry: "Лог возможен, без фокуса BLW", moonli: "Тарелка, 100+ продуктов, свои рецепты" },
@@ -614,7 +614,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "Кому какое приложение?",
     forWhom: [
       { name: "Napper", text: ", если нужен жёсткий план сна и прогнозы и вы готовы к годовой подписке." },
-      { name: "Huckleberry", text: ", если хотите SweetSpot®, инсайты и, возможно, экспертные планы по месячной US-цене." },
+      { name: "Huckleberry", text: ", если хотите SweetSpot®, инсайты и, возможно, экспертные планы и готовы к подписке." },
       {
         name: "Moonli",
         text: ", если трекинг должен оставаться бесплатным, обоим родителям нужна одна картина дня, кормление и позже прикорм/BLW важны так же, как сон — и данные должны быть в ЕС.",
@@ -654,7 +654,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   pl: {
     seoTitle: "Moonli vs Napper vs Huckleberry: ceny i funkcje",
     description:
-      "Przejrzyste porównanie Napper, Huckleberry i Moonli: ile płacisz, co zostaje bezpłatne i gdzie przechowywane są dane. Stan: listopad 2026.",
+      "Przejrzyste porównanie Napper, Huckleberry i Moonli: ile płacisz, co zostaje bezpłatne i gdzie przechowywane są dane. Stan: grudzień 2026.",
     kicker: "Porównanie",
     breadcrumbHome: "Start",
     breadcrumbGuides: "Poradniki",
@@ -663,7 +663,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `Szukasz <strong class="text-foreground font-semibold">alternatywy dla Nappera</strong> albo rozważasz Huckleberry? Koszty i funkcje obok siebie, bez marketingowej mgły. Ceny konkurencji sprawdzone ${COMPARE_CHECKED_AT} (źródła podlinkowane; kwoty mogą się zmieniać).`,
     costsTitle: "Ceny w skrócie",
     costsLead:
-      "Największa różnica: w Moonli podstawowe śledzenie zostaje bezpłatne na zawsze. W Napper i Huckleberry plany, prognozy i wiele statystyk kryją się za abonamentem.",
+      "Podstawowe śledzenie jest bezpłatne we wszystkich trzech aplikacjach. Moonli i Napper dają też bez abonamentu wskazówki dotyczące snu według wieku. Osobiste prognozy snu są płatne we wszystkich trzech.",
     priceCol: "Cena",
     recommended: "Polecane",
     freeRow: "Bezpłatnie",
@@ -674,7 +674,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("pl", "yearly"),
     sourceLabel: "Źródło",
     costsNoteHtml:
-      'Ceny konkurencji w USD, bez przeliczenia kursowego i podatków sklepów. Ceny Moonli jak na <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
+      'Napper według strony internetowej, Huckleberry według niemieckiego App Store. Ceny i pakiety mogą się różnić w zależności od kraju i sklepu. Ceny Moonli jak na <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a>.',
     featuresTitle: "Funkcje, które się liczą",
     featuresLead:
       "Napper i Huckleberry błyszczą w planach snu i prognozach. Moonli błyszczy, gdy zapisujecie razem, potrzebujecie karmienia, a później rozszerzania diety/BLW i nie chcecie płacić za każdą statystykę.",
@@ -685,7 +685,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "Plan / prognoza",
         napper: "Mocna strona: plan według wieku i personalizacja",
         huckleberry: "Mocna strona: SweetSpot® i Schedule Creator (Plus/Premium)",
-        moonli: "Wskazówki okien aktywności i plan dnia (Premium)",
+        moonli: "Następna drzemka według wieku · bezpłatnie. Widok dnia i osobiste okno snu · Premium",
       },
       { label: "Karmienie piersią i butelką", napper: "Śledzenie dostępne", huckleberry: "Śledzenie dostępne", moonli: "Dziennik karmień · bezpłatnie" },
       { label: "Rozszerzanie diety / BLW", napper: "Drugoplanowe", huckleberry: "Zapis możliwy, ale nie z myślą o BLW", moonli: "Talerz, ponad 100 składników, własne przepisy" },
@@ -714,7 +714,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "Która aplikacja dla kogo?",
     forWhom: [
       { name: "Napper", text: ", jeśli chcesz przede wszystkim sztywny plan snu i prognozy i akceptujesz abonament roczny." },
-      { name: "Huckleberry", text: ", jeśli chcesz SweetSpot®, analizy i może plany ekspertów i akceptujesz amerykańską cenę miesięczną." },
+      { name: "Huckleberry", text: ", jeśli chcesz SweetSpot®, analizy i może plany ekspertów i akceptujesz abonament." },
       {
         name: "Moonli",
         text: ", jeśli śledzenie ma zostać bezpłatne na zawsze, oboje rodzice potrzebują tego samego widoku, karmienie i późniejsze rozszerzanie diety/BLW liczą się tak samo jak sen, a dane mają być w UE.",
@@ -754,7 +754,7 @@ const copy: Record<GuideLang, CompareCopy> = {
   tr: {
     seoTitle: "Moonli vs Napper vs Huckleberry: fiyat ve özellikler",
     description:
-      "Napper, Huckleberry ve Moonli için net bir karşılaştırma: ne ödersiniz, neler ücretsiz kalır, veriler nerede barındırılır. Kasım 2026 itibarıyla kontrol edildi.",
+      "Napper, Huckleberry ve Moonli için net bir karşılaştırma: ne ödersiniz, neler ücretsiz kalır, veriler nerede barındırılır. Aralık 2026 itibarıyla kontrol edildi.",
     kicker: "Karşılaştırma",
     breadcrumbHome: "Ana sayfa",
     breadcrumbGuides: "Rehberler",
@@ -763,7 +763,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     introHtml: `<strong class="text-foreground font-semibold">Napper alternatifi</strong> mi arıyorsunuz ya da Huckleberry'yi mi tartıyorsunuz? Maliyetler ve özellikler yan yana, pazarlama sisi olmadan. Rakip fiyatları ${COMPARE_CHECKED_AT} tarihinde kontrol edildi (kaynaklar bağlantılıdır; tutarlar değişebilir).`,
     costsTitle: "Fiyatlara kısa bakış",
     costsLead:
-      "Büyük fark: Moonli'de temel takip sonsuza dek ücretsiz kalır. Napper ve Huckleberry'de planlar, tahminler ve birçok istatistik aboneliğin arkasındadır.",
+      "Temel takip üç uygulamada da ücretsizdir. Moonli ve Napper abonelik olmadan da yaşa göre uyku rehberliği sunar. Kişisel uyku tahminleri üçünde de ücretlidir.",
     priceCol: "Fiyat",
     recommended: "Önerilen",
     freeRow: "Ücretsiz",
@@ -774,7 +774,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     yearly: cell("tr", "yearly"),
     sourceLabel: "Kaynak",
     costsNoteHtml:
-      'Rakip fiyatları USD cinsinden, kur çevirisi ve mağaza vergileri olmadan. Moonli fiyatları <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a> adresindeki gibidir.',
+      'Napper fiyatı kendi sitesinden, Huckleberry fiyatı Almanya App Store’dan alınmıştır. Fiyatlar ve paketler ülkeye ve mağazaya göre değişebilir. Moonli fiyatları <a href="/#preise" class="underline hover:text-foreground">moonli.net/#preise</a> adresindeki gibidir.',
     featuresTitle: "Önemli özellikler",
     featuresLead:
       "Napper ve Huckleberry uyku planlarında ve tahminlerde güçlüdür. Moonli ise birlikte takip ettiğinizde, beslenmeye ve sonrasında ek gıda/BLW'ye ihtiyaç duyduğunuzda ve her istatistik için ödeme yapmak istemediğinizde öne çıkar.",
@@ -785,7 +785,7 @@ const copy: Record<GuideLang, CompareCopy> = {
         label: "Plan / tahmin",
         napper: "Güçlü yanı: yaşa göre plan ve kişiselleştirme",
         huckleberry: "Güçlü yanı: SweetSpot® ve Schedule Creator (Plus/Premium)",
-        moonli: "Uyanık kalma süresi rehberliği ve gün planı (Premium)",
+        moonli: "Yaşa göre sıradaki şekerleme · ücretsiz. Gün görünümü ve kişisel uyku penceresi · Premium",
       },
       { label: "Emzirme ve biberon", napper: "Takip mevcut", huckleberry: "Takip mevcut", moonli: "Beslenme günlüğü · ücretsiz" },
       { label: "Ek gıda / BLW", napper: "İkincil", huckleberry: "Kayıt mümkün, BLW odaklı değil", moonli: "Tabak, 100'den fazla besin, kendi tarifleriniz" },
@@ -814,7 +814,7 @@ const copy: Record<GuideLang, CompareCopy> = {
     forWhomTitle: "Hangi uygulama kime?",
     forWhom: [
       { name: "Napper", text: ", esas olarak sabit bir uyku planı ve tahmin istiyor ve yıllık aboneliği kabul ediyorsanız." },
-      { name: "Huckleberry", text: ", SweetSpot®, analizler ve belki uzman planları istiyor ve ABD'deki aylık fiyatı kabul ediyorsanız." },
+      { name: "Huckleberry", text: ", SweetSpot®, analizler ve belki uzman planları istiyor ve aboneliği kabul ediyorsanız." },
       {
         name: "Moonli",
         text: ", takip sonsuza dek ücretsiz kalsın, iki ebeveyn aynı görünümü görsün, uyku kadar beslenme ve sonrasında ek gıda/BLW da önemli olsun ve verileriniz AB'de barındırılsın istiyorsanız.",
