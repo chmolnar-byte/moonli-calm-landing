@@ -86,6 +86,7 @@ export function applyAnalyticsConsent(granted: boolean): void {
 
   if (granted) {
     loadGoogleTag();
+    // config sendet den Seitenaufruf samt Kampagne. Kein zusätzliches page_view-Event, sonst zählt GA doppelt.
     const pagePath = buildLocationWithCampaign();
     const campaign = campaignForGtag();
     gtag("config", MEASUREMENT_ID, {
@@ -99,20 +100,6 @@ export function applyAnalyticsConsent(granted: boolean): void {
   }
 
   emitConsent(granted);
-}
-
-export function trackPageView(path?: string): void {
-  if (!hasAnalyticsConsent()) return;
-  ensureGtag();
-  captureCampaignParams();
-
-  const pagePath = path || buildLocationWithCampaign();
-  gtag("event", "page_view", {
-    page_path: pagePath,
-    page_location: pageLocationWithCampaign(),
-    page_title: document.title,
-    send_to: MEASUREMENT_ID,
-  });
 }
 
 export function trackEvent(name: string, params: AnalyticsParams = {}): void {
@@ -139,7 +126,4 @@ export function initAnalyticsFromStoredConsent(): void {
   if (consent === null) return;
 
   applyAnalyticsConsent(consent.analytics);
-  if (consent.analytics) {
-    trackPageView();
-  }
 }

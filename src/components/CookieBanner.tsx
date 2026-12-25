@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/i18n/LanguageContext";
-import { applyAnalyticsConsent, trackPageView } from "@/lib/analytics";
+import { applyAnalyticsConsent } from "@/lib/analytics";
 import { getStoredConsent, OPEN_COOKIE_SETTINGS_EVENT, saveConsent } from "@/lib/cookieConsent";
 
 /** Small bar at the bottom: it never blocks the page, and analytics stays off unless allowed. */
@@ -18,8 +18,6 @@ const CookieBanner = () => {
   const save = (analytics: boolean) => {
     saveConsent({ analytics });
     applyAnalyticsConsent(analytics);
-    // trackPageView merges stored UTMs/fbclid so Meta traffic is not lost as Direct
-    if (analytics) trackPageView();
     setVisible(false);
   };
 

@@ -101,7 +101,8 @@ const canonicalUrl = toCanonical(canonical ?? Astro.url.pathname);
     <slot name="head" />
   </head>
   <body>
-    <slot /><script is:inline>
+    {/* Cloudflare soll E-Mail-Adressen nicht in /cdn-cgi/l/email-protection umschreiben (404 für Google). */}
+    <!--email_off--><slot /><!--/email_off--><script is:inline>
 (function () {
   var STORAGE_KEY = "moonli_campaign_params_v1";
   var PARAM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "utm_id", "fbclid", "gclid"];

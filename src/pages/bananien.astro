@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import BananienAnalytics from "@/components/react/BananienAnalytics";
+import { chromeMessages } from "@/i18n/chromeMessages";
 import { SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
 
 const title = "Sturm über Bananien – Buch & Ausgaben";
@@ -82,7 +84,15 @@ const jsonLd = {
     </div>
 
     <p class="bananien-foot">© Sturm über Bananien. Alle Rechte vorbehalten.</p>
+    <button
+      type="button"
+      class="bananien-cookies"
+      onclick="window.dispatchEvent(new Event('moonli-open-cookie-settings'))"
+    >
+      Cookie-Einstellungen
+    </button>
   </main>
+  <BananienAnalytics client:load messages={chromeMessages("de")} />
 </BaseLayout>
 
 <style>
@@ -168,6 +178,17 @@ const jsonLd = {
     flex-shrink: 0;
     font-size: 0.85rem;
     color: #7f8c8d;
+  }
+
+  .bananien-cookies {
+    margin-top: 8px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    color: #7f8c8d;
+    text-decoration: underline;
+    background: none;
+    border: 0;
+    cursor: pointer;
   }
 
   .bananien-foot {
