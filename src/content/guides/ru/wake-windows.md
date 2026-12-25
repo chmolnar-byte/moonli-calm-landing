@@ -2,11 +2,11 @@
 topic: wake-windows
 lang: ru
 urlSlug: okna-bodrstvovaniya
-title: "Окна бодрствования: ориентиры по возрасту"
-seoTitle: "Окна бодрствования малыша по возрасту | Moonli"
-description: "Ориентиры от 0 до 12 месяцев, признаки усталости и как видеть дневной сон без бумажки. В Moonli это бесплатно."
+title: "Окна бодрствования по месяцам: таблица"
+seoTitle: "Окна бодрствования по месяцам: таблица 0–24 месяца | Moonli"
+description: "Сколько малыш может бодрствовать? Окна бодрствования по месяцам от 0 до 24 месяцев, примеры дня, количество дневных снов и признаки усталости."
 pubDate: 2026-10-02
-updatedDate: 2026-10-02
+updatedDate: 2026-12-25
 draft: false
 related:
   - sleep-routines
@@ -17,6 +17,12 @@ primaryFeatures:
   - wake-windows
   - reminders
 sources:
+  - name: Cleveland Clinic – What Are Baby Wake Windows?
+    url: https://health.clevelandclinic.org/wake-windows-by-age
+  - name: Sleep Foundation – Newborn Wake Windows
+    url: https://www.sleepfoundation.org/baby-sleep/newborn-wake-windows
+  - name: American Academy of Sleep Medicine – Child Sleep Duration
+    url: https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/
   - name: American Academy of Pediatrics – Safe Sleep
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
@@ -24,6 +30,12 @@ sources:
   - name: WHO – Early childhood development
     url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
+  - q: "Какое окно бодрствования в 4 месяца?"
+    a: "Обычно 90–120 минут. В 5 месяцев это примерно 105–135 минут, в 6 месяцев — от двух до двух с половиной часов. Это ориентиры, и после плохой ночи малыш часто устаёт раньше."
+  - q: "Какое окно бодрствования в 9 месяцев?"
+    a: "Обычно от двух с половиной до трёх с половиной часов, часто с двумя дневными снами. Утреннее окно нередко короче, чем окно перед ночью."
+  - q: "А в 14 месяцев?"
+    a: "Обычно от трёх до пяти часов, в зависимости от того, спит ребёнок днём два раза или уже один. Переход на один сон часто происходит между 12 и 18 месяцами."
   - q: "С какого возраста смотреть на окна бодрствования?"
     a: "Как ориентир — с первых недель. В 0–6 недель окно часто всего 45–60 минут. Вы не строите расписание. Вы узнаёте, сколько ваш малыш правда может продержаться."
   - q: "Что делать, если малыш устал раньше?"
@@ -36,39 +48,188 @@ faq:
 
 ## Короткий ответ
 
+Окно бодрствования — это время, которое малыш может не спать между двумя снами, не переутомляясь. С возрастом оно растёт: примерно 45–60 минут в первые шесть недель, 90–120 минут в 4 месяца, 2–2,5 часа в 6 месяцев, 2,5–3,5 часа в 9 месяцев, 3–4 часа в 12 месяцев и 5–6 часов ближе к двум годам. Это ориентиры. Зевота и отведённый взгляд подскажут, когда устал именно ваш малыш.
+
 Вы знаете это место. Минуту назад малыш был с вами: смотрел, ел, кулак у щеки. Через десять минут всё слишком: свет, ваш голос, его собственное тело. Окно бодрствования — это промежуток между. После пробуждения малыш какое-то время несёт мир. Потом он достаточно устал для следующего сна. Если ждать дольше, усталость часто переходит в перевозбуждение, и укладывать становится тяжелее, хотя в комнате устали все.
 
-Промежутки с месяцами становятся длиннее. Таблица ниже — диапазон из того, что видят многие семьи. Это рамка, на которую можно опереться. Она вас не оценивает.
+Промежутки с месяцами становятся длиннее. График ниже — диапазон из того, что видят многие семьи. Это рамка, на которую можно опереться. Она вас не оценивает.
 
 ## Окна бодрствования по возрасту
 
-В первый год у малыша ещё нет надёжного ритма дня и ночи. Он устаёт, спит, просыпается, устаёт снова. Как долго держится бодрствование, зависит от возраста и так же от прошлой ночи, от простуды, от скачка, в котором вдруг всё новое. В какие-то дни строка таблицы попадает точно. В другие она только место, с которого начинается взгляд.
+В первые месяцы у малыша ещё нет надёжного ритма дня и ночи. Он устаёт, спит, просыпается, устаёт снова. Как долго держится бодрствование, зависит от возраста и так же от прошлой ночи, от простуды, от скачка, в котором вдруг всё новое. В какие-то дни полоса на графике попадает точно. В другие она только место, с которого начинается взгляд.
 
-| Возраст | Окно бодрствования, ориентир |
-| --- | --- |
-| 0–6 недель | 45–60 минут |
-| 2–3 месяца | 75–90 минут |
-| 4–6 месяцев | 90–120 минут |
-| 7–9 месяцев | 2–3 часа |
-| 10–12 месяцев | 3–4 часа |
+<div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
+  <p class="mb-1 text-sm font-semibold text-foreground">Окна бодрствования по возрасту</p>
+  <p class="mb-5 text-xs text-muted-foreground">Ориентиры. Полоса показывает типичный промежуток по шкале от 0 до 6 часов.</p>
+  <ul class="space-y-2.5" role="list">
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">0–6 недель</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:12.5%;width:4.17%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">45–60 мин</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">2 месяца</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:16.67%;width:8.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">60–90 мин</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">3 месяца</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:20.83%;width:8.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">75–105 мин</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">4 месяца</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:25.0%;width:8.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">90–120 мин</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">5 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:29.17%;width:8.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">105–135 мин</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">6 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:33.33%;width:8.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">2–2,5 ч</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">7–8 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:33.33%;width:16.67%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">2–3 ч</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">9–10 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:41.67%;width:16.67%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">2,5–3,5 ч</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">11–12 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:50.0%;width:16.67%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">3–4 ч</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">13–15 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:50.0%;width:33.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">3–5 ч</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">16–18 месяцев</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:66.67%;width:33.33%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">4–6 ч</span>
+      <span class="order-4 col-span-2 text-xs text-muted-foreground sm:col-span-3 sm:pl-[7.75rem]">часто переход на один дневной сон</span>
+    </li>
+    <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
+      <span class="text-sm font-medium text-foreground">19–24 месяца</span>
+      <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
+        <span class="absolute inset-y-0 rounded-full bg-primary" style="left:83.33%;width:16.67%"></span>
+      </span>
+      <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">5–6 ч</span>
+    </li>
+  </ul>
+  <div class="mt-3 hidden grid-cols-[7rem_1fr_6.5rem] gap-x-3 text-[11px] text-muted-foreground sm:grid" aria-hidden="true">
+    <span></span>
+    <span class="flex justify-between"><span>0</span><span>1 ч</span><span>2 ч</span><span>3 ч</span><span>4 ч</span><span>5 ч</span><span>6 ч</span></span>
+    <span></span>
+  </div>
+</div>
 
-Читайте каждую строку как промежуток. Четырёхмесячный малыш может сто минут бодрствовать и быть довольным в светлое утро и перевернуться через восемьдесят на следующий день после короткой ночи. Когда вы это один раз увидели, таблица становится добрее. Она снимает угадывание вечером, когда никто уже не помнит, когда был последний дневной сон.
+Это ориентиры из опыта многих семей. Источники называют немного разные диапазоны, и каждый малыш свой.
 
-### 0–6 недель
+Читайте каждую полосу как промежуток. Четырёхмесячный малыш может сто минут бодрствовать и быть довольным в светлое утро и перевернуться через восемьдесят на следующий день после короткой ночи. Когда вы это один раз увидели, таблица становится добрее. Она снимает угадывание вечером, когда никто уже не помнит, когда был последний дневной сон.
 
-Сон ещё приходит кусками, и это нормально. Окно может быть короче часа. Держат близость, молоко и тихое место. Планировать длинный сон по минуте выматывает вас обоих. Если глаза закрываются, пока вы ещё думаете «ещё не может быть», уже может быть пора.
+### 0–6 недель: 45–60 минут
 
-### 2–3 месяца
+Сон ещё приходит кусками, и это нормально. Пока малыш поел и вы сменили подгузник, окно часто уже почти закончилось. Держат близость, молоко и тихое место, а не план. Если глаза закрываются, пока вы ещё думаете «ещё не может быть», возможно, уже пора.
 
-Здесь многие впервые выдыхают, потому что что-то повторяется. Ясный бодрый отрезок после кормления, потом зевота, потом беспокойство. Таблица становится днём, который вы узнаёте. День остаётся хрупким. Плохое утро его сбивает, а завтра он снова на месте.
+### 2 месяца: 60–90 минут
 
-### 4–6 месяцев
+Многие малыши теперь дольше смотрят и улыбаются в ответ. Это и радует, и утомляет. Начинайте следить за тихими знаками примерно через час. Дневной сон может длиться двадцать минут или два часа, бывает и так и так.
 
-Время бодрствования легче представить, и именно поэтому переутомление так больно. Укладывание часто срывается, потому что окно уже закрылось, а не потому что не хватило ритуала. Более длинная песня это редко чинит. Более ранняя попытка уложить — иногда да.
+### 3 месяца: 75–105 минут
 
-### 7–12 месяцев
+Здесь многие впервые выдыхают, потому что что-то повторяется: еда, бодрствование, зевота, сон. Первое окно утром часто самое короткое. Плохое утро сбивает этот рисунок, а завтра он снова на месте.
 
-Зубы, прикорм, перевороты, сидение, ползание: день становится полнее, промежуток длиннее, и выбросы тоже. Малыш, который учится вставать, в половине пятого может быть совсем бодрым, а в половине шестого — совершенно готовым. Таблица держит рамку. Ваш взгляд держит конкретный день.
+### 4 месяца: 90–120 минут
+
+Около четвёртого месяца сон часто заметно меняется. Короткие сны и частые пробуждения не обязательно значат, что окно выбрано неверно. Подробнее — в статье [«Регрессия сна в 4 месяца»](/ru/gid/regressiya-sna-4-mesyatsa/). После очень короткого сна следующее окно тоже может быть короче.
+
+### 5 месяцев: 105–135 минут
+
+Время бодрствования легче представить, и именно поэтому переутомление так заметно. Если укладывание срывается каждый вечер, последнее окно, возможно, было слишком длинным. Более длинная песня это редко исправляет. Более ранняя попытка — иногда да.
+
+### 6 месяцев: 2–2,5 часа
+
+Многие малыши теперь проводят день примерно с тремя снами. Третий часто короткий и только помогает дотянуть до вечера. Если вы как раз [начинаете прикорм](/ru/gid/prikorm/), предлагайте первые вкусы в спокойное время бодрствования, а не в конце окна.
+
+### 7–8 месяцев: 2–3 часа
+
+В это время многие малыши отказываются от третьего сна. Часто это выглядит так: малыш сопротивляется сну ближе к вечеру или ночной сон начинается всё позже. В дни с двумя снами помогает более раннее укладывание.
+
+### 9–10 месяцев: 2,5–3,5 часа
+
+Теперь часто бывает два дневных сна: утром и в начале второй половины дня. Малыш, который учится вставать, в половине пятого может быть совсем бодрым, а в половине шестого — без сил. Утреннее окно обычно короче, чем окно перед ночью.
+
+### 11–12 месяцев: 3–4 часа
+
+Некоторые малыши около первого дня рождения вдруг отказываются от одного сна. Это ещё не обязательно переход на один сон. Предлагайте два сна ещё одну-две недели и посмотрите, наладится ли всё.
+
+### 13–15 месяцев: 3–5 часов
+
+Диапазон такой широкий, потому что в нём два разных дня. С двумя снами это скорее три-четыре часа, с одним — ближе к пяти. В 14 месяцев нормально и то и другое. В переходные дни можно укладывать на ночь на полчаса раньше.
+
+### 16–18 месяцев: 4–6 часов
+
+У многих детей теперь один более длинный сон в середине дня. Переход неровный: один сон выпадает, следующий начинается слишком поздно, и вечер сбивается. Если сон стал беспокойным, хотя время подходит, поможет статья [«Регрессия сна в 18 месяцев»](/ru/gid/regressiya-sna-18-mesyatsev/).
+
+### 19–24 месяца: 5–6 часов
+
+Один дневной сон делит день на две длинные половины. Считать минуты уже не обязательно, часто хватает постоянного времени дневного сна. Если он начинается очень поздно, сдвигается и вечер.
+
+## Примеры дня в 4, 6, 9, 12, 14 и 18 месяцев
+
+Так эти ориентиры могут выглядеть в день, который начинается в 7:00. Это расчётные примеры, а не расписания, которые нужно повторять. Если вы просыпаетесь в 6:00, всё сдвигается на час раньше.
+
+| Возраст | Дневной сон | Укладывание на ночь |
+| --- | --- | --- |
+| 4 месяца | 8:30–9:30,<br>11:15–12:15,<br>14:00–15:00,<br>16:45–17:15 | 19:15 |
+| 6 месяцев | 9:00–10:15,<br>12:30–13:45,<br>16:00–16:30 | 19:00 |
+| 9 месяцев | 9:45–11:00,<br>14:00–15:15 | 18:45 |
+| 12 месяцев | 10:00–11:00,<br>14:30–15:30 | 19:15 |
+| 14 месяцев, два сна | 10:15–11:00,<br>14:30–15:15 | 19:15 |
+| 14 месяцев, один сон | 12:00–14:00 | 19:00 |
+| 18 месяцев | 12:15–14:15 | 19:30 |
+
+Ночные пробуждения и кормления во многих семьях остаются частью жизни. Для суток в целом Американская академия медицины сна рекомендует 12–16 часов сна в возрасте 4–12 месяцев и 11–14 часов в возрасте 1–2 лет, включая дневной сон.
+
+## Насколько надёжны таблицы окон бодрствования?
+
+Окна бодрствования — это ориентиры из опыта, а не медицинская норма. Поэтому в разных источниках разные числа. Например, Cleveland Clinic указывает 2–4 часа для 5–7 месяцев и 2,5–4,5 часа для 7–10 месяцев. У Sleep Foundation диапазоны ещё шире. Наши значения уже, чтобы у вас была точка отсчёта. Если малыш бодрствует дольше и доволен, ничего плохого в этом нет.
+
+После первого дня рождения ни один из этих двух источников окон не указывает. Поэтому наши значения с 13 месяцев особенно приблизительны.
+
+Если малыш родился раньше срока, часто лучше подходит скорректированный возраст, то есть отсчёт от предполагаемой даты родов. Спросите об этом педиатра.
 
 ## Как понять, что окно закрылось
 

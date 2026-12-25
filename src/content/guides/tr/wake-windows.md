@@ -2,11 +2,11 @@
 topic: wake-windows
 lang: tr
 urlSlug: bebek-uyanik-kalma-sureleri
-title: "Bebeklerde uyanık kalma süreleri: yaşa göre ölçüler"
-seoTitle: "Yaşa göre bebek uyanık kalma süreleri: tablo | Moonli"
-description: "0–24 ay arasında aya göre uyanık kalma süreleri tablo olarak, yorgunluk işaretleri ve şekerlemeleri kâğıtsız nasıl takip edeceğin. Moonli'de ücretsiz."
+title: "Bebeklerde uyanık kalma süreleri: ay ay tablo"
+seoTitle: "Bebek uyanık kalma süreleri: 0–24 ay tablosu | Moonli"
+description: "Bebeğin ne kadar uyanık kalabilir? 0–24 ay arası ay ay uyanık kalma süreleri, örnek günler, şekerleme sayısı ve yorgunluk işaretleri."
 pubDate: 2026-10-02
-updatedDate: 2026-11-20
+updatedDate: 2026-12-25
 draft: false
 related:
   - sleep-routines
@@ -17,6 +17,12 @@ primaryFeatures:
   - wake-windows
   - reminders
 sources:
+  - name: Cleveland Clinic – What Are Baby Wake Windows?
+    url: https://health.clevelandclinic.org/wake-windows-by-age
+  - name: Sleep Foundation – Newborn Wake Windows
+    url: https://www.sleepfoundation.org/baby-sleep/newborn-wake-windows
+  - name: American Academy of Sleep Medicine – Child Sleep Duration
+    url: https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/
   - name: American Academy of Pediatrics – Safe Sleep
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
@@ -30,6 +36,8 @@ faq:
     a: "O zaman bebeğine inan. Esneme, bakışı kaçırma, birdenbire dağınık kollar tablodaki satırdan daha dürüsttür. Sayılar gün için bir çerçevedir; kaçırdığınız bir randevu değil."
   - q: "4 aylıkken uyanık kalma süresi ne kadardır?"
     a: "Çoğunlukla 90 ila 120 dakika. 5 aylıkken yaklaşık 105 ila 135 dakika, 6 aylıkken yaklaşık iki ila iki buçuk saat. Bunlar ölçülerdir ve kötü bir geceden sonra bebek çoğu zaman daha erken devrilir."
+  - q: "9 aylıkken uyanık kalma süresi ne kadardır?"
+    a: "Çoğunlukla iki buçuk ila üç buçuk saat, genellikle günde iki şekerlemeyle. Sabahki pencere çoğu zaman geceden önceki pencereden kısadır."
   - q: "Uyanık kalma süresi ile uyanıklık evresi arasındaki fark nedir?"
     a: "Yok. İki kelime de uyanmak ile bir sonraki uykuya dalmak arasındaki süreyi ifade eder. Bazıları uyanık süre ya da uyanıklık aralığı da der."
   - q: "14 aylıkken uyanık kalma süreleri ne kadardır?"
@@ -50,7 +58,7 @@ Süreler aylarla uzar. Aşağıdaki diyagram, birçok ailenin yaşadığından �
 
 ## Yaşa göre uyanık kalma süreleri
 
-İlk yılda bir bebeğin henüz güvenilir bir gece-gündüz ritmi yoktur. Yorulur, uyur, uyanır, yeniden yorulur. Uyanık sürenin ne kadar taşıdığı yaşa bağlıdır; aynı şekilde son geceye, bir enfeksiyona, birdenbire her şeyin yeni olduğu bir atağa da. Bazı günler diyagramdaki çubuk tam isabettir. Bazı günler yalnızca bakmaya başlamanın başlangıcıdır.
+İlk aylarda bir bebeğin henüz güvenilir bir gece-gündüz ritmi yoktur. Yorulur, uyur, uyanır, yeniden yorulur. Uyanık sürenin ne kadar taşıdığı yaşa bağlıdır; aynı şekilde son geceye, bir enfeksiyona, birdenbire her şeyin yeni olduğu bir atağa da. Bazı günler diyagramdaki çubuk tam isabettir. Bazı günler yalnızca bakmaya başlamanın başlangıcıdır.
 
 <div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
   <p class="mb-1 text-sm font-semibold text-foreground">Yaşa göre uyanık kalma süreleri</p>
@@ -120,14 +128,14 @@ Süreler aylarla uzar. Aşağıdaki diyagram, birçok ailenin yaşadığından �
       <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">3–4 sa.</span>
     </li>
     <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
-      <span class="text-sm font-medium text-foreground">12–15 ay</span>
+      <span class="text-sm font-medium text-foreground">13–15 ay</span>
       <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
         <span class="absolute inset-y-0 rounded-full bg-primary" style="left:50.0%;width:33.33%"></span>
       </span>
       <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">3–5 sa.</span>
     </li>
     <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
-      <span class="text-sm font-medium text-foreground">15–18 ay</span>
+      <span class="text-sm font-medium text-foreground">16–18 ay</span>
       <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
         <span class="absolute inset-y-0 rounded-full bg-primary" style="left:66.67%;width:33.33%"></span>
       </span>
@@ -135,7 +143,7 @@ Süreler aylarla uzar. Aşağıdaki diyagram, birçok ailenin yaşadığından �
       <span class="order-4 col-span-2 text-xs text-muted-foreground sm:col-span-3 sm:pl-[7.75rem]">çoğu zaman tek şekerlemeye geçiş</span>
     </li>
     <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
-      <span class="text-sm font-medium text-foreground">18–24 ay</span>
+      <span class="text-sm font-medium text-foreground">19–24 ay</span>
       <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
         <span class="absolute inset-y-0 rounded-full bg-primary" style="left:83.33%;width:16.67%"></span>
       </span>
@@ -153,27 +161,77 @@ Değerler, birçok ailenin yaşadığından çıkan bir yöndür. Kaynaklar bira
 
 Her çubuğu bir aralık olarak oku. Dört aylık bir bebek aydınlık bir sabahta yüz dakika uyanık ve memnun olabilir, kısa bir geceden sonra seksen dakikada devrilebilir. Bunu bir kez gördüğünde tablo daha dostane hâle gelir. Akşam kimsenin son şekerlemenin aslında ne zaman olduğunu bilmediği o tahmin yürütmeyi senden alır.
 
-### 0 ila 6 hafta
+### 0–6 hafta: 45–60 dakika
 
-Uyku hâlâ parçalara ayrılmıştır ve bu sorun değildir. Bir pencere bir saatten kısa olabilir. Bu dönemde konu yakınlık ve sakinleştirmedir; süt ve sakin bir yerdir. Uzun bir şekerlemeyi dakikasına kadar planlamak ikinizi de bitirir. "Bu daha olmaz" diye düşünürken gözlerin kapandığını fark edersen, olabilir.
+Uyku hâlâ parça parçadır ve bu normaldir. Emzirme ve bez değişimi derken pencere çoğu zaman neredeyse bitmiştir. Bu dönemde önemli olan bir plan değil, yakınlık, süt ve sakin bir yerdir. Sen hâlâ "daha olamaz" diye düşünürken gözleri kapanıyorsa belki de vakti gelmiştir.
 
-### 2 ila 3 ay
+### 2 aylık: 60–90 dakika
 
-Burada birçokları ilk kez rahat bir nefes alır, çünkü bir şeyler tekrarlanır. İçtikten sonra net, uyanık bir evre, sonra esneme, sonra huzursuzluk. Tablodan, tanıdığın bir gündelik hayat olur. Narin bir gündelik hayat olarak kalır. Kötü bir sabah onu devirir ve yarın yine oradadır.
+Birçok bebek artık daha uzun süre bakar ve gülümsemene karşılık verir. Bu hem heyecanlandırır hem yorar. Yaklaşık bir saat sonra sessiz işaretlere dikkat etmeye başla. Bir şekerleme yirmi dakika da sürebilir, iki saat de.
 
-### 4 ila 6 ay: 4, 5 ve 6 aylıkken uyanık kalma süreleri
+### 3 aylık: 75–105 dakika
 
-4 aylıkken pencere çoğunlukla 90–120 dakika, 5 aylıkken yaklaşık 105–135 dakika ve 6 aylıkken yaklaşık iki ila iki buçuk saattir. Dördüncü ay civarında uyku çoğu zaman hissedilir biçimde değişir. Daha fazlası [4 aylık uyku gerilemesi](/tr/rehber/4-ay-uyku-gerilemesi/) yazısında.
+Birçok aile burada ilk kez rahat bir nefes alır, çünkü bir şeyler tekrarlanır: beslenme, uyanıklık, esneme, uyku. Sabahın ilk penceresi çoğu zaman en kısa olanıdır. Kötü bir sabah bu düzeni bozar, ertesi gün düzen geri gelir.
 
-Uyanık süre daha planlanabilir hâle gelir ve aşırı yorgunluk tam da bu yüzden acıtır. Yatırma çoğu zaman, bir ritüelin eksik olmasından değil, pencere zaten kapandığı için gerginleşir. Daha uzun bir şarkı bunu nadiren onarır. Daha erken bir yatırma denemesi bazen onarır.
+### 4 aylık: 90–120 dakika
 
-### 7 ila 12 ay
+Dördüncü ay civarında uyku çoğu zaman belirgin biçimde değişir. Kısa şekerlemeler ve daha sık uyanmalar, pencerenizin yanlış olduğu anlamına gelmek zorunda değildir. Daha fazlası [4 aylık uyku gerilemesi](/tr/rehber/4-ay-uyku-gerilemesi/) yazısında. Çok kısa bir şekerlemeden sonra bir sonraki pencere de daha kısa olabilir.
 
-Dişler, ek gıda, dönmeyi, oturmayı, sürünmeyi denemek: gün dolulaşır, aralık uzar, sapmalar da. Ayağa kalkmayı deneyen bir bebek beş buçukta bazen tamamen uyanık, altı buçukta tamamen bitmiştir. Tablo çerçeveyi tutar. Senin bakışın tek tek günü tutar.
+### 5 aylık: 105–135 dakika
 
-### 12 ila 24 ay
+Uyanık süre daha öngörülebilir hâle gelir, aşırı yorgunluk da tam bu yüzden daha çok zorlar. Yatırmak her akşam zorlaşıyorsa son pencere fazla uzun olmuş olabilir. Daha uzun bir şarkı bunu nadiren düzeltir. Daha erken bir deneme bazen düzeltir.
 
-İlk doğum gününden sonra pencere belirgin biçimde uzar ve birçok çocuk günde iki şekerlemeden bire geçer. Bu çoğunlukla 12 ile 18 ay arasında olur. Öncesinde art arda üç ila dört saat uyanık kalmak çoğu zaman normaldir; sonrasında uzun bir öğle uykusuyla beş ila altı saat. Geçiş sallanır: bir şekerleme düşer, bir sonrakisi çok geç olur ve akşam devrilir. Bu normaldir ve geriye gidiş değildir. Geçişin ortasındaysanız son günlere bakmak bir tablodan daha çok yardımcı olur.
+### 6 aylık: 2–2,5 saat
+
+Birçok bebek artık günü yaklaşık üç şekerlemeyle geçirir. Üçüncüsü çoğu zaman kısadır ve yalnızca akşama kadar köprü olur. [Ek gıdaya yeni başlıyorsanız](/tr/rehber/ek-gidaya-baslama/) ilk tatları pencerenin sonunda değil, sakin bir uyanıklık anında sun.
+
+### 7–8 aylık: 2–3 saat
+
+Bu dönemde birçok bebek üçüncü şekerlemeyi bırakır. Çoğu zaman şöyle görünür: Bebek akşamüstü uykusuna direnir ya da gece uykusu giderek geç saate kayar. Yalnızca iki şekerleme yapılan günlerde daha erken yatırmak yardımcı olur.
+
+### 9–10 aylık: 2,5–3,5 saat
+
+Artık iki şekerleme yaygındır, biri sabah, biri öğleden sonranın başında. Ayağa kalkmaya çalışan bir bebek dört buçukta tamamen uyanık, beş buçukta ise bitkin olabilir. Sabahki pencere genellikle geceden önceki pencereden kısadır.
+
+### 11–12 aylık: 3–4 saat
+
+Bazı bebekler ilk yaş günü civarında birdenbire bir şekerlemeyi reddeder. Bu, tek uykuya geçiş olmak zorunda değildir. Bir iki hafta daha iki şekerleme sunun ve düzenin yerine oturup oturmadığına bakın.
+
+### 13–15 aylık: 3–5 saat
+
+Aralık bu kadar geniştir, çünkü içinde iki farklı gün vardır. İki şekerlemeyle süre daha çok üç ila dört saattir, tek şekerlemeyle beşe yakındır. 14 aylıkken ikisi de normaldir. Geçiş günlerinde gece uykusunu yarım saat öne alabilirsiniz.
+
+### 16–18 aylık: 4–6 saat
+
+Birçok çocuk artık gün ortasında daha uzun tek bir uyku uyur. Geçiş dalgalı olur: Bir şekerleme atlanır, sonraki çok geç kalır ve akşam bozulur. Saatler uygun olduğu hâlde uyku huzursuzlaşırsa [18. ayda uyku gerilemesi](/tr/rehber/18-ay-uyku-gerilemesi/) rehberi yardımcı olabilir.
+
+### 19–24 aylık: 5–6 saat
+
+Tek bir öğle uykusu günü iki uzun yarıya böler. Dakika saymak yerine çoğu zaman sabit bir öğle uykusu saati yeterlidir. Uyku çok geç başlarsa akşam da kayar.
+
+## 4, 6, 9, 12, 14 ve 18 aylık için örnek günler
+
+Saat 7:00'de başlayan bir günde bu aralıklar böyle görünebilir. Bunlar hesaplanmış örneklerdir, kopyalanacak programlar değildir. Gününüz 6:00'da başlıyorsa her şey bir saat öne kayar.
+
+| Yaş | Şekerlemeler | Gece uykusu |
+| --- | --- | --- |
+| 4 ay | 8:30–9:30,<br>11:15–12:15,<br>14:00–15:00,<br>16:45–17:15 | 19:15 |
+| 6 ay | 9:00–10:15,<br>12:30–13:45,<br>16:00–16:30 | 19:00 |
+| 9 ay | 9:45–11:00,<br>14:00–15:15 | 18:45 |
+| 12 ay | 10:00–11:00,<br>14:30–15:30 | 19:15 |
+| 14 ay, iki şekerleme | 10:15–11:00,<br>14:30–15:15 | 19:15 |
+| 14 ay, tek şekerleme | 12:00–14:00 | 19:00 |
+| 18 ay | 12:15–14:15 | 19:30 |
+
+Gece uyanmaları ve gece beslenmeleri birçok ailede hâlâ hayatın bir parçasıdır. Günün tamamı için American Academy of Sleep Medicine, şekerlemeler dahil 24 saatte 4–12 ay arasında 12–16 saat, 1–2 yaş arasında 11–14 saat uyku önerir.
+
+## Uyanık kalma süresi tabloları ne kadar güvenilir?
+
+Uyanık kalma süreleri deneyime dayalı ölçülerdir, tıbbi bir norm değildir. Bu yüzden sayılar kaynağa göre değişir. Örneğin Cleveland Clinic 5–7 ay için 2–4 saat, 7–10 ay için 2,5–4,5 saat verir. Sleep Foundation'ın aralıkları daha da geniştir. Bizimkiler, bir başlangıç noktan olsun diye daha dardır. Bebeğin daha uzun süre uyanık kalıyor ve keyfi yerindeyse bunda yanlış bir şey yoktur.
+
+Bu iki kaynak da ilk yaş gününden sonrası için süre vermez. Bu nedenle 13. aydan sonraki değerlerimizi özellikle kaba bir ölçü olarak gör.
+
+Bebeğin erken doğduysa, beklenen doğum tarihinden hesaplanan düzeltilmiş yaş çoğu zaman doğum tarihinden daha uygundur. Bunu ebene ya da çocuk doktoruna sor.
 
 ## Pencerenin kapandığını nasıl anlarsın
 

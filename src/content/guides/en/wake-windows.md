@@ -2,11 +2,11 @@
 topic: wake-windows
 lang: en
 urlSlug: baby-wake-windows
-title: "Baby wake windows: ranges by age"
-seoTitle: "Baby wake windows by age: chart 0–24 months | Moonli"
-description: "Wake windows by month from 0 to 24 months in a chart, tiredness signs, and how to keep naps in view without a scrap of paper. Free in Moonli."
+title: "Baby wake windows by age: month-by-month chart"
+seoTitle: "Wake windows by age: month-by-month baby chart | Moonli"
+description: "How long can your baby stay awake? Wake windows for every month from newborn to 24 months, with sample days, number of naps and signs of tiredness."
 pubDate: 2026-10-02
-updatedDate: 2026-11-20
+updatedDate: 2026-12-25
 draft: false
 related:
   - sleep-routines
@@ -17,6 +17,12 @@ primaryFeatures:
   - wake-windows
   - reminders
 sources:
+  - name: Cleveland Clinic – What Are Baby Wake Windows?
+    url: https://health.clevelandclinic.org/wake-windows-by-age
+  - name: Sleep Foundation – Newborn Wake Windows
+    url: https://www.sleepfoundation.org/baby-sleep/newborn-wake-windows
+  - name: American Academy of Sleep Medicine – Child Sleep Duration
+    url: https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/
   - name: American Academy of Pediatrics – Safe Sleep
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
@@ -26,6 +32,8 @@ sources:
 faq:
   - q: "How long is the wake window at 4 months?"
     a: "Usually 90 to 120 minutes. At 5 months it is about 105 to 135 minutes, and at 6 months roughly two to two and a half hours. These are guides, and a baby after a poor night often tips over sooner."
+  - q: "What are wake windows at 9 months?"
+    a: "Usually two and a half to three and a half hours, often with two naps a day. The morning window is often shorter than the one before bed."
   - q: "What are wake windows at 14 months?"
     a: "Usually three to five hours, depending on whether your toddler still takes two naps or has moved to one. The move to one nap often happens between 12 and 18 months."
   - q: "When do wake windows start to matter?"
@@ -40,13 +48,15 @@ faq:
 
 ## The short answer
 
+A wake window is the time a baby can be awake between two sleeps without getting overtired. It grows with age: about 45–60 minutes in the first six weeks, 90–120 minutes at 4 months, 2–2.5 hours at 6 months, 2.5–3.5 hours at 9 months, 3–4 hours at 12 months and 5–6 hours by the second birthday. These are guides. Yawning and looking away tell you when your own baby is tired.
+
 You know the moment. A minute ago the baby was with you, looking, feeding, a fist against a cheek. Ten minutes later everything is too much: the light, your voice, their own body. A wake window is the stretch in between. After waking, a baby can carry the world for a while. Then they are tired enough for the next sleep. Wait past that, and tiredness often tips into overwhelm. Putting them down gets harder, even though everyone in the room is exhausted.
 
 The stretch grows over the months. The chart below is a range drawn from what many families see. It is a frame you can lean on. It does not grade you.
 
 ## Wake windows by age
 
-In the first year a baby does not yet have a reliable day-and-night rhythm. They get tired, sleep, wake, get tired again. How long the awake stretch holds depends on age, and just as much on last night, on a cold, on a leap where suddenly everything is new. On some days the bar in the chart is exactly right. On others it is only where looking begins.
+In the first months a baby does not yet have a reliable day-and-night rhythm. They get tired, sleep, wake, get tired again. How long the awake stretch holds depends on age, and just as much on last night, on a cold, on a leap where suddenly everything is new. On some days the bar in the chart is exactly right. On others it is only where looking begins.
 
 <div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
   <p class="mb-1 text-sm font-semibold text-foreground">Wake windows by age</p>
@@ -116,14 +126,14 @@ In the first year a baby does not yet have a reliable day-and-night rhythm. They
       <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">3–4 h</span>
     </li>
     <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
-      <span class="text-sm font-medium text-foreground">12–15 months</span>
+      <span class="text-sm font-medium text-foreground">13–15 months</span>
       <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
         <span class="absolute inset-y-0 rounded-full bg-primary" style="left:50.0%;width:33.33%"></span>
       </span>
       <span class="justify-self-end text-sm tabular-nums text-muted-foreground sm:justify-self-start">3–5 h</span>
     </li>
     <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
-      <span class="text-sm font-medium text-foreground">15–18 months</span>
+      <span class="text-sm font-medium text-foreground">16–18 months</span>
       <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
         <span class="absolute inset-y-0 rounded-full bg-primary" style="left:66.67%;width:33.33%"></span>
       </span>
@@ -131,7 +141,7 @@ In the first year a baby does not yet have a reliable day-and-night rhythm. They
       <span class="order-4 col-span-2 text-xs text-muted-foreground sm:col-span-3 sm:pl-[7.75rem]">often the move to one nap</span>
     </li>
     <li class="grid grid-cols-[5.5rem_1fr] items-center gap-x-3 gap-y-0.5 sm:grid-cols-[7rem_1fr_6.5rem]">
-      <span class="text-sm font-medium text-foreground">18–24 months</span>
+      <span class="text-sm font-medium text-foreground">19–24 months</span>
       <span class="relative order-3 col-span-2 h-3 overflow-hidden rounded-full bg-muted sm:order-none sm:col-span-1" aria-hidden="true">
         <span class="absolute inset-y-0 rounded-full bg-primary" style="left:83.33%;width:16.67%"></span>
       </span>
@@ -149,27 +159,77 @@ These are guides drawn from what many families see. Sources give slightly differ
 
 Read every bar as a span. A four-month-old can be happily awake for a hundred minutes on a bright morning and tip over after eighty on the day after a short night. Once you have seen that, the table gets kinder. It takes the guessing out of the evening, when nobody can quite remember when the last nap actually was.
 
-### 0 to 6 weeks
+### 0 to 6 weeks: 45 to 60 minutes
 
-Sleep still comes in pieces, and that is all right. A window can be shorter than an hour. What carries you is closeness, milk, and a quiet place. Planning a long nap down to the minute wears both of you out. If the eyes are closing while you are still thinking "it cannot be time yet", it may already be time.
+Sleep still comes in pieces, and that is all right. After a feed and a diaper change, the window is often nearly over. What carries you is closeness, milk and a quiet place, not a plan. If the eyes are closing while you are still thinking "it cannot be time yet", it may already be time.
 
-### 2 to 3 months
+### 2 month old wake windows: 60 to 90 minutes
 
-This is where many parents breathe out, because something repeats. A clear awake stretch after a feed, then a yawn, then the fuss. The table turns into a day you recognise. It stays a tender day. One rough morning knocks it over, and tomorrow it is back.
+Many babies now look for longer and smile back. That is exciting and tiring at once. Start watching for quiet signs after about an hour. Naps can last twenty minutes or two hours, and both happen.
 
-### 4 to 6 months: wake windows at 4, 5 and 6 months
+### 3 month old wake windows: 75 to 105 minutes
 
-At 4 months the window is usually 90–120 minutes, at 5 months about 105–135 minutes, and at 6 months roughly two to two and a half hours. Sleep often shifts noticeably around the fourth month. More in the [4-month sleep regression guide](/en/guides/4-month-sleep-regression/).
+This is where many parents breathe out, because something repeats: feed, awake, yawn, sleep. The first window of the morning is often the shortest. One rough morning knocks the pattern over, and tomorrow it is back.
 
-Awake time gets easier to picture, which is exactly why overtiredness hurts so much. Bedtime often escalates because the window was already closed, not because a ritual was missing. A longer song rarely repairs that. An earlier try at putting them down sometimes does.
+### 4 month old wake windows: 90 to 120 minutes
 
-### 7 to 12 months
+Sleep often shifts noticeably around the fourth month. Short naps and more waking do not automatically mean your wake window is wrong. More in the [4-month sleep regression guide](/en/guides/4-month-sleep-regression/). After a very short nap, the next window can be shorter too.
 
-Teeth, first foods, the work of rolling, sitting, crawling: the day gets fuller, the span gets longer, and the outliers do too. A baby who is practising standing can be wide awake at half past four and completely done at half past five. The table holds the frame. Your eyes hold the single day.
+### 5 month old wake windows: 105 to 135 minutes
 
-### 12 to 24 months
+Awake time gets easier to picture, which is exactly why overtiredness hurts so much. If bedtime escalates every evening, the last window may have been too long. A longer song rarely repairs that. An earlier try sometimes does.
 
-After the first birthday the window grows a lot, and many toddlers move from two naps to one. That usually happens between 12 and 18 months. Before it, three to four hours awake at a stretch is often normal, afterwards five to six hours with a longer midday nap. The switch wobbles: one nap drops, the next comes too late, and the evening tips over. That is normal and not a step backwards. If you are in the middle of the switch, a look at the last few days helps more than a table.
+### 6 month old wake windows: 2 to 2.5 hours
+
+Many babies now get through the day on about three naps. The third is often short and only bridges the time until evening. If you are just [starting solids](/en/guides/starting-solids/), offer first tastes in a calm, awake stretch rather than at the end of the window.
+
+### 7 and 8 month old wake windows: 2 to 3 hours
+
+This is when many babies drop the third nap. It often looks like this: your baby fights the late afternoon nap, or bedtime keeps sliding later. On days with only two naps, an earlier bedtime helps.
+
+### 9 and 10 month old wake windows: 2.5 to 3.5 hours
+
+Two naps are common now, one in the morning and one in the early afternoon. A baby who is practising standing can be wide awake at half past four and completely done at half past five. The morning window is usually shorter than the one before bed.
+
+### 11 and 12 month old wake windows: 3 to 4 hours
+
+Some babies suddenly refuse a nap around the first birthday. That does not have to be the move to one nap yet. Keep offering two for a week or two and see whether it settles.
+
+### 13, 14 and 15 month old wake windows: 3 to 5 hours
+
+The range is wide because it holds two different kinds of day. On two naps, expect closer to three to four hours. On one nap, closer to five. At 14 months both are normal. On transition days, bedtime can happily move half an hour earlier.
+
+### 16 to 18 month old wake windows: 4 to 6 hours
+
+Many toddlers now take one longer midday nap. The switch wobbles: one nap drops, the next comes too late, and the evening tips over. If sleep turns restless even though the timing fits, the [18-month sleep regression guide](/en/guides/18-month-sleep-regression/) may help.
+
+### 19 to 24 month old wake windows: 5 to 6 hours
+
+One midday nap splits the day into two long awake halves. Instead of counting minutes, a steady nap time is often enough now. If the nap starts very late, the evening moves too.
+
+## Sample days at 4, 6, 9, 12, 14 and 18 months
+
+This is how the ranges can look on a day that starts at 7:00 am. These are worked examples, not schedules to copy. If your day starts at 6:00, everything moves an hour earlier.
+
+| Age | Naps | Down for the night |
+| --- | --- | --- |
+| 4 months | 8:30–9:30,<br>11:15–12:15,<br>2:00–3:00,<br>4:45–5:15 | 7:15 pm |
+| 6 months | 9:00–10:15,<br>12:30–1:45,<br>4:00–4:30 | 7:00 pm |
+| 9 months | 9:45–11:00,<br>2:00–3:15 | 6:45 pm |
+| 12 months | 10:00–11:00,<br>2:30–3:30 | 7:15 pm |
+| 14 months, two naps | 10:15–11:00,<br>2:30–3:15 | 7:15 pm |
+| 14 months, one nap | 12:00–2:00 | 7:00 pm |
+| 18 months | 12:15–2:15 | 7:30 pm |
+
+Night waking and night feeds are still part of life in many families. For the day as a whole, the American Academy of Sleep Medicine recommends 12 to 16 hours of sleep per 24 hours at 4 to 12 months, and 11 to 14 hours at 1 to 2 years, naps included.
+
+## How reliable are wake window charts?
+
+Wake windows are rules of thumb, not a medical standard. That is why the numbers differ from source to source. Cleveland Clinic, for example, gives 2 to 4 hours at 5 to 7 months and 2.5 to 4.5 hours at 7 to 10 months. The Sleep Foundation's ranges are wider still. Ours are narrower so that you have a place to start. If your baby stays awake longer and is content, nothing is wrong.
+
+Neither source lists wake windows after the first birthday, so treat our ranges from 13 months on as especially rough.
+
+If your baby was born early, corrected age, counted from the due date, is often a better fit than the birth date. Ask your midwife, health visitor or paediatrician.
 
 ## How you can tell the window has closed
 
