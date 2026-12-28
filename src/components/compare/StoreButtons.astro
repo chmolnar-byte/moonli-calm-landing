@@ -1,0 +1,35 @@
+---
+import { APP_STORE_URL, playStoreUrl, type GuideLang } from "@/lib/guidePaths";
+
+interface Props {
+  lang: GuideLang;
+  /** Seitenkennung für die Statistik */
+  page: string;
+  note?: string;
+}
+
+const { lang, page, note } = Astro.props;
+const btn = "pressable inline-flex min-h-12 items-center rounded-full px-5 py-3 text-sm font-bold";
+const appStore = lang === "de" ? "Moonli im App Store" : "Moonli · App Store";
+const playStore = lang === "de" ? "Moonli bei Google Play" : "Moonli · Google Play";
+---
+
+<div class="mt-6">
+  <div class="flex flex-wrap gap-3">
+    <a href={APP_STORE_URL} class={`${btn} bg-foreground text-background`} data-store="app_store" data-lang={lang} data-guide={page} target="_blank" rel="noopener noreferrer">{appStore}</a>
+    <a href={playStoreUrl(lang)} class={`${btn} bg-primary text-primary-foreground`} data-store="play_store" data-lang={lang} data-guide={page} target="_blank" rel="noopener noreferrer">{playStore}</a>
+  </div>
+  {note && <p class="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{note}</p>}
+</div>
+
+<script>
+  import { trackEvent } from "@/lib/analytics";
+
+  document.querySelectorAll<HTMLElement>("[data-store]").forEach((node) => {
+    if (node.dataset.bound === "1") return;
+    node.dataset.bound = "1";
+    node.addEventListener("click", () => {
+      trackEvent("store_click", { language: node.dataset.lang, guide: node.dataset.guide, store: node.dataset.store });
+    });
+  });
+</script>

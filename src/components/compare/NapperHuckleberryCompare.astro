@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import GuideChrome from "@/components/react/GuideChrome";
+import StoreButtons from "./StoreButtons.astro";
 import { chromeMessages } from "@/i18n/chromeMessages";
 import {
   COMPARE_CHECKED_AT,
@@ -92,7 +93,8 @@ const moonliCellLast =
 
     <p class="mb-3 text-sm font-semibold text-primary">{c.kicker}</p>
     <h1 class="text-display-md text-foreground text-balance">{c.h1}</h1>
-    <p class="mt-4 text-lg text-muted-foreground leading-relaxed" set:html={c.introHtml} />
+    <p class="mt-4 text-lg text-muted-foreground leading-relaxed" set:html={c.introHtml} data-answer />
+    <StoreButtons lang={lang} page="napper-huckleberry" />
 
     <section class="mt-12" aria-labelledby="kosten">
       <h2 id="kosten" class="text-2xl font-bold text-foreground">{c.costsTitle}</h2>
@@ -151,6 +153,15 @@ const moonliCellLast =
       </div>
       <p class="mt-3 text-xs text-muted-foreground" set:html={c.costsNoteHtml} />
     </section>
+
+    {c.reviews && (
+      <section class="mt-14" aria-labelledby="bewertungen">
+        <h2 id="bewertungen" class="text-2xl font-bold text-foreground">{c.reviews.title}</h2>
+        <div class="guide-prose prose mt-4 max-w-none" set:html={c.reviews.html} />
+        <h3 id="methode" class="mt-8 scroll-mt-28 text-lg font-bold text-foreground">{c.reviews.methodTitle}</h3>
+        <p class="mt-2 text-sm leading-relaxed text-muted-foreground">{c.reviews.method}</p>
+      </section>
+    )}
 
     <section class="mt-14" aria-labelledby="features">
       <h2 id="features" class="text-2xl font-bold text-foreground">{c.featuresTitle}</h2>

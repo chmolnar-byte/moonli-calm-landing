@@ -92,4 +92,31 @@ const guides = defineCollection({
   }),
 });
 
-export const collections = { news, features, partners, guides };
+/**
+ * Suchseiten aus echten Beschwerden über andere Apps (/de/vergleich/<Dateiname>/).
+ * Regeln und Grenzen prüft scripts/generate/check-vergleich.ts vor jedem Build.
+ */
+const vergleich = defineCollection({
+  type: "content",
+  schema: z.object({
+    kind: z.enum(["problem", "alternative", "zielgruppe"]),
+    /** Überschrift bei Google. Wird wöchentlich geprüft, Änderungen in marketing/titel-log.md notieren. */
+    seoTitle: z.string(),
+    description: z.string(),
+    h1: z.string(),
+    /** Die Antwort. Steht direkt unter der H1, davor kommt nichts. */
+    answer: z.string(),
+    /** Satz unter den Download-Buttons: was Moonli hier kann und was nicht. */
+    ctaNote: z.string(),
+    /** Was nur auf dieser Seite steht. Pflicht, damit keine Seite bloß eine Kopie der Vorlage ist. */
+    eigenerWert: z.string(),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    table: z.object({ apps: z.array(z.string()).min(2), features: z.array(z.string()).min(1) }).optional(),
+    sources: z.array(z.object({ name: z.string(), url: z.string().url() })).min(1),
+    related: z.array(z.string()).min(2),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { news, features, partners, guides, vergleich };

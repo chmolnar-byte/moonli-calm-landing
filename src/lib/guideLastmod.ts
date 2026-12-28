@@ -74,6 +74,14 @@ function index(): Map<string, string> {
     cache.set(`/${lang}/${FEATURES_SLUG[lang]}`, "2026-10-02");
     cache.set(`/${lang}/${GUIDE_SECTION[lang]}`, "2026-10-02");
   }
+  const vergleich = join(process.cwd(), "src/content/vergleich");
+  if (existsSync(vergleich)) {
+    for (const file of readdirSync(vergleich).filter((name) => name.endsWith(".md"))) {
+      const data = parseFrontmatter(readFileSync(join(vergleich, file), "utf8"));
+      const lastmod = toIsoDate(data.updatedDate) ?? toIsoDate(data.pubDate);
+      if (lastmod && data.draft !== true) cache.set(`/de/vergleich/${file.replace(/\.md$/, "")}`, lastmod);
+    }
+  }
   for (const path of Object.values(COMPARE_PAGE_PATH)) {
     cache.set(path.replace(/\/+$/, ""), APPS_CHECKED_AT);
   }

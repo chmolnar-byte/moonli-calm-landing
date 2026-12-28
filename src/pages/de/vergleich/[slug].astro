@@ -1,0 +1,155 @@
+---
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import GuideChrome from "@/components/react/GuideChrome";
+import StoreButtons from "@/components/compare/StoreButtons.astro";
+import { chromeMessages } from "@/i18n/chromeMessages";
+import { APPS_CHECKED_AT, BABY_APPS, FEATURES, type Tier } from "@/lib/appCompare";
+import { SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("vergleich", ({ data }) => !data.draft);
+  return entries.map((entry) => ({ params: { slug: entry.slug }, props: { entry, entries } }));
+}
+
+interface Props {
+  entry: CollectionEntry<"vergleich">;
+  entries: CollectionEntry<"vergleich">[];
+}
+
+const { entry, entries } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const path = `/de/vergleich/${entry.slug}/`;
+const canonical = canonicalUrl(path);
+const modified = d.updatedDate ?? d.pubDate;
+const date = (value: Date | string) =>
+  new Date(value).toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" });
+
+const kicker = { problem: "Problem lösen", alternative: "Alternative", zielgruppe: "Für euch passend" }[d.kind];
+
+const related = d.related.map((slug) => {
+  const match = entries.find((item) => item.slug === slug);
+  if (!match) throw new Error(`${entry.slug}: verwandte Seite „${slug}“ gibt es nicht.`);
+  return { href: `/de/vergleich/${slug}/`, label: match.data.h1 };
+});
+
+const features = FEATURES.baby as Record<string, string>;
+const columns = d.table?.features ?? [];
+const rows = (d.table?.apps ?? []).map((id) => {
+  const app = BABY_APPS.find((item) => item.id === id);
+  if (!app) throw new Error(`${entry.slug}: App „${id}“ fehlt in appCompare.ts.`);
+  return app;
+});
+const tier: Record<Tier, string> = { free: "ja, gratis", paid: "ja, kostet", named: "ja, Tarif offen" };
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: d.h1,
+      description: d.description,
+      datePublished: d.pubDate.toISOString(),
+      dateModified: modified.toISOString(),
+      inLanguage: "de",
+      author: { "@type": "Organization", name: "Moonli", url: SITE_ORIGIN },
+      publisher: { "@type": "Organization", name: "Moonli", url: SITE_ORIGIN },
+      mainEntityOfPage: canonical,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Moonli", item: `${SITE_ORIGIN}/` },
+        { "@type": "ListItem", position: 2, name: "Baby-Apps im Vergleich", item: canonicalUrl("/de/vergleich/beste-baby-apps/") },
+        { "@type": "ListItem", position: 3, name: d.h1, item: canonical },
+      ],
+    },
+  ],
+};
+const link = "font-semibold text-foreground underline underline-offset-4 hover:text-primary";
+---
+
+<BaseLayout title={d.seoTitle} description={d.description} canonical={canonical} ogType="article" lang="de" ogLocale="de_AT" author="Moonli" jsonLd={jsonLd}>
+  <GuideChrome client:load language="de" messages={chromeMessages("de")} languageHrefs={{ de: path }} />
+  <main class="container max-w-3xl px-4 py-28 md:py-32">
+    <nav class="mb-6 text-sm text-muted-foreground" aria-label="Breadcrumb">
+      <ol class="flex flex-wrap items-center gap-2">
+        <li><a href="/" class="hover:text-foreground">Moonli</a></li>
+        <li aria-hidden="true">/</li>
+        <li><a href="/de/vergleich/beste-baby-apps/" class="hover:text-foreground">Baby-Apps im Vergleich</a></li>
+      </ol>
+    </nav>
+
+    <p class="mb-3 text-sm font-semibold text-primary">{kicker}</p>
+    <h1 class="text-display-md text-balance text-foreground">{d.h1}</h1>
+    <p class="mt-4 text-lg leading-relaxed text-foreground" data-answer>{d.answer}</p>
+
+    <StoreButtons lang="de" page={entry.slug} note={d.ctaNote} />
+
+    <p class="mt-6 text-sm text-muted-foreground">
+      Moonli ist unsere eigene App. Stand: <time datetime={modified.toISOString().slice(0, 10)}>{date(modified)}</time>.
+      <a href="/de/vergleich/napper-huckleberry/#methode" class="underline underline-offset-4 hover:text-foreground">So haben wir die Bewertungen ausgewertet</a>
+    </p>
+
+    <div class="guide-prose prose mt-10 max-w-none">
+      <Content />
+    </div>
+
+    {rows.length > 0 && (
+      <section class="mt-12" aria-labelledby="tabelle">
+        <h2 id="tabelle" class="text-title-lg text-foreground">Die Apps nebeneinander</h2>
+        <div class="mt-4 overflow-x-auto rounded-[1.75rem] border border-border bg-card shadow-sm" tabindex="0" role="region" aria-labelledby="tabelle">
+          <table class="w-full min-w-[40rem] text-left text-sm">
+            <thead>
+              <tr>
+                <th scope="col" class="px-4 py-4 font-semibold text-foreground">App</th>
+                {columns.map((key) => <th scope="col" class="px-4 py-4 font-semibold text-foreground">{features[key]}</th>)}
+                <th scope="col" class="min-w-[16rem] px-4 py-4 font-semibold text-foreground">Preis</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((app) => (
+                <tr class="border-t border-border align-top">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-foreground">
+                    {app.name}
+                    {!app.german && <span class="block text-xs font-normal text-muted-foreground">nicht auf Deutsch</span>}
+                  </th>
+                  {columns.map((key) => (
+                    <td class="px-4 py-3.5 text-muted-foreground">{app.features[key] ? tier[app.features[key]!] : "nicht genannt"}</td>
+                  ))}
+                  <td class="px-4 py-3.5 text-muted-foreground">{app.price}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-xs text-muted-foreground">
+          Angaben der Anbieter im deutschen App Store, geprüft am {date(APPS_CHECKED_AT)}. „Nicht genannt“ heißt nur, dass es dort nicht steht.
+        </p>
+      </section>
+    )}
+
+    <section class="mt-12">
+      <h2 class="text-title-lg text-foreground">Passt auch dazu</h2>
+      <ul class="mt-4 space-y-2">
+        {related.map((item) => <li><a href={item.href} class={link}>{item.label}</a></li>)}
+        <li><a href="/de/vergleich/napper-huckleberry/" class={link}>Napper oder Huckleberry: Preise und Funktionen</a></li>
+      </ul>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="text-title-lg text-foreground">Quellen</h2>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm">
+        {d.sources.map((source) => (
+          <li><a href={source.url} class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">{source.name}</a></li>
+        ))}
+      </ul>
+    </section>
+
+    <p class="mt-10 text-xs leading-relaxed text-muted-foreground">
+      Keine bezahlte Kooperation. Napper und Huckleberry sind Marken der jeweiligen Anbieter, mit denen wir nichts zu tun haben.
+      Etwas stimmt nicht mehr? Schreib uns über das <a href="/imprint/" class="underline">Impressum</a>, wir ändern es.
+    </p>
+  </main>
+</BaseLayout>

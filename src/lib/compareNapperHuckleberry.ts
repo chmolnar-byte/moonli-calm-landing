@@ -16,6 +16,8 @@ export type CompareCopy = {
   breadcrumbCompare: string;
   h1: string;
   introHtml: string;
+  /** Was in schlechten Bewertungen steht. Zahlen: scripts/reviews/fetch-reviews.mjs */
+  reviews?: { title: string; html: string; methodTitle: string; method: string };
   costsTitle: string;
   costsLead: string;
   priceCol: string;
@@ -150,17 +152,56 @@ function nextLinks(lang: GuideLang, labels: Record<string, string>): Link[] {
   ];
 }
 
+const L = 'class="font-semibold text-foreground underline underline-offset-4 hover:text-primary"';
+
+const REVIEWS_DE = `
+<h3>Napper</h3>
+<ul>
+<li>118 von 660 sprechen über Prognose, Wachzeiten oder Schlafplan. Eltern berichten von fünf Stunden Wachzeit für Babys mit sieben Monaten. <a ${L} href="/de/vergleich/napper-vorhersage-stimmt-nicht/">Vorschläge und Richtwerte im Vergleich</a></li>
+<li>14 Eltern konnten ohne Internet nichts eintragen. <a ${L} href="/de/vergleich/napper-ohne-internet/">Was im Flugmodus geht</a></li>
+<li>Rund 30 Bewertungen aus fünf Tagen im Juni 2026 melden ein Angebot, das sich nicht schließen ließ. <a ${L} href="/de/vergleich/napper-werbung-schliessen/">Betroffene Versionen</a></li>
+<li>Mindestens 20 ärgern sich über eine Abbuchung nach der Testphase. <a ${L} href="/de/vergleich/napper-kuendigen/">Rechtzeitig kündigen</a></li>
+</ul>
+<h3>Huckleberry</h3>
+<ul>
+<li>Mindestens 20 Bewertungen allein aus 2026: Die App bleibt beim Start hängen. Mindestens 30 insgesamt vermissen Einträge. <a ${L} href="/de/vergleich/huckleberry-laedt-nicht/">Was du prüfen kannst</a></li>
+<li>Mindestens 15 scheitern am Eintragen zu zweit, weil sich beide einen Login teilen. <a ${L} href="/de/vergleich/huckleberry-partner-einladen/">So teilt ihr das Konto</a></li>
+<li>Die App gibt es nicht auf Deutsch. <a ${L} href="/de/vergleich/huckleberry-alternative-deutsch/">Alternativen auf Deutsch</a></li>
+</ul>
+<p>Weg von Napper? Dann hilft die <a ${L} href="/de/vergleich/napper-alternative/">Übersicht nach Problem</a>. Für zwei Babys gibt es eine eigene Seite: <a ${L} href="/de/vergleich/baby-tracker-zwillinge/">Baby-Tracker für Zwillinge</a>.</p>`;
+
+const REVIEWS_EN = `
+<h3>Napper</h3>
+<ul>
+<li>118 of 660 talk about predictions, wake times or the sleep plan. Parents report suggested wake windows of five hours for seven month old babies.</li>
+<li>14 parents could not log anything without internet. Napper support confirms in the App Store that offline tracking is not available.</li>
+<li>About 30 reviews from five days in June 2026 describe a sale screen that would not close (versions 6.52.2 and 6.52.3). We found no such reports for later versions.</li>
+<li>At least 20 were surprised by a charge after the free trial.</li>
+</ul>
+<h3>Huckleberry</h3>
+<ul>
+<li>At least 20 reviews from 2026 alone say the app hangs on the start screen. At least 30 overall are about entries that were not saved or went missing.</li>
+<li>At least 15 struggle to log as a couple. Both parents share one login, there is no invite.</li>
+<li>One parent found that Huckleberry would not start while a DNS tracker blocker was on. Worth a try if yours is stuck.</li>
+</ul>`;
+
 const copy: Record<GuideLang, CompareCopy> = {
   de: {
-    seoTitle: "Moonli vs Napper vs Huckleberry: Kosten & Funktionen",
+    seoTitle: "Napper oder Huckleberry? Preise und 1.075 Beschwerden",
     description:
-      "Transparenter Vergleich: Was kostet Napper, Huckleberry und Moonli – und welche Features bleiben bei Moonli dauerhaft kostenlos? Stand Dezember 2026.",
+      "Wir haben 1.075 schlechte Bewertungen zu Napper und Huckleberry ausgewertet. Was nervt, was es kostet und welche App zu euch passt. Stand Dezember 2026.",
     kicker: "Vergleich",
     breadcrumbHome: "Start",
     breadcrumbGuides: "Ratgeber",
     breadcrumbCompare: "Vergleich",
-    h1: "Moonli vs Napper vs Huckleberry",
-    introHtml: `Du suchst eine <strong class="text-foreground font-semibold">Napper-Alternative</strong> oder vergleichst Huckleberry? Hier stehen Kosten und Funktionen nebeneinander – ohne Marketing-Nebel. Stand der Konkurrenzpreise: ${COMPARE_CHECKED_AT} (Quellen verlinkt; Beträge können sich ändern).`,
+    h1: "Napper oder Huckleberry?",
+    introHtml: `<strong class="text-foreground font-semibold">Napper</strong>, wenn du einen Schlafplan auf Deutsch willst: 44,99&nbsp;€ im Jahr, aber ohne Internet geht nichts. <strong class="text-foreground font-semibold">Huckleberry</strong>, wenn dein Englisch reicht und ihr gratis zu zweit eintragen wollt: Die Prognose kostet ab 69,99&nbsp;€, und 2026 klagen viele über Abstürze. Beide haben im App Store rund 4,9 Sterne. Willst du nur eintragen, auf Deutsch und ohne Abo, reicht <strong class="text-foreground font-semibold">Moonli</strong>, unsere eigene App.`,
+    reviews: {
+      title: "Was in 1.075 schlechten Bewertungen steht",
+      html: REVIEWS_DE,
+      methodTitle: "So haben wir ausgewertet",
+      method: "Am 28. Dezember 2026 haben wir die Bewertungen abgerufen, die Apple für 27 Länder öffentlich bereitstellt, und alle mit einem oder zwei Sternen herausgefiltert: 660 zu Napper und 415 zu Huckleberry, von 2018 bis Dezember 2026. Themen haben wir mit einer Stichwortsuche gezählt und die Treffer für die genannten Mindestzahlen durchgesehen. Google Play fehlt. Wer verärgert ist, schreibt eher, deshalb sagen die Zahlen nichts darüber, wie oft ein Problem bei allen Nutzern vorkommt. Fehler können inzwischen behoben sein."
+    },
     costsTitle: "Kosten im Überblick",
     costsLead:
       "Basis-Tracking gibt es bei allen drei Apps gratis. Moonli und Napper geben auch ohne Abo eine Schlaf-Orientierung nach Alter. Persönliche Schlafprognosen kosten bei allen dreien extra.",
@@ -252,15 +293,21 @@ const copy: Record<GuideLang, CompareCopy> = {
       "Keine bezahlte Kooperation. Vergleich auf Basis öffentlich einsehbarer Preisseiten und unserer eigenen Produktfunktionen. Napper® und Huckleberry® sind Marken der jeweiligen Anbieter.",
   },
   en: {
-    seoTitle: "Moonli vs Napper vs Huckleberry: pricing & features",
+    seoTitle: "Napper vs Huckleberry: prices and 1,075 bad reviews",
     description:
-      "A clear comparison of Napper, Huckleberry and Moonli – what you pay, what stays free, and where data is hosted. Checked December 2026.",
+      "We went through 1,075 one and two star reviews of Napper and Huckleberry. What annoys parents, what each app costs and who should pick which. December 2026.",
     kicker: "Compare",
     breadcrumbHome: "Home",
     breadcrumbGuides: "Guides",
     breadcrumbCompare: "Compare",
-    h1: "Moonli vs Napper vs Huckleberry",
-    introHtml: `Looking for a <strong class="text-foreground font-semibold">Napper alternative</strong> or weighing Huckleberry? Costs and features side by side – no marketing fog. Competitor prices checked ${COMPARE_CHECKED_AT} (sources linked; amounts can change).`,
+    h1: "Napper vs Huckleberry",
+    introHtml: `Pick <strong class="text-foreground font-semibold">Huckleberry</strong> if you want free logging for two parents and entries that save offline. Its sleep prediction costs from €69.99 a year, and in 2026 many reviews report crashes. Pick <strong class="text-foreground font-semibold">Napper</strong> if a daily sleep plan matters most: €44.99 a year, but nothing works without internet. Both sit at about 4.9 stars. If you only want to log for free, our own app <strong class="text-foreground font-semibold">Moonli</strong> does that too.`,
+    reviews: {
+      title: "What 1,075 bad reviews say",
+      html: REVIEWS_EN,
+      methodTitle: "How we counted",
+      method: "On 28 December 2026 we pulled the reviews Apple publishes for 27 countries and kept those with one or two stars: 660 for Napper and 415 for Huckleberry, written between 2018 and December 2026. We counted topics with a keyword search and read through the hits behind every minimum number. Google Play is not included. Annoyed people write more often, so this does not tell you how common a problem is among all users. Bugs may have been fixed since."
+    },
     costsTitle: "Pricing at a glance",
     costsLead:
       "All three apps offer basic tracking for free. Moonli and Napper also give age-based sleep guidance without a subscription. Personal sleep predictions cost extra in all three.",
