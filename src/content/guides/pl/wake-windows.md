@@ -27,8 +27,6 @@ sources:
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
     url: https://www.nhs.uk/conditions/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
-  - name: WHO – Early childhood development
-    url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
   - q: "Od kiedy obowiązują okna aktywności u niemowlaka?"
     a: "Jako zgrubna orientacja już w pierwszych tygodniach. Wtedy okno to często tylko 45 do 60 minut i wydaje się absurdalnie krótkie. Stały plan w tym czasie rzadko pomaga. Powtarzalny wzorzec już tak."
@@ -264,9 +262,9 @@ Włączasz sen, gdy naprawdę się zaczyna, i zatrzymujesz, gdy oczy znów są o
 
 Moonli pokazuje orientację dopasowaną do wieku, kiedy Twoje dziecko może znów być zmęczone. Przypomnienie o następnej drzemce lub przewijaniu włączasz tylko wtedy, gdy Was odciąża. Niektórzy chcą wskazówki. Niektórzy chcą ciszy i tylko widzieć czas. Jedno i drugie jest w porządku. Śledzenie pozostaje bezpłatne.
 
-### Za darmo, także we dwoje
+### Zapisywanie we dwoje
 
-Drugi rodzic widzi ten sam stan. Nikt nie musi o 22 pytać, kiedy była drzemka w południe, gdy jedno z Was już prawie leży. Decyzja, kiedy odkładacie, pozostaje przy Was. Aplikacja zapisuje tylko moment, który inaczej nosilibyście przy sobie.
+W Moonli Premium drugi rodzic widzi ten sam stan. Jedna płatność wystarczy dla Was obojga. Nikt nie musi o 22 pytać, kiedy była drzemka w południe, gdy jedno z Was już prawie leży. Decyzja, kiedy odkładacie, pozostaje przy Was. Aplikacja zapisuje tylko moment, który inaczej nosilibyście przy sobie.
 
 ## Tydzień tylko patrzenia
 

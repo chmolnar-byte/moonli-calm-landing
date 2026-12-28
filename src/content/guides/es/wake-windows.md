@@ -27,8 +27,6 @@ sources:
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
     url: https://www.nhs.uk/conditions/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
-  - name: WHO – Early childhood development
-    url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
   - q: "¿Cuánto dura la ventana de sueño a los 4 meses?"
     a: "Normalmente de 90 a 120 minutos. A los 5 meses son unos 105 a 135 minutos, y a los 6 meses de dos a dos horas y media. Son orientaciones, y tras una mala noche un bebé suele cansarse antes."
@@ -262,9 +260,9 @@ Empiezas el sueño cuando de verdad empieza, y lo paras cuando los ojos vuelven 
 
 Moonli muestra una orientación según la edad de cuándo tu bebé podría volver a estar cansado. Un recordatorio para la siguiente siesta, o para el pañal, se queda apagado hasta que lo quieras. Hay quien quiere el aviso. Hay quien quiere silencio, y solo la hora. Las dos cosas valen. El seguimiento sigue siendo gratis.
 
-### Gratis, también entre dos
+### Registrar entre dos
 
-La otra persona ve el mismo registro. Nadie tiene que preguntar a las diez de la noche cuándo fue la siesta del mediodía, mientras uno de los dos ya está medio tumbado. Cuándo acostáis al bebé sigue siendo vuestra decisión. La app solo guarda la hora que, si no, cargaríais encima.
+Con Moonli Premium, la otra persona ve el mismo registro. Un solo pago vale para los dos. Nadie tiene que preguntar a las diez de la noche cuándo fue la siesta del mediodía, mientras uno de los dos ya está medio tumbado. Cuándo acostáis al bebé sigue siendo vuestra decisión. La app solo guarda la hora que, si no, cargaríais encima.
 
 ## Una semana solo mirando
 

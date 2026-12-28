@@ -4,9 +4,9 @@ lang: de
 urlSlug: wachfenster-baby
 title: "Wachfenster beim Baby: Tabelle nach Monaten"
 seoTitle: "Wachfenster Baby nach Alter: Tabelle 0–24 Monate | Moonli"
-description: "Wie lange kann dein Baby wach sein? Wachfenster (Wachphasen) Monat für Monat von 0 bis 24 Monaten, mit Beispieltagen, Anzahl der Schläfchen und Müdigkeitszeichen."
+description: "Wie lange kann dein Baby wach sein? Wachfenster für jeden Monat von 0 bis 24, drei Quellen im Vergleich, Beispieltage und was nach einem kurzen Schläfchen gilt."
 pubDate: 2026-10-02
-updatedDate: 2026-12-25
+updatedDate: 2026-12-28
 draft: false
 related:
   - sleep-routines
@@ -27,38 +27,28 @@ sources:
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
     url: https://www.nhs.uk/conditions/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
-  - name: WHO – Early childhood development
-    url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
   - q: "Ab wann gelten Wachfenster beim Baby?"
-    a: "Als grobe Orientierung schon in den ersten Wochen. Da ist das Fenster oft nur 45 bis 60 Minuten, und das fühlt sich absurd kurz an. Ein fester Plan hilft in der Zeit selten. Ein wiederkehrendes Muster schon."
+    a: "Ab der Geburt, aber in den ersten Wochen nur grob. Bis etwa sechs Wochen sind es 45 bis 60 Minuten, Trinken und Wickeln eingerechnet. Einen festen Tagesplan brauchst du da noch nicht."
   - q: "Was ist, wenn mein Baby früher müde wirkt?"
-    a: "Dann glaub dem Baby. Gähnen, Wegsehen, plötzlich fahrige Arme sind ehrlicher als die Zeile in der Tabelle. Die Zahlen sind ein Rahmen für den Tag, kein Termin, den ihr verpasst habt."
+    a: "Leg es hin. Nach einer schlechten Nacht, einem kurzen Schläfchen oder mit Schnupfen ist das Fenster oft kürzer als in der Tabelle."
   - q: "Wie lang ist das Wachfenster mit 4 Monaten?"
-    a: "Meist 90 bis 120 Minuten. Mit 5 Monaten sind es etwa 105 bis 135 Minuten, mit 6 Monaten rund zwei bis zweieinhalb Stunden. Das sind Richtwerte, und ein Baby nach einer schlechten Nacht kippt oft früher."
+    a: "Meist 90 bis 120 Minuten. Mit 5 Monaten sind es etwa 105 bis 135 Minuten, mit 6 Monaten 2 bis 2,5 Stunden."
   - q: "Wie lang ist das Wachfenster mit 9 Monaten?"
-    a: "Meist zweieinhalb bis dreieinhalb Stunden, häufig mit zwei Schläfchen am Tag. Das Fenster am Morgen ist oft kürzer als das vor der Nacht."
+    a: "Meist 2,5 bis 3,5 Stunden bei zwei Schläfchen am Tag. Morgens ist es oft kürzer als vor der Nacht."
   - q: "Was ist der Unterschied zwischen Wachfenster und Wachphase?"
-    a: "Keiner. Beide Wörter meinen die Zeit zwischen dem Aufwachen und dem nächsten Einschlafen. Manche sagen auch Wachzeit oder Wachintervall."
+    a: "Keiner. Gemeint ist immer die Zeit vom Aufwachen bis zum nächsten Einschlafen. Manche sagen auch Wachzeit."
   - q: "Wie lang sind die Wachfenster mit 14 Monaten?"
-    a: "Meist drei bis fünf Stunden, je nachdem, ob das Kind noch zwei Schläfchen macht oder schon auf eines gewechselt hat. Der Wechsel auf ein Schläfchen passiert häufig zwischen 12 und 18 Monaten."
+    a: "Mit zwei Schläfchen drei bis vier Stunden, mit einem etwa fünf. Viele Kinder wechseln zwischen 12 und 18 Monaten auf ein Schläfchen."
   - q: "Kostet das Schlaftracking in Moonli etwas?"
-    a: "Nein. Schlaf, Mahlzeiten, Windeln, Wachstum und die Orientierung zu den Wachfenstern bleiben kostenlos. Eine Erinnerung schaltest du nur ein, wenn sie euch wirklich entlastet."
+    a: "Schlaf eintragen und das nächste Schläfchen nach Alter sehen ist gratis. Du siehst dabei die Einträge von heute und gestern. Der ganze Verlauf, der Tagesplan und der Zugang für den Partner gehören zu Premium."
   - q: "Ersetzt eine App die Hebamme oder den Kinderarzt?"
-    a: "Nein. Wenn die Atmung dich beunruhigt, das Baby kaum trinkt oder das Schreien sich anders anfühlt als sonst, hol dir Hilfe. Die Aufzeichnung zeigt dir nur den Tag, den du sonst im Nebel verlierst."
+    a: "Nein. Trinkt dein Baby kaum, atmet es auffällig oder lässt es sich nicht wecken, hol sofort Hilfe."
 ---
 
 ## Die kurze Antwort
 
-Ein Wachfenster (auch Wachphase genannt) ist die Zeit, die ein Baby zwischen zwei Schläfchen wach sein kann, ohne überreizt zu werden. Sie wächst mit dem Alter: etwa 45–60 Minuten in den ersten sechs Wochen, 90–120 Minuten mit 4 Monaten, 2–3 Stunden mit 7–8 Monaten, 3–4 Stunden mit einem Jahr und 5–6 Stunden mit knapp zwei Jahren. Die Werte sind Richtwerte. Das Baby zeigt dir mit Gähnen und Wegsehen, wann es wirklich müde ist.
-
-Du kennst die Stelle. Gerade war das Baby noch bei dir, hat geguckt, getrunken, die Faust an der Wange. Zehn Minuten später ist alles zu viel: das Licht, deine Stimme, der eigene Körper. Ein Wachfenster ist die Spanne dazwischen. Nach dem Aufwachen trägt das Baby eine Weile die Welt. Dann wird es müde genug für den nächsten Schlaf. Wartet ihr länger, kippt Müdigkeit oft in Überreiz, und das Hinlegen wird schwerer, obwohl alle müde sind.
-
-Die Spannen werden mit den Monaten länger. Das Diagramm weiter unten zeigt Richtwerte aus dem, was viele Familien erleben. Es ist keine Uhr, die dich benotet.
-
-## Wachfenster nach Alter
-
-In den ersten Monaten hat ein Baby noch keinen verlässlichen Tag-Nacht-Rhythmus. Es wird müde, schläft, wacht auf, wird wieder müde. Wie lang die wache Zeit trägt, hängt vom Alter ab, und genauso von der letzten Nacht, von einem Infekt, von einem Schub, in dem plötzlich alles neu ist. An manchen Tagen ist der Balken im Diagramm goldrichtig. An anderen ist er nur der Anfang vom Hinschauen.
+Ein Wachfenster ist die Zeit vom Aufwachen bis zum nächsten Schläfchen. Neugeborene halten 45 bis 60 Minuten durch, Babys mit 4 Monaten 90 bis 120 Minuten, mit 6 Monaten 2 bis 2,5 Stunden und mit 9 Monaten 2,5 bis 3,5 Stunden. Rund um den ersten Geburtstag sind es 3 bis 4 Stunden. Gähnt dein Baby früher oder schaut es weg, leg es früher hin.
 
 <div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
   <p class="mb-1 text-sm font-semibold text-foreground">Wachfenster nach Alter</p>
@@ -157,61 +147,85 @@ In den ersten Monaten hat ein Baby noch keinen verlässlichen Tag-Nacht-Rhythmus
   </div>
 </div>
 
-Die Werte sind Orientierung aus dem, was viele Familien erleben. Quellen nennen leicht andere Spannen, und jedes Baby ist anders.
+Die Zeit fürs Trinken und Wickeln zählt mit. Wacht dein vier Monate altes Baby um 9:30 Uhr auf, ist das nächste Schläfchen also zwischen 11:00 und 11:30 Uhr dran.
 
-Lies jeden Balken als Spanne. Ein Baby mit vier Monaten kann an einem hellen Vormittag hundert Minuten wach und zufrieden sein und nach einer kurzen Nacht schon nach achtzig Minuten überkippen. Wenn du das einmal gesehen hast, wird die Tabelle freundlicher. Sie nimmt dir das Rätselraten am Abend, wenn niemand mehr weiß, wann das letzte Schläfchen eigentlich war.
+## Warum steht überall etwas anderes?
+
+Weil niemand das genaue Fenster kennt. Wachfenster sind Erfahrungswerte und keine medizinische Norm. So weit liegen drei Tabellen auseinander:
+
+| Alter | Moonli | Cleveland Clinic | Sleep Foundation |
+| --- | --- | --- | --- |
+| 2 Monate | 1 bis 1,5 Std. | 1 bis 2 Std. | 1 bis 3 Std. |
+| 4 Monate | 1,5 bis 2 Std. | 1,25 bis 2,5 Std. | 1 bis 3 Std. |
+| 6 Monate | 2 bis 2,5 Std. | 2 bis 4 Std. | 1,5 bis 4,5 Std. |
+| 9 Monate | 2,5 bis 3,5 Std. | 2,5 bis 4,5 Std. | 1,5 bis 6 Std. |
+| 11 Monate | 3 bis 4 Std. | 3 bis 6 Std. | 3 bis 7,5 Std. |
+
+Unsere Werte sind mit Absicht enger, denn mit „eineinhalb bis sechs Stunden“ kannst du keinen Nachmittag planen. Dafür liegen wir auch öfter daneben. Bleibt dein Baby länger wach und ist zufrieden, lass es wach.
+
+Für die Zeit nach dem ersten Geburtstag geben die beiden anderen gar nichts an. Unsere Zahlen ab 13 Monaten sind deshalb die unsichersten auf dieser Seite.
+
+Kam dein Baby zu früh, rechne ab dem errechneten Termin und frag im Zweifel eure Hebamme oder Kinderarztpraxis.
+
+## Das Schläfchen war zu kurz. Und jetzt?
+
+Dann nimm für das nächste Fenster den unteren Wert. Beispiel mit 4 Monaten: Das Schläfchen hat um 8:30 Uhr begonnen und war um 9:00 Uhr schon wieder vorbei. Versuch es ab 10:30 Uhr wieder, statt bis 11:00 Uhr zu warten. Das ist eine Faustregel von uns, keine Studie.
+
+Schwierig wird es am Nachmittag. Fällt das letzte Schläfchen kurz aus oder ganz weg, klafft bis zur Bettzeit schnell eine Lücke von vier oder fünf Stunden. Darüber ärgern sich auch mehrere Eltern in den App-Bewertungen, die wir im Dezember 2026 [ausgewertet haben](/de/vergleich/napper-vorhersage-stimmt-nicht/). Du kannst ein Zwischenschläfchen von 20 bis 30 Minuten einschieben, gern im Kinderwagen oder in der Trage. Oder du bringst dein Baby an diesem Tag früher ins Bett.
+
+## Wachfenster nach Alter
 
 ### 0 bis 6 Wochen: 45 bis 60 Minuten
 
-Der Schlaf ist noch in Stücke zerlegt, und das ist in Ordnung. Mit Trinken und Wickeln ist das Fenster oft schon fast vorbei. In der Zeit geht es um Nähe, Milch und einen ruhigen Ort, nicht um einen Plan. Wenn die Augen zufallen, während du noch denkst „das kann doch noch nicht sein“, darf es schon so weit sein.
+Nach dem Trinken und Wickeln bleiben oft nur noch zehn Minuten. Du musst in dieser Zeit nichts mit deinem Baby „machen“. Manche werden schon nach einer halben Stunde wieder müde, auch das ist normal.
 
 ### 2 Monate: 60 bis 90 Minuten
 
-Viele Babys schauen jetzt länger und lachen zurück. Das macht wach und müde zugleich. Beginne nach etwa einer Stunde, auf leise Zeichen zu achten. Schläfchen können zwanzig Minuten dauern oder zwei Stunden, beides kommt vor.
+Achte nach etwa einer Stunde auf Müdigkeitszeichen. Schläfchen dauern mal zwanzig Minuten und mal zwei Stunden, ohne dass du etwas falsch gemacht hast.
 
 ### 3 Monate: 75 bis 105 Minuten
 
-Hier atmen viele zum ersten Mal auf, weil sich etwas wiederholt: trinken, wach sein, gähnen, schlafen. Das erste Fenster am Morgen ist oft das kürzeste. Ein schlechter Vormittag wirft das Muster um, und morgen ist es wieder da.
+Das erste Fenster am Morgen ist oft das kürzeste. Wer um 7:00 Uhr aufwacht, schläft manchmal um 8:15 Uhr schon wieder.
 
 ### 4 Monate: 90 bis 120 Minuten
 
-Rund um den vierten Monat verändert sich der Schlaf oft spürbar. Kurze Schläfchen und häufigeres Aufwachen heißen nicht automatisch, dass euer Wachfenster falsch ist. Mehr dazu in [Schlafregression mit 4 Monaten](/de/ratgeber/schlafregression-4-monate/). Nach einem sehr kurzen Schläfchen darf das nächste Fenster auch kürzer sein.
+Viele Babys wachen jetzt nachts öfter auf und schlafen tagsüber kürzer. Das liegt meistens nicht an eurem Timing. Mehr dazu steht im Ratgeber zur [Schlafregression mit 4 Monaten](/de/ratgeber/schlafregression-4-monate/).
 
 ### 5 Monate: 105 bis 135 Minuten
 
-Die wache Zeit wird planbarer, und genau deshalb tut Übermüdung so weh. Eskaliert das Hinlegen jeden Abend, war das letzte Fenster vielleicht zu lang. Ein längeres Lied repariert das selten. Ein früherer Versuch manchmal schon.
+Gibt es jeden Abend Geschrei beim Hinlegen, zieh die Bettzeit drei Tage lang um 20 Minuten vor. Wird es besser, war das letzte Fenster zu lang.
 
 ### 6 Monate: 2 bis 2,5 Stunden
 
-Viele Babys kommen jetzt mit etwa drei Schläfchen durch den Tag. Das dritte ist oft kurz und überbrückt nur die Zeit bis zum Abend. Wenn ihr gerade mit [Beikost](/de/ratgeber/beikost-starten/) beginnt, legt das Probieren in eine wache, ruhige Phase und nicht ans Ende des Fensters.
+Üblich sind drei Schläfchen, das dritte ist oft nur ein halbes Stündchen. Falls ihr mit [Beikost](/de/ratgeber/beikost-starten/) anfangt: Etwa eine Stunde nach dem Aufwachen klappt es besser als kurz vor dem Schlafen.
 
 ### 7 bis 8 Monate: 2 bis 3 Stunden
 
-In dieser Zeit fällt bei vielen das dritte Schläfchen weg. Das zeigt sich oft so: Das Baby wehrt sich am späten Nachmittag, oder der Abend rutscht immer weiter nach hinten. An Tagen mit nur zwei Schläfchen hilft eine frühere Bettzeit.
+Bei vielen fällt jetzt das dritte Schläfchen weg. Typisch ist, dass dein Baby am späten Nachmittag nicht mehr einschlafen will oder erst um 21 Uhr müde wird. Gab es nur zwei Schläfchen, darf es an dem Tag um 18:30 Uhr ins Bett.
 
 ### 9 bis 10 Monate: 2,5 bis 3,5 Stunden
 
-Zwei Schläfchen sind jetzt häufig, eines am Vormittag und eines am frühen Nachmittag. Ein Baby, das gerade stehen übt, ist um halb fünf manchmal hellwach und um halb sechs völlig durch. Das Fenster am Morgen ist meist kürzer als das vor der Nacht.
+Meist sind es zwei Schläfchen, eines am Vormittag und eines nach dem Mittagessen. Vor der Nacht hält dein Baby länger durch als am Morgen.
 
 ### 11 bis 12 Monate: 3 bis 4 Stunden
 
-Manche Kinder verweigern rund um den ersten Geburtstag plötzlich ein Schläfchen. Das muss noch nicht der Wechsel auf eines sein. Bleibt erst einmal ein bis zwei Wochen bei zwei Angeboten und schaut, ob es sich wieder einrenkt.
+Manche verweigern plötzlich das zweite Schläfchen. Biete es trotzdem noch zwei Wochen lang an. Oft kommt es zurück, denn für nur ein Schläfchen sind viele mit einem Jahr noch zu klein.
 
 ### 13 bis 15 Monate: 3 bis 5 Stunden
 
-Die Spanne ist so breit, weil zwei verschiedene Tage darin stecken. Mit zwei Schläfchen sind es eher drei bis vier Stunden, mit einem Schläfchen eher fünf. Mit 14 Monaten ist beides normal. An Wechseltagen darf die Bettzeit ruhig eine halbe Stunde früher liegen.
+Hier gibt es zwei Arten von Tagen. Mit zwei Schläfchen sind es drei bis vier Stunden, mit einem etwa fünf. Viele wechseln wochenlang hin und her.
 
 ### 16 bis 18 Monate: 4 bis 6 Stunden
 
-Viele Kinder machen jetzt einen längeren Mittagsschlaf. Der Übergang wackelt: Ein Schläfchen fällt aus, das nächste wird zu spät, und der Abend kippt. Wenn der Schlaf trotz passender Zeiten unruhig wird, hilft euch vielleicht der Ratgeber zur [Schlafregression mit 18 Monaten](/de/ratgeber/schlafregression-18-monate/).
+Die meisten machen jetzt nur noch einen längeren Mittagsschlaf. Schläft dein Kind trotz passender Zeiten schlecht, lies beim Thema [Schlafregression mit 18 Monaten](/de/ratgeber/schlafregression-18-monate/) weiter.
 
 ### 19 bis 24 Monate: 5 bis 6 Stunden
 
-Ein Mittagsschlaf teilt den Tag in zwei lange wache Hälften. Statt Minuten zu zählen, reicht jetzt oft eine feste Mittagszeit. Schläft das Kind mittags sehr spät ein, verschiebt sich auch der Abend.
+Minuten zählen lohnt sich nicht mehr. Leg den Mittagsschlaf auf eine feste Uhrzeit, zum Beispiel 12:30 Uhr. Beginnt er erst um 15 Uhr, wird es abends spät.
 
 ## Beispieltage mit 4, 6, 9, 12, 14 und 18 Monaten
 
-So können die Richtwerte an einem Tag aussehen, der um 7:00 Uhr beginnt. Es sind Rechenbeispiele, keine Pläne zum Nachmachen. Wacht ihr um 6:00 Uhr auf, verschiebt sich alles um eine Stunde nach vorn.
+Alle Tage beginnen um 7:00 Uhr. Steht ihr um 6:00 Uhr auf, zieh überall eine Stunde ab.
 
 | Alter | Schläfchen | Abends hinlegen |
 | --- | --- | --- |
@@ -223,27 +237,25 @@ So können die Richtwerte an einem Tag aussehen, der um 7:00 Uhr beginnt. Es sin
 | 14 Monate, ein Schläfchen | 12:00–14:00 | 19:00 |
 | 18 Monate | 12:15–14:15 | 19:30 |
 
-Nächtliches Aufwachen und Trinken gehören in vielen Familien weiter dazu. Zur Einordnung des ganzen Tages: Die American Academy of Sleep Medicine empfiehlt mit 4 bis 12 Monaten 12 bis 16 Stunden Schlaf in 24 Stunden und mit 1 bis 2 Jahren 11 bis 14 Stunden, Schläfchen eingerechnet.
+Die Tage sind mit unseren Richtwerten ausgerechnet und bei keiner Familie abgeschaut. Insgesamt empfiehlt die American Academy of Sleep Medicine mit 4 bis 12 Monaten 12 bis 16 Stunden Schlaf in 24 Stunden, mit 1 bis 2 Jahren 11 bis 14 Stunden. Die Schläfchen zählen mit.
 
-## Wie verlässlich sind Wachfenster-Tabellen?
+## Müde oder schon übermüdet?
 
-Wachfenster sind Erfahrungswerte und keine medizinische Norm. Deshalb findest du je nach Quelle andere Zahlen. Die Cleveland Clinic nennt zum Beispiel 2 bis 4 Stunden für 5 bis 7 Monate und 2,5 bis 4,5 Stunden für 7 bis 10 Monate. Die Sleep Foundation fasst die Spannen noch weiter. Unsere Werte sind enger, damit du einen Startpunkt hast. Ist dein Baby länger wach und dabei zufrieden, ist das kein Fehler.
+| Müde: jetzt hinlegen | Übermüdet: erst beruhigen |
+| --- | --- |
+| gähnt, reibt sich die Augen | schreit, sobald es liegt |
+| schaut weg, blinzelt viel | schläft nur in Bewegung ein |
+| wird ruhiger, verliert das Interesse | ist abends aufgedreht und wacht nach 20 Minuten wieder auf |
 
-Für die Zeit nach dem ersten Geburtstag geben beide keine Wachfenster an. Unsere Werte ab 13 Monaten sind deshalb besonders grob.
+Kristin Barrett von der Cleveland Clinic rät, diese Zeichen mit der Uhr zu vergleichen. Wird dein Baby regelmäßig nach zwei Stunden müde, leg es fünf Minuten vorher hin.
 
-Kam dein Baby zu früh, passt das korrigierte Alter, also ab dem errechneten Termin, oft besser als das Geburtsdatum. Frag dazu eure Hebamme oder Kinderarztpraxis.
+Für jedes Schläfchen gilt im ersten Jahr dasselbe wie nachts: auf den Rücken, auf eine feste Unterlage, ohne Kissen, Decke und Kuscheltiere. Das empfiehlt die American Academy of Pediatrics.
 
-## Woran du merkst, dass das Fenster zu ist
+## So findest du euer eigenes Fenster
 
-Übermüdete Babys schlafen oft schlechter ein. Das fühlt sich ungerecht an, ist aber häufig so. Typisch sind ein plötzliches Schreien genau beim Hinlegen, Nickerchen von zwanzig oder dreißig Minuten, Einschlafen nur in Bewegung, und abends ein wacher, fast gehetzter Modus, obwohl die Augen schon reiben.
+Schreib fünf Tage lang drei Uhrzeiten auf: aufgewacht, erstes Gähnen, eingeschlafen. Die Zeit zwischen dem Aufwachen und dem ersten Gähnen ist euer Wert. Er ist wichtiger als jede Tabelle, auch als unsere.
 
-Die früheren Zeichen sind leiser, und die verpasst man leicht, wenn man selbst schon müde ist. Gähnen. Der Blick geht weg. Die Bewegungen werden fahrig. Das Spiel, das gerade noch ging, bricht ab. Wenn du drei bis fünf Tage nur aufschreibst, wann das passiert, siehst du euer Muster schneller als mit einer Uhr allein.
-
-Die Schlafumgebung bleibt dabei schlicht und sicher. Die American Academy of Pediatrics empfiehlt für das erste Jahr Rückenlage, eine feste Unterlage und kein loses Bettzeug im Schlafbereich. Ein Wachfenster ändert daran nichts. Es sagt nur, wann der Moment zum Hinlegen oft freundlicher ist.
-
-## So behältst du das in Moonli im Blick
-
-Ohne Notiz ist um halb neun alles weg. Wann war das letzte Schläfchen? Vor dem Einkaufen oder danach? Zu Hause reicht ein Zettel. Unterwegs, nachts oder mit einem zweiten Kind wird er unlesbar, und dann streitet ihr im Kopf mit einer Uhrzeit, die niemand mehr sicher hat.
+Dafür reicht ein Zettel. In Moonli tippst du beim Einschlafen und beim Aufwachen einmal, und die App nennt dir gratis das nächste Schläfchen nach Alter.
 
 <div class="not-prose my-8 flex flex-wrap items-start justify-center gap-6">
   <figure class="w-full max-w-[17rem]">
@@ -256,20 +268,4 @@ Ohne Notiz ist um halb neun alles weg. Wann war das letzte Schläfchen? Vor dem 
   </figure>
 </div>
 
-### Schlaf mit einem Fingertipp erfassen
-
-Du startest den Schlaf, wenn er wirklich beginnt, und stoppst ihn, wenn die Augen wieder offen sind. Stillen, Fläschchen, Windeln und Wachstum liegen daneben. Der Tag wird ein Bild, das du abends ansehen kannst, statt fünf Listen im Kopf zu halten.
-
-### Wachfenster und Erinnerungen
-
-Moonli zeigt eine altersgerechte Orientierung, wann dein Baby wieder müde sein könnte. Eine Erinnerung fürs nächste Schläfchen oder fürs Wickeln schaltest du nur ein, wenn sie euch entlastet. Manche wollen den Hinweis. Manche wollen Stille und nur die Zeit sehen. Beides ist in Ordnung. Das Tracking bleibt kostenlos.
-
-### Kostenlos, auch zu zweit
-
-Der andere Elternteil sieht denselben Stand. Niemand muss um 22 Uhr fragen, wann der Mittagsschlaf war, während einer von euch schon halb liegt. Die Entscheidung, wann ihr hinlegt, bleibt bei euch. Die App hält nur den Zeitpunkt fest, den ihr sonst mit euch herumtragt.
-
-## Eine Woche nur hinschauen
-
-Trag drei bis fünf Tage den Schlaf ein, ohne den ganzen Tag umzubauen. Merk dir daneben nur, wann die Müdigkeit sichtbar wurde: das Gähnen, das Wegsehen, das Spiel, das abbricht. Am Ende der Woche legst du diese Momente neben die Zeile fürs Alter.
-
-Liegt ihr regelmäßig deutlich darüber und das Hinlegen wird jeden Abend ein Kampf, probiert den nächsten Versuch früher. Liegt ihr darunter und das Baby ist zufrieden wach, gibt es nichts zu reparieren. Die Spanne ist ein Rahmen, den ihr an euren Tagen messt. Ein fremder Plan aus dem Internet kennt eure Nächte nicht.
+Gratis siehst du die Einträge von heute und gestern. Für den Verlauf über alle fünf Tage, den Tagesplan im zweiten Bild und das gemeinsame Eintragen mit deinem Partner brauchst du Premium. Einmal zahlen reicht für euch beide.

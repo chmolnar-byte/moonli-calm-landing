@@ -27,8 +27,6 @@ sources:
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
     url: https://www.nhs.uk/conditions/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
-  - name: WHO – Early childhood development
-    url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
   - q: "Bebeklerde uyanık kalma süreleri ne zamandan itibaren geçerlidir?"
     a: "Kaba bir yön olarak ilk haftalardan itibaren. O zaman pencere çoğu zaman yalnızca 45 ila 60 dakikadır ve saçma derecede kısa hissettirir. Sabit bir plan bu dönemde nadiren yardımcı olur. Tekrarlayan bir örüntü ise olur."
@@ -264,9 +262,9 @@ Uykuyu gerçekten başladığında başlatır, gözler yeniden açıldığında 
 
 Moonli, bebeğinin ne zaman yeniden yorulabileceğine dair yaşa uygun bir yön gösterir. Bir sonraki şekerleme ya da bez değişimi için bir hatırlatıcıyı yalnızca sizi rahatlatıyorsa açarsın. Bazıları ipucunu ister. Bazıları sessizlik ister ve yalnızca saati görmek. İkisi de sorun değil. Takip ücretsiz kalır.
 
-### Ücretsiz, iki kişi de
+### İki kişi birlikte kaydetmek
 
-Diğer ebeveyn aynı durumu görür. Biriniz zaten yarı yatıyorken kimsenin saat 22'de öğle şekerlemesinin ne zaman olduğunu sorması gerekmez. Ne zaman yatıracağınıza dair karar sizde kalır. Uygulama yalnızca, aksi hâlde yanınızda taşıyacağınız zamanı kaydeder.
+Moonli Premium ile diğer ebeveyn aynı durumu görür. Tek ödeme ikiniz için de yeterlidir. Biriniz zaten yarı yatıyorken kimsenin saat 22'de öğle şekerlemesinin ne zaman olduğunu sorması gerekmez. Ne zaman yatıracağınıza dair karar sizde kalır. Uygulama yalnızca, aksi hâlde yanınızda taşıyacağınız zamanı kaydeder.
 
 ## Bir hafta yalnızca bakmak
 

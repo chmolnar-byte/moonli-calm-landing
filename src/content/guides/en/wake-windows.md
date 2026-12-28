@@ -4,9 +4,9 @@ lang: en
 urlSlug: baby-wake-windows
 title: "Baby wake windows by age: month-by-month chart"
 seoTitle: "Wake windows by age: month-by-month baby chart | Moonli"
-description: "How long can your baby stay awake? Wake windows for every month from newborn to 24 months, with sample days, number of naps and signs of tiredness."
+description: "How long can your baby stay awake? Wake windows for every month from newborn to 24 months, three sources compared, sample days and what to do after a short nap."
 pubDate: 2026-10-02
-updatedDate: 2026-12-25
+updatedDate: 2026-12-28
 draft: false
 related:
   - sleep-routines
@@ -27,36 +27,26 @@ sources:
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
     url: https://www.nhs.uk/conditions/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
-  - name: WHO – Early childhood development
-    url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
   - q: "How long is the wake window at 4 months?"
-    a: "Usually 90 to 120 minutes. At 5 months it is about 105 to 135 minutes, and at 6 months roughly two to two and a half hours. These are guides, and a baby after a poor night often tips over sooner."
+    a: "Usually 90 to 120 minutes. At 5 months it is about 105 to 135 minutes, and at 6 months 2 to 2.5 hours."
   - q: "What are wake windows at 9 months?"
-    a: "Usually two and a half to three and a half hours, often with two naps a day. The morning window is often shorter than the one before bed."
+    a: "Usually 2.5 to 3.5 hours with two naps a day. The first one in the morning is often shorter than the last one before bed."
   - q: "What are wake windows at 14 months?"
-    a: "Usually three to five hours, depending on whether your toddler still takes two naps or has moved to one. The move to one nap often happens between 12 and 18 months."
+    a: "Three to four hours on two naps, about five on one nap. Many toddlers move to one nap between 12 and 18 months."
   - q: "When do wake windows start to matter?"
-    a: "From the first weeks, as a rough guide. At 0 to 6 weeks the window is often only 45 to 60 minutes. You are not building a timetable. You are learning the stretch your baby can actually hold."
+    a: "From birth, but only roughly in the first weeks. Up to about six weeks they last 45 to 60 minutes, feeding and changing included. You do not need a schedule yet."
   - q: "What if my baby looks tired sooner?"
-    a: "Follow the baby. A chart is a range, and your child has already had a night the chart never met. Yawning, looking away, or fuss that arrives all at once is the better clock."
+    a: "Put them down. After a bad night, a short nap or with a cold, the window is often shorter than the chart says."
   - q: "Does sleep tracking cost money in Moonli?"
-    a: "No. Sleep, feeds, diapers, growth and wake-window guidance stay free. Turn a reminder on only if it actually lightens the day."
+    a: "Logging sleep and seeing the next nap by age is free, and you can view entries from today and yesterday. The full history, the day plan and access for your partner are part of Premium."
   - q: "Does an app replace a midwife or paediatrician?"
-    a: "No. If breathing, feeding or a distress that will not settle worries you, get medical help. A log only helps you see the day you already lived."
+    a: "No. If your baby is hardly feeding, is breathing oddly or will not wake up, get medical help right away."
 ---
 
 ## The short answer
 
-A wake window is the time a baby can be awake between two sleeps without getting overtired. It grows with age: about 45–60 minutes in the first six weeks, 90–120 minutes at 4 months, 2–2.5 hours at 6 months, 2.5–3.5 hours at 9 months, 3–4 hours at 12 months and 5–6 hours by the second birthday. These are guides. Yawning and looking away tell you when your own baby is tired.
-
-You know the moment. A minute ago the baby was with you, looking, feeding, a fist against a cheek. Ten minutes later everything is too much: the light, your voice, their own body. A wake window is the stretch in between. After waking, a baby can carry the world for a while. Then they are tired enough for the next sleep. Wait past that, and tiredness often tips into overwhelm. Putting them down gets harder, even though everyone in the room is exhausted.
-
-The stretch grows over the months. The chart below is a range drawn from what many families see. It is a frame you can lean on. It does not grade you.
-
-## Wake windows by age
-
-In the first months a baby does not yet have a reliable day-and-night rhythm. They get tired, sleep, wake, get tired again. How long the awake stretch holds depends on age, and just as much on last night, on a cold, on a leap where suddenly everything is new. On some days the bar in the chart is exactly right. On others it is only where looking begins.
+A wake window is the time from waking up to the next nap. Newborns manage 45 to 60 minutes. At 4 months it is 90 to 120 minutes, at 6 months 2 to 2.5 hours and at 9 months 2.5 to 3.5 hours. Around the first birthday, expect 3 to 4 hours. If your baby yawns or looks away sooner, put them down sooner.
 
 <div class="not-prose my-8 rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-6">
   <p class="mb-1 text-sm font-semibold text-foreground">Wake windows by age</p>
@@ -155,61 +145,85 @@ In the first months a baby does not yet have a reliable day-and-night rhythm. Th
   </div>
 </div>
 
-These are guides drawn from what many families see. Sources give slightly different ranges, and every baby is different.
+Feeding and changing count as awake time. If your 4 month old wakes at 9:30, the next nap is due between 11:00 and 11:30.
 
-Read every bar as a span. A four-month-old can be happily awake for a hundred minutes on a bright morning and tip over after eighty on the day after a short night. Once you have seen that, the table gets kinder. It takes the guessing out of the evening, when nobody can quite remember when the last nap actually was.
+## Why does every chart say something else?
+
+Because nobody knows the exact number. Wake windows are rules of thumb, not a medical standard. This is how far three charts are apart:
+
+| Age | Moonli | Cleveland Clinic | Sleep Foundation |
+| --- | --- | --- | --- |
+| 2 months | 1 to 1.5 h | 1 to 2 h | 1 to 3 h |
+| 4 months | 1.5 to 2 h | 1.25 to 2.5 h | 1 to 3 h |
+| 6 months | 2 to 2.5 h | 2 to 4 h | 1.5 to 4.5 h |
+| 9 months | 2.5 to 3.5 h | 2.5 to 4.5 h | 1.5 to 6 h |
+| 11 months | 3 to 4 h | 3 to 6 h | 3 to 7.5 h |
+
+Ours are narrower on purpose, because you cannot plan an afternoon around "one and a half to six hours". The price is that we will be wrong more often. If your baby stays awake longer and is happy, let them.
+
+The other two give no numbers after the first birthday. That makes our ranges from 13 months on the least certain ones on this page.
+
+If your baby was born early, count from the due date, and ask your midwife, health visitor or paediatrician if you are unsure.
+
+## The nap was too short. Now what?
+
+Use the lower number for the next window. Say your 4 month old fell asleep at 8:30 and was up again at 9:00. Try the next nap from 10:30 instead of waiting until 11:00. That is our own rule of thumb, not a study.
+
+Afternoons are harder. When the last nap is short or does not happen, the gap until bedtime quickly grows to four or five hours. Several parents complain about exactly that in the baby app reviews we [went through in December 2026](/en/compare/napper-huckleberry/). You can add a 20 to 30 minute nap, in the pram or carrier if that is what works. Or bring bedtime forward that day.
+
+## Wake windows by age
 
 ### 0 to 6 weeks: 45 to 60 minutes
 
-Sleep still comes in pieces, and that is all right. After a feed and a diaper change, the window is often nearly over. What carries you is closeness, milk and a quiet place, not a plan. If the eyes are closing while you are still thinking "it cannot be time yet", it may already be time.
+After feeding and changing there are often only ten minutes left. You do not have to entertain your baby in that time. Some are tired again after half an hour, and that is normal too.
 
 ### 2 month old wake windows: 60 to 90 minutes
 
-Many babies now look for longer and smile back. That is exciting and tiring at once. Start watching for quiet signs after about an hour. Naps can last twenty minutes or two hours, and both happen.
+Start looking for tired signs after about an hour. Naps can last twenty minutes or two hours without you having done anything wrong.
 
 ### 3 month old wake windows: 75 to 105 minutes
 
-This is where many parents breathe out, because something repeats: feed, awake, yawn, sleep. The first window of the morning is often the shortest. One rough morning knocks the pattern over, and tomorrow it is back.
+The first window of the day is often the shortest. A baby who wakes at 7:00 is sometimes asleep again by 8:15.
 
 ### 4 month old wake windows: 90 to 120 minutes
 
-Sleep often shifts noticeably around the fourth month. Short naps and more waking do not automatically mean your wake window is wrong. More in the [4-month sleep regression guide](/en/guides/4-month-sleep-regression/). After a very short nap, the next window can be shorter too.
+Many babies now wake more at night and nap for less time during the day. Usually your timing is not the cause. There is more in our guide to the [4-month sleep regression](/en/guides/4-month-sleep-regression/).
 
 ### 5 month old wake windows: 105 to 135 minutes
 
-Awake time gets easier to picture, which is exactly why overtiredness hurts so much. If bedtime escalates every evening, the last window may have been too long. A longer song rarely repairs that. An earlier try sometimes does.
+If every bedtime ends in screaming, move it 20 minutes earlier for three days. If that helps, the last window was too long.
 
 ### 6 month old wake windows: 2 to 2.5 hours
 
-Many babies now get through the day on about three naps. The third is often short and only bridges the time until evening. If you are just [starting solids](/en/guides/starting-solids/), offer first tastes in a calm, awake stretch rather than at the end of the window.
+Three naps are common, and the third is often only half an hour. Starting [solids](/en/guides/starting-solids/)? About an hour after waking works better than right before a nap.
 
 ### 7 and 8 month old wake windows: 2 to 3 hours
 
-This is when many babies drop the third nap. It often looks like this: your baby fights the late afternoon nap, or bedtime keeps sliding later. On days with only two naps, an earlier bedtime helps.
+This is when many babies drop the third nap. You notice it when yours will not fall asleep in the late afternoon, or is not tired until 9 pm. After a day with only two naps, bedtime can be 6:30 pm.
 
 ### 9 and 10 month old wake windows: 2.5 to 3.5 hours
 
-Two naps are common now, one in the morning and one in the early afternoon. A baby who is practising standing can be wide awake at half past four and completely done at half past five. The morning window is usually shorter than the one before bed.
+Most babies take two naps, one in the morning and one after lunch. They last longer before bedtime than they do in the morning.
 
 ### 11 and 12 month old wake windows: 3 to 4 hours
 
-Some babies suddenly refuse a nap around the first birthday. That does not have to be the move to one nap yet. Keep offering two for a week or two and see whether it settles.
+Some babies suddenly refuse the second nap. Keep offering it for another two weeks. It often comes back, because many one year olds are not ready for a single nap yet.
 
 ### 13, 14 and 15 month old wake windows: 3 to 5 hours
 
-The range is wide because it holds two different kinds of day. On two naps, expect closer to three to four hours. On one nap, closer to five. At 14 months both are normal. On transition days, bedtime can happily move half an hour earlier.
+There are two kinds of days at this age. On two naps, expect three to four hours. On one nap, about five. Many toddlers switch back and forth for weeks.
 
 ### 16 to 18 month old wake windows: 4 to 6 hours
 
-Many toddlers now take one longer midday nap. The switch wobbles: one nap drops, the next comes too late, and the evening tips over. If sleep turns restless even though the timing fits, the [18-month sleep regression guide](/en/guides/18-month-sleep-regression/) may help.
+Most toddlers now take one longer midday nap. If yours sleeps badly although the times fit, read about the [18-month sleep regression](/en/guides/18-month-sleep-regression/).
 
 ### 19 to 24 month old wake windows: 5 to 6 hours
 
-One midday nap splits the day into two long awake halves. Instead of counting minutes, a steady nap time is often enough now. If the nap starts very late, the evening moves too.
+Counting minutes is no longer worth it. Give the nap a fixed time, for example 12:30. If it only starts at 3 pm, bedtime will be late.
 
 ## Sample days at 4, 6, 9, 12, 14 and 18 months
 
-This is how the ranges can look on a day that starts at 7:00 am. These are worked examples, not schedules to copy. If your day starts at 6:00, everything moves an hour earlier.
+All days start at 7:00 am. If you get up at 6:00, take an hour off everything.
 
 | Age | Naps | Down for the night |
 | --- | --- | --- |
@@ -221,27 +235,25 @@ This is how the ranges can look on a day that starts at 7:00 am. These are worke
 | 14 months, one nap | 12:00–2:00 | 7:00 pm |
 | 18 months | 12:15–2:15 | 7:30 pm |
 
-Night waking and night feeds are still part of life in many families. For the day as a whole, the American Academy of Sleep Medicine recommends 12 to 16 hours of sleep per 24 hours at 4 to 12 months, and 11 to 14 hours at 1 to 2 years, naps included.
+We calculated these days from our own ranges. They are not copied from a real family. In total, the American Academy of Sleep Medicine recommends 12 to 16 hours of sleep in 24 hours at 4 to 12 months and 11 to 14 hours at 1 to 2 years. Naps count.
 
-## How reliable are wake window charts?
+## Tired or already overtired?
 
-Wake windows are rules of thumb, not a medical standard. That is why the numbers differ from source to source. Cleveland Clinic, for example, gives 2 to 4 hours at 5 to 7 months and 2.5 to 4.5 hours at 7 to 10 months. The Sleep Foundation's ranges are wider still. Ours are narrower so that you have a place to start. If your baby stays awake longer and is content, nothing is wrong.
+| Tired: put them down now | Overtired: calm them first |
+| --- | --- |
+| yawns, rubs their eyes | cries as soon as they lie down |
+| looks away, blinks a lot | only falls asleep in motion |
+| gets quieter, loses interest | is wired in the evening and up again after 20 minutes |
 
-Neither source lists wake windows after the first birthday, so treat our ranges from 13 months on as especially rough.
+Paediatrician Kristin Barrett of Cleveland Clinic suggests checking these signs against the clock. If your baby regularly gets sleepy after two hours, put them down five minutes before that.
 
-If your baby was born early, corrected age, counted from the due date, is often a better fit than the birth date. Ask your midwife, health visitor or paediatrician.
+In the first year, every nap follows the same rules as the night: on the back, on a firm surface, with no pillow, blanket or soft toys. That is what the American Academy of Pediatrics recommends.
 
-## How you can tell the window has closed
+## How to find your own baby's window
 
-Overtired babies often fall asleep worse. That feels unfair, and it is common. Typical signs are a sudden cry the moment you lie them down, naps of twenty or thirty minutes, sleep that only happens in motion, and an evening that turns wired and almost hunted even while the eyes are already rubbing.
+For five days, write down three times: woke up, first yawn, fell asleep. The stretch from waking to the first yawn is your number. It matters more than any chart, including ours.
 
-The earlier signs are quieter, and they are easy to miss when you are tired too. A yawn. The gaze leaves. Movements get jerky. The game that was working a minute ago falls apart. If you write down for three to five days when that happens, you will see your pattern faster than with a clock alone.
-
-The sleep space stays plain and safe beside all of this. The American Academy of Pediatrics recommends, for the first year, back sleeping, a firm surface, and no loose bedding in the sleep space. A wake window does not change that. It only says when the moment to lie down is often kinder.
-
-## How Moonli keeps this in view
-
-Without a note, half past eight erases everything. Was the last nap before the shop or after? At home a scrap of paper is enough. Out, at night, or with a second child, the scrap becomes unreadable, and then you are arguing in your head with a time nobody is sure of anymore.
+A piece of paper is enough for this. In Moonli you tap once when your baby falls asleep and once when they wake up, and the app shows the next nap by age for free.
 
 <div class="not-prose my-8 flex flex-wrap items-start justify-center gap-6">
   <figure class="w-full max-w-[17rem]">
@@ -254,20 +266,4 @@ Without a note, half past eight erases everything. Was the last nap before the s
   </figure>
 </div>
 
-### Log sleep with one tap
-
-You start the sleep when it really begins, and you stop it when the eyes are open again. Breast, bottle, diapers and growth sit beside it. The day becomes a picture you can look at in the evening, instead of five lists you have to hold in your head.
-
-### Wake windows and reminders
-
-Moonli shows an age-based guide for when your baby might be tired again. A reminder for the next nap, or for a diaper, stays off until you want it. Some people want the nudge. Some people want quiet, and only the time. Both are fine. Tracking stays free.
-
-### Free, including for both parents
-
-The other parent sees the same record. Nobody has to ask at 10 p.m. when the midday nap was, while one of you is already half lying down. When you put the baby down stays your decision. The app only holds the time you would otherwise carry around.
-
-## One week of watching only
-
-Log sleep for three to five days without rebuilding the whole day. Beside that, notice only when tiredness became visible: the yawn, the look away, the game that stops. At the end of the week, lay those moments next to the row for your baby's age.
-
-If you are regularly well past it and bedtime is a fight every evening, try the next attempt earlier. If you are under it and the baby is content and awake, there is nothing to repair. The range is a frame you measure against your own days. A stranger's plan from the internet has not lived your nights.
+The free version shows entries from today and yesterday. To look back over all five days, use the day plan in the second picture or log together with your partner, you need Premium. One payment covers both of you.

@@ -27,8 +27,6 @@ sources:
     url: https://www.aap.org/en/patient-care/safe-sleep/
   - name: NHS – Helping your baby to sleep
     url: https://www.nhs.uk/conditions/baby/caring-for-a-newborn/helping-your-baby-to-sleep/
-  - name: WHO – Early childhood development
-    url: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/early-childhood-development
 faq:
   - q: "Combien dure la fenêtre d'éveil à 4 mois ?"
     a: "En général 90 à 120 minutes. À 5 mois, c'est environ 105 à 135 minutes, et à 6 mois deux heures à deux heures et demie. Ce sont des repères, et après une mauvaise nuit un bébé fatigue souvent plus tôt."
@@ -262,9 +260,9 @@ Tu lances le sommeil quand il commence vraiment, et tu l'arrêtes quand les yeux
 
 Moonli montre un repère selon l'âge, pour quand ton bébé pourrait être de nouveau fatigué. Un rappel pour la prochaine sieste, ou pour la couche, reste éteint tant que tu ne le veux pas. Certaines personnes veulent l'indication. D'autres veulent le silence, et seulement l'heure. Les deux vont. Le suivi reste gratuit.
 
-### Gratuit, aussi à deux
+### Suivre à deux
 
-L'autre parent voit le même état. Personne n'a à demander à 22 heures quand était la sieste de midi, pendant que l'un de vous est déjà à moitié allongé. Le moment où vous posez le bébé reste votre décision. L'app garde seulement l'heure que vous porteriez sinon.
+Avec Moonli Premium, l'autre parent voit le même état. Un seul paiement suffit pour vous deux. Personne n'a à demander à 22 heures quand était la sieste de midi, pendant que l'un de vous est déjà à moitié allongé. Le moment où vous posez le bébé reste votre décision. L'app garde seulement l'heure que vous porteriez sinon.
 
 ## Une semaine à seulement regarder
 
