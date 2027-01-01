@@ -18,6 +18,8 @@ sources:
     url: https://apps.apple.com/de/app/id1169136078
   - name: "Nara Baby im deutschen App Store"
     url: https://apps.apple.com/de/app/id1444639029
+  - name: "Nara Baby: Fragen und Antworten zum Preis (Englisch)"
+    url: https://nara.com/pages/nara-baby-app-faqs
 related:
   - huckleberry-partner-einladen
   - huckleberry-laedt-nicht
@@ -42,7 +44,7 @@ Huckleberry ist eine gute App. Im amerikanischen App Store hat sie 4,9 Sterne be
 
 ## Warum Nara Baby nicht in der Tabelle steht
 
-Nara Baby ist eine beliebte Empfehlung, hilft dir hier aber nicht weiter: Die App gibt es laut App Store nur auf Englisch. Dazu kommt, dass sie nicht mehr gratis ist. In den Bewertungen seit Herbst 2026 ärgern sich viele, dass sogar das Eintragen Geld kostet.
+Nara Baby ist eine beliebte Empfehlung, hilft dir hier aber nicht weiter: Die App gibt es laut App Store nur auf Englisch. Dazu kommt, dass sie nicht mehr gratis ist. Seit Herbst 2026 kostet sogar das Eintragen Geld. Was du mit Nara jetzt tun kannst, steht [auf einer eigenen Seite](/de/vergleich/nara-baby-alternative/).
 
 ## Wenn du nur eine ausprobierst
 

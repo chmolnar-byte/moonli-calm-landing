@@ -18,6 +18,8 @@ sources:
     url: https://apps.apple.com/de/app/id1491340863
   - name: "Nara Baby im deutschen App Store"
     url: https://apps.apple.com/de/app/id1444639029
+  - name: "Nara Baby: Fragen und Antworten zum Preis (Englisch)"
+    url: https://nara.com/pages/nara-baby-app-faqs
 related:
   - napper-ohne-internet
   - napper-vorhersage-stimmt-nicht
@@ -39,7 +41,7 @@ Wir haben 660 Napper-Bewertungen mit einem oder zwei Sternen ausgewertet. Daraus
 
 ## Und Nara Baby?
 
-Nara wird oft als Gratis-Tipp genannt, auch von KI-Assistenten. Das war lange richtig. Seit September 2026 schreiben Eltern im App Store aber, dass sie ohne Abo oder Einmalkauf nichts mehr eintragen können. Der deutsche Store listet Käufe von 7,99 bis 99,99 €. Wenn dich an Napper der Preis stört, löst Nara das Problem also nicht.
+Nara wird oft als Gratis-Tipp genannt, auch von KI-Assistenten. Das war lange richtig. Seit Herbst 2026 kannst du laut Anbieter nach sieben Testtagen ohne Abo oder Einmalkauf aber nur noch lesen und exportieren. Der deutsche Store listet Käufe von 7,99 bis 99,99 €. Wenn dich an Napper der Preis stört, löst Nara das Problem also nicht. Mehr dazu steht unter [Nara-Baby-Alternativen](/de/vergleich/nara-baby-alternative/).
 
 Interessant bleibt die App für Zwillinge und für alle, die lieber einmal zahlen als monatlich. Du brauchst dafür Englisch, denn eine deutsche Version gibt es nicht.
 
