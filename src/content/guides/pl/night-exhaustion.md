@@ -56,7 +56,7 @@ Przy karmieniu piersią lub butelką telefon i tak często jest potrzebny, bo ta
 
 ### Stan jest już zapisany
 
-Jeśli nie musisz odtwarzać, która strona była następna, to o jedną decyzję mniej. Drugi rodzic rano może zobaczyć, co było, bez opowiadania, gdy Ty chcesz znów zasnąć. To opowiadanie jest osobną warstwą zmęczenia. Nie ma jej w żadnej tabeli, a często to właśnie ona jeszcze boli przy śniadaniu.
+Jeśli nie musisz odtwarzać, która strona była następna, to o jedną decyzję mniej. Z Premium drugi rodzic może rano zobaczyć, co było, bez opowiadania, gdy Ty chcesz znów zasnąć. To opowiadanie jest osobną warstwą zmęczenia. Nie ma jej w żadnej tabeli, a często to właśnie ona jeszcze boli przy śniadaniu.
 
 ### Zdanie do Ciebie, nie do dziecka
 
@@ -70,7 +70,7 @@ Nie musisz do nikogo pisać. To nie feed do obsługiwania i nie grupa, w której
 
 ## Co Moonli robi tej nocy konkretnie
 
-Tryb ciemny na spojrzenie na sen i posiłek. Klub 3:00 w nocy jako cicha wskazówka. Sprawdzian energii i krótkie ćwiczenia dla Ciebie, oddzielone od dziennika dziecka. Parent-Sync, żeby noc nie musiała być tłumaczona dopiero przy śniadaniu.
+Tryb ciemny na spojrzenie na sen i posiłek. Klub 3:00 w nocy jako cicha wskazówka. Sprawdzian energii i krótkie ćwiczenia dla Ciebie, oddzielone od dziennika dziecka. Parent-Sync (Premium), żeby noc nie musiała być tłumaczona dopiero przy śniadaniu.
 
 Nic z tego nie uśpi dziecka. Wszystko to zdejmuje dodatkowe zadanie z człowieka, który już nie śpi. Jeśli wyczerpanie robi się cięższe niż nieprzespana noc, kolejny krok należy do specjalisty. Śledzenie i te nocne funkcje pozostają częścią praktyczną. Samo śledzenie pozostaje bezpłatne.
 

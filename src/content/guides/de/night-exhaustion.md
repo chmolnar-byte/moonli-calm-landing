@@ -56,7 +56,7 @@ Beim Stillen oder bei der Flasche muss das Telefon oft trotzdem her, weil dort d
 
 ### Der Stand ist schon geschrieben
 
-Wenn du nicht rekonstruieren musst, welche Seite dran war, ist eine Entscheidung weniger. Der andere Elternteil kann am Morgen sehen, was war, ohne dass du es erzählst, während du wieder einschlafen willst. Diese Nacherzählung ist eine eigene Schicht Müdigkeit. Sie steht in keiner Tabelle, und sie ist oft das, was am Frühstückstisch noch wehtut.
+Wenn du nicht rekonstruieren musst, welche Seite dran war, ist eine Entscheidung weniger. Mit Premium kann der andere Elternteil am Morgen sehen, was war, ohne dass du es erzählst, während du wieder einschlafen willst. Diese Nacherzählung ist eine eigene Schicht Müdigkeit. Sie steht in keiner Tabelle, und sie ist oft das, was am Frühstückstisch noch wehtut.
 
 ### Ein Satz zu dir, nicht zum Baby
 
@@ -70,7 +70,7 @@ Du musst niemandem schreiben. Es ist kein Feed, den du bedienen musst, und keine
 
 ## Was Moonli in dieser Nacht konkret tut
 
-Dark Mode für den Blick auf Schlaf und Mahlzeit. Der 3-AM-Club als stiller Hinweis. Ein Energie-Check und kurze Übungen für dich, getrennt vom Protokoll des Babys. Parent-Sync, damit die Nacht nicht erst am Frühstückstisch übersetzt werden muss.
+Dark Mode für den Blick auf Schlaf und Mahlzeit. Der 3-AM-Club als stiller Hinweis. Ein Energie-Check und kurze Übungen für dich, getrennt vom Protokoll des Babys. Parent-Sync (Premium), damit die Nacht nicht erst am Frühstückstisch übersetzt werden muss.
 
 Nichts davon legt das Baby schlafen. Alles davon nimmt eine Extraaufgabe von dem Menschen, der schon wach ist. Wenn die Erschöpfung schwerer wird als eine wache Nacht, gehört der nächste Schritt zu einer Fachperson. Das Tracking und diese Nachtfunktionen bleiben der praktische Teil. Das Tracking selbst bleibt kostenlos.
 

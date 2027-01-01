@@ -34,7 +34,7 @@ faq:
   - q: "Dois-je donner un biberon pour que la soirée soit plus calme ?"
     a: "Tu n'y es pas obligée, et ce n'est pas forcément une erreur. Si tu t'inquiètes pour ta production de lait ou si tu es épuisée, parles-en à ta sage-femme ou à une consultante en lactation. Elles regardent ton bébé et votre situation."
   - q: "Moonli aide-t-il pour les tétées groupées ?"
-    a: "Dans le journal des tétées, tu vois combien de fois et combien de temps ton bébé a tété, et tu peux noter d'une main la nuit. Les deux parents voient le même état et vous n'avez pas à raconter la soirée. L'appli ne pose pas de diagnostic."
+    a: "Dans le journal des tétées, tu vois combien de fois et combien de temps ton bébé a tété, et tu peux noter d'une main la nuit. Avec Premium, les deux parents voient le même état et vous n'avez pas à raconter la soirée. L'appli ne pose pas de diagnostic."
 ---
 
 ## La réponse courte
@@ -87,7 +87,7 @@ N'introduis pas de biberon ni de diversification comme solution aux soirées agi
 
 Dans le journal des tétées, tu notes d'une main le côté et la durée. Lors des tétées groupées, cela aide à comprendre la soirée ensuite : combien de tétées, quand cela s'est-il calmé ? Tu n'as rien à raconter.
 
-### Les deux parents voient le même état
+### Avec Premium, les deux parents voient le même état
 
 Celui ou celle qui prend le bébé voit quand a eu lieu la dernière tétée. Cela enlève la pression de la question « Quand a-t-il tété pour la dernière fois ? ». L'état est là sans que personne ait à demander.
 

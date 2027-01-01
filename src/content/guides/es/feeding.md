@@ -4,7 +4,7 @@ lang: es
 urlSlug: seguimiento-lactancia-biberon
 title: "Tener a la vista el pecho y el biberón"
 seoTitle: "Seguir la lactancia: lado, tiempo, cantidad | Moonli"
-description: "Qué datos ayudan de verdad con el pecho y el biberón, y cómo los dos progenitores ven el mismo registro. Sin papeles de noche."
+description: "Qué datos ayudan de verdad con el pecho y el biberón, y cómo los dos progenitores ven el mismo registro con Premium. Sin papeles de noche."
 pubDate: 2026-10-02
 updatedDate: 2026-10-02
 draft: false
@@ -29,7 +29,7 @@ faq:
   - q: "¿Cada cuánto es suficiente?"
     a: "Las primeras semanas, cada dos o tres horas es frecuente, también de noche. Es un marco en el que apoyarte cuando las cuatro de la mañana parecen imposibles. Pocos pañales mojados, o un bebé que apenas despierta para tomar, corresponden a matrona o pediatría."
   - q: "¿Los dos pueden ver el biberón?"
-    a: "Sí. En Moonli la otra persona ve el mismo registro. No tienes que recontar la noche en el desayuno mientras intentas volver a ser una persona."
+    a: "Sí, con Moonli Premium. Una persona registra gratis, y con Premium los dos veis el mismo registro. No tienes que recontar la noche en el desayuno mientras intentas volver a ser una persona."
   - q: "¿El seguimiento sustituye una asesoría de lactancia?"
     a: "No. El dolor, un peso que no sube o la duda de si llega suficiente corresponden a una profesional. La nota solo muestra lo que pasó, para que la conversación no empiece desde una suposición agotada."
 ---
@@ -90,7 +90,7 @@ Tú decides qué registra un toque. Si de noche casi solo necesitas el lado, ese
 
 ### Un recordatorio, si lo queréis
 
-Un aviso de la siguiente toma es posible. Se queda apagado hasta que lo activáis. Hay quien quiere ver el intervalo y no oír nada. Hay quien agradece que le recuerden, porque si no el día se desdibuja. Las dos cosas valen. El seguimiento sigue siendo gratis, también cuando la otra persona ve el mismo registro.
+Un aviso de la siguiente toma es posible. Se queda apagado hasta que lo activáis. Hay quien quiere ver el intervalo y no oír nada. Hay quien agradece que le recuerden, porque si no el día se desdibuja. Las dos cosas valen. El seguimiento es gratis para un progenitor. Para que la otra persona vea el mismo registro necesitáis Premium.
 
 ## Una noche que por la mañana todavía se lee
 

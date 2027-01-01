@@ -62,7 +62,7 @@ const de: OverviewCopy = {
     "Schlaf, Stillen, Wachfenster und Beikost. Welche Funktion den Alltag trägt, und was dauerhaft kostenlos bleibt.",
   h1: "Alle Funktionen von Moonli",
   intro:
-    "Moonli bündelt den Babyalltag an einem Ort: Schlaf, Mahlzeiten, Windeln, Wachstum und die Menschen, die das Kind gemeinsam tragen. Der Überblick bleibt kostenlos. Die Übersicht zeigt, welche Funktion welche Frage löst.",
+    "Moonli bündelt den Babyalltag an einem Ort: Schlaf, Mahlzeiten, Windeln, Wachstum und die Menschen, die das Kind gemeinsam tragen. Das Tracken ist für einen Elternteil kostenlos, zu zweit braucht ihr Premium. Die Übersicht zeigt, welche Funktion welche Frage löst.",
   groups: {
     day: {
       title: "Schlaf, Essen und Wachstum",
@@ -70,7 +70,7 @@ const de: OverviewCopy = {
     },
     together: {
       title: "Beide Eltern, ein Stand",
-      intro: "Was einer festhält, sieht der andere. Phasenwissen liegt daneben, nicht in einem zweiten Tab.",
+      intro: "Was einer festhält, sieht mit Premium auch der andere. Phasenwissen liegt daneben, nicht in einem zweiten Tab.",
     },
     calm: {
       title: "Ruhe ohne Bildschirm in der Hand",
@@ -112,7 +112,7 @@ const de: OverviewCopy = {
     },
     "parent-sync": {
       title: "Parent-Sync",
-      text: "Beide Eltern sehen denselben Stand in Echtzeit. Care-Arbeit wird sichtbar, statt im Kopf einer Person zu bleiben.",
+      text: "Mit Premium sehen beide Eltern denselben Stand in Echtzeit. Care-Arbeit wird sichtbar, statt im Kopf einer Person zu bleiben.",
     },
     "info-hub": {
       title: "Info-Hub",
@@ -155,7 +155,7 @@ const en: OverviewCopy = {
     "Sleep tracking, wake windows, feeding, WHO curves and parent sync. What each Moonli feature is for, and what stays free.",
   h1: "Every Moonli feature",
   intro:
-    "Moonli keeps the baby day in one place: sleep, feeds, diapers, growth and the two adults sharing the work. Tracking stays free. This page shows which feature answers which question.",
+    "Moonli keeps the baby day in one place: sleep, feeds, diapers, growth and the two adults sharing the work. Tracking is free for one parent, for two you need Premium. This page shows which feature answers which question.",
   groups: {
     day: {
       title: "Sleep, food and growth",
@@ -163,7 +163,7 @@ const en: OverviewCopy = {
     },
     together: {
       title: "Both parents, one record",
-      intro: "What one person logs, the other sees. Phase notes sit next to it.",
+      intro: "With Premium, what one person logs, the other sees. Phase notes sit next to it.",
     },
     calm: {
       title: "Calm without a screen in their hands",
@@ -205,7 +205,7 @@ const en: OverviewCopy = {
     },
     "parent-sync": {
       title: "Parent sync",
-      text: "Both parents see the same record in real time. Care work stops living in one person's head.",
+      text: "With Premium, both parents see the same record in real time. Care work stops living in one person's head.",
     },
     "info-hub": {
       title: "Info hub",
@@ -248,7 +248,7 @@ const es: OverviewCopy = {
     "Seguimiento del sueño, ventanas de sueño, tomas, curvas OMS y sincronización entre padres. Qué hace cada función y qué sigue siendo gratis.",
   h1: "Todas las funciones de Moonli",
   intro:
-    "Moonli junta el día del bebé en un solo lugar: sueño, tomas, pañales, crecimiento y las dos personas que cuidan. El seguimiento es gratis. Aquí ves qué función responde a qué pregunta.",
+    "Moonli junta el día del bebé en un solo lugar: sueño, tomas, pañales, crecimiento y las dos personas que cuidan. El seguimiento es gratis para un progenitor; para los dos necesitáis Premium. Aquí ves qué función responde a qué pregunta.",
   groups: {
     day: {
       title: "Sueño, comida y crecimiento",
@@ -256,7 +256,7 @@ const es: OverviewCopy = {
     },
     together: {
       title: "Los dos progenitores, un mismo registro",
-      intro: "Lo que anota una persona lo ve la otra. La fase del bebé está al lado.",
+      intro: "Con Premium, lo que anota una persona lo ve la otra. La fase del bebé está al lado.",
     },
     calm: {
       title: "Calma sin una pantalla en las manos",
@@ -298,7 +298,7 @@ const es: OverviewCopy = {
     },
     "parent-sync": {
       title: "Sincronización entre padres",
-      text: "Las dos personas ven el mismo registro al momento. El cuidado deja de vivir en una sola cabeza.",
+      text: "Con Premium, las dos personas ven el mismo registro al momento. El cuidado deja de vivir en una sola cabeza.",
     },
     "info-hub": {
       title: "Info hub",
@@ -341,7 +341,7 @@ const fr: OverviewCopy = {
     "Suivi du sommeil, fenêtres d'éveil, tétées, courbes OMS et synchro parentale. À quoi sert chaque fonction, et ce qui reste gratuit.",
   h1: "Toutes les fonctions de Moonli",
   intro:
-    "Moonli réunit la journée de bébé au même endroit : sommeil, repas, couches, croissance et les deux adultes qui portent le soin. Le suivi reste gratuit. Cette page dit quelle fonction répond à quelle question.",
+    "Moonli réunit la journée de bébé au même endroit : sommeil, repas, couches, croissance et les deux adultes qui portent le soin. Le suivi est gratuit pour un parent, à deux il vous faut Premium. Cette page dit quelle fonction répond à quelle question.",
   groups: {
     day: {
       title: "Sommeil, repas et croissance",
@@ -349,7 +349,7 @@ const fr: OverviewCopy = {
     },
     together: {
       title: "Les deux parents, un seul suivi",
-      intro: "Ce que l'un note, l'autre le voit. La phase du bébé est à côté.",
+      intro: "Avec Premium, ce que l'un note, l'autre le voit. La phase du bébé est à côté.",
     },
     calm: {
       title: "Du calme sans écran dans les mains",
@@ -391,7 +391,7 @@ const fr: OverviewCopy = {
     },
     "parent-sync": {
       title: "Synchro parentale",
-      text: "Les deux parents voient le même suivi en temps réel. Le soin ne reste plus dans une seule tête.",
+      text: "Avec Premium, les deux parents voient le même suivi en temps réel. Le soin ne reste plus dans une seule tête.",
     },
     "info-hub": {
       title: "Info hub",
@@ -434,7 +434,7 @@ const ru: OverviewCopy = {
     "Трекинг сна, окна бодрствования, кормления, кривые ВОЗ и синхронизация родителей. Какая функция за что отвечает и что остаётся бесплатным.",
   h1: "Все функции Moonli",
   intro:
-    "Moonli собирает день с малышом в одном месте: сон, кормления, подгузники, рост и двое взрослых, которые делят заботу. Трекинг бесплатный. Здесь видно, какая функция отвечает на какой вопрос.",
+    "Moonli собирает день с малышом в одном месте: сон, кормления, подгузники, рост и двое взрослых, которые делят заботу. Трекинг бесплатный для одного родителя, вдвоём нужен Premium. Здесь видно, какая функция отвечает на какой вопрос.",
   groups: {
     day: {
       title: "Сон, еда и рост",
@@ -442,7 +442,7 @@ const ru: OverviewCopy = {
     },
     together: {
       title: "Оба родителя, одна запись",
-      intro: "Что отметил один, видит другой. Фаза малыша лежит рядом.",
+      intro: "С Premium то, что отметил один, видит и другой. Фаза малыша лежит рядом.",
     },
     calm: {
       title: "Спокойствие без экрана в руках",
@@ -484,7 +484,7 @@ const ru: OverviewCopy = {
     },
     "parent-sync": {
       title: "Синхронизация родителей",
-      text: "Оба родителя видят одну запись сразу. Забота перестаёт жить в одной голове.",
+      text: "С Premium оба родителя сразу видят одну запись. Забота перестаёт жить в одной голове.",
     },
     "info-hub": {
       title: "Инфо-хаб",
@@ -527,7 +527,7 @@ const pl: OverviewCopy = {
     "Sen, karmienie, okna aktywności i rozszerzanie diety. Co robi każda funkcja Moonli i co zostaje na stałe bezpłatne.",
   h1: "Wszystkie funkcje Moonli",
   intro:
-    "Moonli zbiera dzień z niemowlakiem w jednym miejscu: sen, karmienia, pieluchy, wzrost i dwoje dorosłych, którzy dzielą się opieką. Śledzenie zostaje bezpłatne. Ten przegląd pokazuje, która funkcja odpowiada na które pytanie.",
+    "Moonli zbiera dzień z niemowlakiem w jednym miejscu: sen, karmienia, pieluchy, wzrost i dwoje dorosłych, którzy dzielą się opieką. Śledzenie jest bezpłatne dla jednego rodzica, we dwoje potrzebujecie Premium. Ten przegląd pokazuje, która funkcja odpowiada na które pytanie.",
   groups: {
     day: {
       title: "Sen, jedzenie i wzrost",
@@ -535,7 +535,7 @@ const pl: OverviewCopy = {
     },
     together: {
       title: "Oboje rodzice, jeden stan",
-      intro: "Co zapisze jedna osoba, widzi druga. Wiedza o fazach rozwoju leży obok, a nie w osobnej karcie.",
+      intro: "Z Premium to, co zapisze jedna osoba, widzi też druga. Wiedza o fazach rozwoju leży obok, a nie w osobnej karcie.",
     },
     calm: {
       title: "Spokój bez ekranu w rączce",
@@ -577,7 +577,7 @@ const pl: OverviewCopy = {
     },
     "parent-sync": {
       title: "Parent-Sync",
-      text: "Oboje rodzice widzą ten sam stan w czasie rzeczywistym. Opieka przestaje siedzieć w głowie jednej osoby.",
+      text: "Z Premium oboje rodzice widzą ten sam stan w czasie rzeczywistym. Opieka przestaje siedzieć w głowie jednej osoby.",
     },
     "info-hub": {
       title: "Info-Hub",
@@ -620,7 +620,7 @@ const tr: OverviewCopy = {
     "Uyku, emzirme, uyanık kalma süreleri ve ek gıda. Moonli'nin her özelliği ne işe yarar ve hangileri kalıcı olarak ücretsiz kalır.",
   h1: "Moonli'nin tüm özellikleri",
   intro:
-    "Moonli bebekli günü tek bir yerde toplar: uyku, öğünler, bez değişimi, büyüme ve bakımı birlikte üstlenen iki yetişkin. Takip ücretsiz kalır. Bu genel bakış hangi özelliğin hangi soruya yanıt verdiğini gösterir.",
+    "Moonli bebekli günü tek bir yerde toplar: uyku, öğünler, bez değişimi, büyüme ve bakımı birlikte üstlenen iki yetişkin. Takip bir ebeveyn için ücretsizdir, iki kişi için Premium gerekir. Bu genel bakış hangi özelliğin hangi soruya yanıt verdiğini gösterir.",
   groups: {
     day: {
       title: "Uyku, yemek ve büyüme",
@@ -628,7 +628,7 @@ const tr: OverviewCopy = {
     },
     together: {
       title: "İki ebeveyn, tek kayıt",
-      intro: "Birinin girdiğini diğeri görür. Dönem bilgileri ayrı bir sekmede değil, hemen yanında durur.",
+      intro: "Premium ile birinin girdiğini diğeri de görür. Dönem bilgileri ayrı bir sekmede değil, hemen yanında durur.",
     },
     calm: {
       title: "Elde ekran olmadan sakinlik",
@@ -670,7 +670,7 @@ const tr: OverviewCopy = {
     },
     "parent-sync": {
       title: "Parent-Sync",
-      text: "İki ebeveyn aynı kaydı anında görür. Bakım emeği tek kişinin kafasında kalmaktan çıkar.",
+      text: "Premium ile iki ebeveyn aynı kaydı anında görür. Bakım emeği tek kişinin kafasında kalmaktan çıkar.",
     },
     "info-hub": {
       title: "Info-Hub",

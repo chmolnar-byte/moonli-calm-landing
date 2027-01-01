@@ -62,7 +62,7 @@ A conversation about the larger picture is still needed. Who takes the appointme
 
 ### Parent sync
 
-Both parents see sleep, feeds and diapers in real time. What one person logs is there for the other, without being forwarded. The day stops being a private archive.
+With Premium, both parents see sleep, feeds and diapers in real time. What one person logs is there for the other, without being forwarded. The day stops being a private archive.
 
 ### Honour wheel, points, compliments
 

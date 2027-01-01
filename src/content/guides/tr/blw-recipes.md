@@ -34,7 +34,7 @@ faq:
   - q: "Öğürme ile boğulma arasındaki fark nedir?"
     a: "Öğürme gürültülüdür ve bir koruma refleksidir: bebek öksürür, öğürür, yüzü kızarır. Boğulma sessizdir: bebek öksüremez, nefes alamaz, ses çıkaramaz. O zaman acil durumdur. Bebekler için ilk yardım kursu sana güven verir."
   - q: "Moonli'de BLW tarifleri var mı?"
-    a: "Moonli'de BLW, tek tek işaretleyeceğin bir malzeme listesidir. Tarifler ise pişirdiklerini kaydettiğin ve istersen paylaşabileceğin ayrı bir kategoridir. İki ebeveyn de aynı durumu görür."
+    a: "Moonli'de BLW, tek tek işaretleyeceğin bir malzeme listesidir. Tarifler ise pişirdiklerini kaydettiğin ve istersen paylaşabileceğin ayrı bir kategoridir. Premium ile iki ebeveyn de aynı durumu görür."
 ---
 
 ## Kısa cevap
@@ -92,7 +92,7 @@ Pişmiş çubuklar, köfteler ve krepler buzdolabında yaklaşık bir gün, dond
 
 ### İşaretlenebilir malzeme listesi
 
-Moonli'de 100'den fazla malzemelik bir liste var. Bebeğinin denediklerine dokunursun ve sonra neyin eksik olduğunu görürsün. İki ebeveyn de aynı durumu görür; havuç sorusunun sohbete düşmesi gerekmez.
+Moonli'de 100'den fazla malzemelik bir liste var. Bebeğinin denediklerine dokunursun ve sonra neyin eksik olduğunu görürsün. Premium ile iki ebeveyn de aynı durumu görür; havuç sorusunun sohbete düşmesi gerekmez.
 
 ### Tarifler ayrı bir kategori olarak
 

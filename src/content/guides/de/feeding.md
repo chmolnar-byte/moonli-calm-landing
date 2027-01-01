@@ -4,7 +4,7 @@ lang: de
 urlSlug: stillen-flaschchen-tracken
 title: "Still-App & Stillprotokoll: Stillen und Fläschchen tracken"
 seoTitle: "Still-App kostenlos: Stillprotokoll tracken | Moonli"
-description: "Still-App kostenlos: Stillprotokoll mit Seite, Dauer oder Menge – auch nachts mit einer Hand. Beide Eltern sehen denselben Stand, ohne die Nacht nachzuerzählen."
+description: "Still-App kostenlos: Stillprotokoll mit Seite, Dauer oder Menge – auch nachts mit einer Hand. Mit Premium sehen beide Eltern denselben Stand, ohne die Nacht nachzuerzählen."
 pubDate: 2026-10-02
 updatedDate: 2026-11-08
 draft: false
@@ -30,11 +30,11 @@ faq:
   - q: "Wie oft stillen in den ersten Wochen?"
     a: "Oft alle zwei bis drei Stunden, auch nachts. Das ist ein Rahmen, an dem du dich festhalten kannst, wenn du unsicher bist. Wenig nasse Windeln oder ein Baby, das kaum trinkt, gehören zur Hebamme oder zum Kinderarzt."
   - q: "Sehen beide Eltern in der Still-App denselben Stand?"
-    a: "Ja. In Moonli sieht der andere denselben Stand. Du musst die Nacht am Morgen nicht noch einmal erzählen, während du eigentlich weiterschlafen willst."
+    a: "Ja, mit Moonli Premium. Gratis trackt ein Elternteil, mit Premium seht ihr beide denselben Stand. Du musst die Nacht am Morgen nicht noch einmal erzählen, während du eigentlich weiterschlafen willst."
   - q: "Ersetzt ein Stillprotokoll die Stillberatung?"
     a: "Nein. Schmerzen, wenig Gewicht oder das Gefühl, dass die Menge nicht stimmt, gehören zu einer Fachperson. Die Notiz zeigt nur, was war. Sie bewertet dich nicht."
   - q: "Welche Still-App lohnt sich?"
-    a: "Eine, die nachts mit einer Hand geht, das Protokoll klein hält und denselben Stand für beide Eltern zeigt. Moonli Tracking bleibt dauerhaft kostenlos; Premium ergänzt Sync und Tiefe, ersetzt aber keine Stillberatung."
+    a: "Eine, die nachts mit einer Hand geht, das Protokoll klein hält und auf Wunsch beiden Eltern denselben Stand zeigt. Bei Moonli trackt ein Elternteil dauerhaft kostenlos. Zu zweit braucht ihr Premium. Eine Stillberatung ersetzt beides nicht."
 ---
 
 ## Die kurze Antwort
@@ -93,7 +93,7 @@ Du legst fest, was ein Fingertipp erfasst. Wenn ihr nachts fast nur die Seite br
 
 ### Eine Erinnerung, wenn ihr sie wollt
 
-Ein Hinweis auf die nächste Mahlzeit ist möglich. Er bleibt aus, bis ihr ihn einschaltet. Manche wollen den Abstand sehen und keinen Ton. Manche sind froh, wenn jemand sie erinnert, weil der Tag sonst verschwimmt. Beides geht. Das Tracking bleibt kostenlos, auch wenn der andere Elternteil denselben Stand sieht.
+Ein Hinweis auf die nächste Mahlzeit ist möglich. Er bleibt aus, bis ihr ihn einschaltet. Manche wollen den Abstand sehen und keinen Ton. Manche sind froh, wenn jemand sie erinnert, weil der Tag sonst verschwimmt. Beides geht. Das Tracking ist für einen Elternteil kostenlos. Damit der andere denselben Stand sieht, braucht ihr Premium.
 
 ## Das Stillprotokoll am nächsten Morgen
 

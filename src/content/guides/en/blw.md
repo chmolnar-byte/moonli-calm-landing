@@ -96,7 +96,7 @@ A face that hates the taste, or a gag on the first piece, is often practice. Unc
 
 The list lives next to milk feeds, sleep, and growth. You see the day as a sequence, without three apps. If weight is on your mind, the curve is nearby, not as pressure to empty the plate.
 
-Both people who feed see the same status: what has been tried, what is new. That takes small mental-load questions out of the chat.
+With Premium, both people who feed see the same status: what has been tried, what is new. That takes small mental-load questions out of the chat.
 
 ## A calm first BLW week
 

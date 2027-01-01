@@ -56,7 +56,7 @@ Emzirirken ya da biberon verirken telefon çoğu zaman yine de gerekir, çünkü
 
 ### Durum zaten yazılı
 
-Hangi tarafın sırada olduğunu yeniden kurmak zorunda kalmıyorsan bir karar daha azdır. Diğer ebeveyn sabah ne olduğunu, sen yeniden uyumak isterken anlatmana gerek kalmadan görebilir. Bu yeniden anlatma ayrı bir yorgunluk katmanıdır. Hiçbir tabloda yer almaz ve kahvaltıda hâlâ acıtan çoğu zaman odur.
+Hangi tarafın sırada olduğunu yeniden kurmak zorunda kalmıyorsan bir karar daha azdır. Premium ile diğer ebeveyn sabah ne olduğunu, sen yeniden uyumak isterken anlatmana gerek kalmadan görebilir. Bu yeniden anlatma ayrı bir yorgunluk katmanıdır. Hiçbir tabloda yer almaz ve kahvaltıda hâlâ acıtan çoğu zaman odur.
 
 ### Sana söylenen bir cümle, bebeğe değil
 
@@ -70,7 +70,7 @@ Kimseye yazmak zorunda değilsin. Yönetmen gereken bir akış ya da kendini aç
 
 ## Moonli o gece somut olarak ne yapar
 
-Uyku ve öğüne bakış için karanlık mod. Sessiz bir ipucu olarak Gece 3 kulübü. Bebeğin kaydından ayrı, senin için bir enerji kontrolü ve kısa egzersizler. Gece ancak kahvaltıda tercüme edilmesin diye Parent-Sync.
+Uyku ve öğüne bakış için karanlık mod. Sessiz bir ipucu olarak Gece 3 kulübü. Bebeğin kaydından ayrı, senin için bir enerji kontrolü ve kısa egzersizler. Gece ancak kahvaltıda tercüme edilmesin diye Parent-Sync (Premium).
 
 Bunların hiçbiri bebeği uyutmaz. Hepsi, zaten uyanık olan insandan ekstra bir görevi alır. Yorgunluk uykusuz bir geceden daha ağırsa, bir sonraki adım bir uzmana aittir. Takip ve bu gece işlevleri pratik kısım olarak kalır. Takibin kendisi ücretsiz kalır.
 

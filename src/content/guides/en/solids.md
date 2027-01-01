@@ -90,7 +90,7 @@ Solids sit beside milk feeds, sleep and the growth curve. You can see whether ap
 
 ### For both people who feed
 
-When the other parent, a grandparent or childcare offers the next spoon, they can see what has already been tried. Nobody has to message to ask whether the carrot is already "done". The record is there. That removes one of those small mental-load questions that add up over weeks.
+When the other parent offers the next spoon, Premium shows them what has already been tried. Nobody has to message to ask whether the carrot is already "done". The record is there. That removes one of those small mental-load questions that add up over weeks.
 
 ## A calm first week
 

@@ -30,7 +30,7 @@ faq:
   - q: "Which parks work for a simple loop with a toddler?"
     a: "Türkenschanzpark, Badeteich Hirschstetten (around the water, even outside swimming season), Augarten, Donaupark and Stadtpark. One loop is often enough — without finishing the whole park."
   - q: "How does Moonli help on baby outings?"
-    a: "You see sleep, feeds and the shared picture before you leave. Both adults know whether there is still a window for outside, or whether staying home is the better call."
+    a: "You see sleep and feeds before you leave, and with Premium the other parent does too. That way you know whether there is still a window for outside, or whether staying home is the better call."
 ---
 
 ## The short answer
@@ -93,7 +93,7 @@ More info and booking: **[ankerzeit.wien](https://www.ankerzeit.wien)** · hallo
 1. **Plan the nap first** — then put the outdoor or ANKERZEIT slot around it.
 2. **One stop per outing** — park *or* library *or* partner place, not three districts.
 3. **Keep the bag small** — nappies, water, one change of clothes.
-4. **Same picture for both parents** — who was awake when, and when the last feed was.
+4. **Same picture for both parents** (with Premium) — who was awake when, and when the last feed was.
 5. **Low stimulation is allowed** — a quiet afternoon counts as much as a “special” plan.
 
 Moonli stays your app for sleep, feeding, solids and the shared overview. ANKERZEIT is the partner for leisure and relief in Vienna. The two fit together: the day at home and the afternoon outside. If the plan falls apart, that is not a failure — the day was simply too full, and tomorrow a shorter path to the next good window is often enough.

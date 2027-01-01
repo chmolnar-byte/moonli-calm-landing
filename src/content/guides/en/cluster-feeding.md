@@ -34,7 +34,7 @@ faq:
   - q: "Should I give a bottle to make the evening calmer?"
     a: "You do not have to, and it is not necessarily wrong. If you are worried about your milk supply or exhausted, talk to your midwife or a lactation consultant. They look at your baby and your situation."
   - q: "Does Moonli help with cluster feeding?"
-    a: "In the feeding log you can see how often and how long your baby was fed, and you can tap with one hand at night. Both parents see the same status, so you do not have to retell the evening. The app does not diagnose."
+    a: "In the feeding log you can see how often and how long your baby was fed, and you can tap with one hand at night. With Premium, both parents see the same status, so you do not have to retell the evening. The app does not diagnose."
 ---
 
 ## The short answer
@@ -87,7 +87,7 @@ Do not introduce a bottle or solid food as a fix for restless evenings without t
 
 In the feeding log you tap the side and duration with one hand. With cluster feeding that helps you make sense of the evening later: how many feeds, when did it calm down? You do not have to retell anything.
 
-### Both parents see the same status
+### With Premium, both parents see the same status
 
 Whoever takes the baby sees when the last feed was. That takes the pressure out of the question "When was the last feed?" The status is there without anyone having to ask.
 

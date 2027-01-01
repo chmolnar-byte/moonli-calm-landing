@@ -34,7 +34,7 @@ faq:
   - q: "Soll ich ein Fläschchen geben, damit der Abend ruhiger wird?"
     a: "Das musst du nicht, und es muss auch nicht falsch sein. Wenn du dir Sorgen um die Milchmenge machst oder erschöpft bist, besprich es mit Hebamme oder Stillberaterin. Sie schauen auf euer Baby und eure Situation."
   - q: "Hilft Moonli bei Cluster Feeding?"
-    a: "Du siehst im Stillprotokoll, wie oft und wie lange angelegt wurde, und kannst nachts mit einer Hand tippen. Beide Eltern sehen denselben Stand, und du musst den Abend nicht nacherzählen. Eine Diagnose stellt die App nicht."
+    a: "Du siehst im Stillprotokoll, wie oft und wie lange angelegt wurde, und kannst nachts mit einer Hand tippen. Mit Premium sehen beide Eltern denselben Stand, und du musst den Abend nicht nacherzählen. Eine Diagnose stellt die App nicht."
 ---
 
 ## Die kurze Antwort
@@ -87,7 +87,7 @@ Ein Fläschchen oder Beikost als Lösung für unruhige Abende solltest du nicht 
 
 Im Stillprotokoll tippst du mit einer Hand Seite und Dauer an. Beim Cluster Feeding hilft das, den Abend später einzuordnen: Wie viele Anlagen waren es, wann wurde es ruhiger? Du musst nichts nacherzählen.
 
-### Beide Eltern sehen denselben Stand
+### Mit Premium sehen beide Eltern denselben Stand
 
 Wer das Baby übernimmt, sieht, wann zuletzt getrunken wurde. Das nimmt den Druck aus dem Satz „Wann war er zuletzt dran?“. Der Stand ist da, ohne dass jemand fragen muss.
 

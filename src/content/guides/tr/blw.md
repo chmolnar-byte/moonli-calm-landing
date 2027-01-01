@@ -96,7 +96,7 @@ Tadı sevmeyen bir yüz ya da ilk parçada öğürme çoğu zaman alıştırmad�
 
 Liste, süt öğünlerinin, uykunun ve büyümenin yanında durur. Günü üç uygulama olmadan bir akış olarak görürsün. Kilo sizi meşgul ediyorsa eğri yakındadır; tabağı bitirme zorunluluğu olarak değil.
 
-Besleyen ikiniz de aynı durumu görürsünüz: neler denendi, neler yeni. Bu, küçük zihinsel yük sorularını sohbetten çıkarır.
+Premium ile besleyen ikiniz de aynı durumu görürsünüz: neler denendi, neler yeni. Bu, küçük zihinsel yük sorularını sohbetten çıkarır.
 
 ## Sakin bir ilk BLW haftası
 

@@ -96,7 +96,7 @@ Une grimace devant le goût ou un haut-le-cœur au premier morceau, c'est souven
 
 La liste se trouve à côté des repas de lait, du sommeil et de la croissance. Vous voyez la journée comme une suite, sans trois applis. Si le poids vous préoccupe, la courbe est à proximité, sans pression pour vider l'assiette.
 
-Les deux personnes qui donnent à manger voient le même état : ce qui a été goûté, ce qui est nouveau. Cela retire du chat ces petites questions de charge mentale.
+Avec Premium, les deux personnes qui donnent à manger voient le même état : ce qui a été goûté, ce qui est nouveau. Cela retire du chat ces petites questions de charge mentale.
 
 ## Une première semaine de BLW sereine
 

@@ -34,7 +34,7 @@ faq:
   - q: "Sütten kesmek için hap gerekir mi?"
     a: "Kural olarak hayır. Sütten kesme ilaçları yalnızca doktor reçetesiyle bulunur ve daha çok özel durumlarda gündeme gelir. Bir şey almadan önce ebe veya doktorla konuş."
   - q: "Moonli sütten kesmede yardımcı olur mu?"
-    a: "Emzirme günlüğünde hangi öğünlerin zaten değiştirildiğini ve günün nasıl göründüğünü görürsün. İki ebeveyn aynı durumu görür ve kimin neyi üstlendiğini bilir. Tıbbi sorular ebeye veya çocuk doktoruna aittir."
+    a: "Emzirme günlüğünde hangi öğünlerin zaten değiştirildiğini ve günün nasıl göründüğünü görürsün. Premium ile iki ebeveyn aynı durumu görür ve kimin neyi üstlendiğini bilir. Tıbbi sorular ebeye veya çocuk doktoruna aittir."
 ---
 
 ## Kısa cevap
@@ -82,7 +82,7 @@ Emzirme günlüğünde hangi öğünlerin hâlâ emzirildiğini, hangilerinin ar
 
 ### Sorumluluğu paylaşmak
 
-İki ebeveyn aynı durumu görür. Biberonu devralan, bebeğin en son ne zaman içtiğini görür ve sen geceyi anlatmak zorunda kalmazsın.
+Premium ile iki ebeveyn aynı durumu görür. Biberonu devralan, bebeğin en son ne zaman içtiğini görür ve sen geceyi anlatmak zorunda kalmazsın.
 
 ### Günü gözünün önünde tutmak
 

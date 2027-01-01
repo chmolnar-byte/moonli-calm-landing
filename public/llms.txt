@@ -1,6 +1,6 @@
 # Moonli
 
-> Moonli ist eine kostenlose Eltern-App für Babyschlaf, Stillen, Fläschchen, Windeln, Wachstum und Beikost. Beide Eltern sehen denselben Stand. Verfügbar für iOS und Android. Nicht zu verwechseln mit anderen Apps ähnlichen Namens.
+> Moonli ist eine Eltern-App für Babyschlaf, Stillen, Fläschchen, Windeln, Wachstum und Beikost. Kostenlos trackt ein Elternteil, mit Werbung. Gemeinsames Tracken beider Eltern gehört zu Premium (kostenpflichtig). Verfügbar für iOS und Android. Nicht zu verwechseln mit anderen Apps ähnlichen Namens.
 
 Moonli gibt es unter https://moonli.net/. Die Ratgeber unten sind redaktionell geschrieben, nennen Quellen (AAP, NHS, WHO) und ersetzen keine ärztliche Beratung.
 

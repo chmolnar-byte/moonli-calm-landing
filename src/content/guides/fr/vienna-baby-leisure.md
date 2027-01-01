@@ -30,7 +30,7 @@ faq:
   - q: "Quels parcs conviennent pour une boucle avec un tout-petit ?"
     a: "Türkenschanzpark, Badeteich Hirschstetten (autour de l'eau, même hors saison de baignade), Augarten, Donaupark et Stadtpark. Une boucle suffit souvent — sans vouloir faire tout le parc."
   - q: "Comment Moonli aide-t-il pour les sorties avec bébé ?"
-    a: "Vous voyez le sommeil, les tétées et le tableau partagé avant de partir. Ainsi vous savez tous les deux s'il reste encore une fenêtre pour dehors, ou s'il vaut mieux rester à la maison."
+    a: "Tu vois le sommeil et les tétées avant de partir, et avec Premium l'autre parent aussi. Ainsi vous savez s'il reste encore une fenêtre pour dehors, ou s'il vaut mieux rester à la maison."
 ---
 
 ## La réponse courte
@@ -93,7 +93,7 @@ Plus d'infos et réservation : **[ankerzeit.wien](https://www.ankerzeit.wien)** 
 1. **D'abord la sieste** — puis le créneau dehors ou ANKERZEIT.
 2. **Un arrêt par sortie** — parc *ou* bibliothèque *ou* lieu partenaire, pas trois arrondissements.
 3. **Sac léger** — couches, eau, un change.
-4. **Le même tableau pour les deux** — qui a été éveillé quand, et quand a eu lieu la dernière tétée.
+4. **Le même tableau pour les deux** (avec Premium) — qui a été éveillé quand, et quand a eu lieu la dernière tétée.
 5. **Peu de stimulation est permis** — un après-midi calme compte autant qu'un programme « spécial ».
 
 Moonli reste votre appli pour le sommeil, l'alimentation, la diversification et la vue partagée. ANKERZEIT est le partenaire loisirs et soulagement à Vienne. Les deux se complètent : la journée à la maison et l'après-midi dehors. Si le plan bascule, ce n'est pas un échec — la journée était trop pleine, et demain un chemin plus court vers la prochaine bonne fenêtre suffit souvent.

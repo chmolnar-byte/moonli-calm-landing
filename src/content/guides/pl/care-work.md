@@ -62,7 +62,7 @@ Rozmowa o całości pozostaje potrzebna. Kto przejmuje wizyty u lekarza, kto pra
 
 ### Parent-Sync
 
-Oboje rodzice widzą sen, posiłki i pieluchy w czasie rzeczywistym. Co jedna osoba wpisze, jest dla drugiej, bez przekazywania dalej. Dzień przestaje być prywatnym archiwum.
+Z Premium oboje rodzice widzą sen, posiłki i pieluchy w czasie rzeczywistym. Co jedna osoba wpisze, jest dla drugiej, bez przekazywania dalej. Dzień przestaje być prywatnym archiwum.
 
 ### Koło uznania, punkty, komplementy
 

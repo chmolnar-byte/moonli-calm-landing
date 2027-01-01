@@ -30,7 +30,7 @@ faq:
   - q: "Küçük çocukla tur atarak yürümek için hangi parklar uygun?"
     a: "Türkenschanzpark, Badeteich Hirschstetten (suyun çevresinde, yüzme sezonu dışında da), Augarten, Donaupark ve Stadtpark. Çoğu zaman bir tur yeter; bütün parkı bitirme iddiası olmadan."
   - q: "Moonli bebekle gezilerde nasıl yardımcı olur?"
-    a: "Çıkmadan önce uykuyu, emzirmeyi ve ortak durumu görürsün. Böylece ikiniz de dışarı için hâlâ bir pencere kalıp kalmadığını ya da evde kalmanın daha iyi olup olmadığını bilirsiniz."
+    a: "Çıkmadan önce uykuyu ve emzirmeyi görürsün, Premium ile diğer ebeveyn de görür. Böylece dışarı için hâlâ bir pencere kalıp kalmadığını ya da evde kalmanın daha iyi olup olmadığını bilirsiniz."
 ---
 
 ## Kısa cevap
@@ -93,7 +93,7 @@ Daha fazla bilgi ve kayıt: **[ankerzeit.wien](https://www.ankerzeit.wien)** · 
 1. **Önce şekerlemeyi planlayın**, sonra dışarı ya da ANKERZEIT için zaman dilimini koyun.
 2. **Her gezide bir durak**: park *ya da* kütüphane *ya da* ortak mekân; üç semt değil.
 3. **Çantayı küçük tutun**: bez, su, bir yedek parça.
-4. **İki ebeveyn aynı durumu görsün**: kim ne zaman uyanıktı ve son öğün ne zamandı.
+4. **İki ebeveyn aynı durumu görsün** (Premium ile): kim ne zaman uyanıktı ve son öğün ne zamandı.
 5. **Az uyaran serbest**: sakin bir öğleden sonra, "özel" bir program kadar değerlidir.
 
 Moonli, uyku, emzirme, ek gıda ve ortak genel bakış için uygulamanız olarak kalır; örneğin [bebek uykusu](/tr/rehber/bebek-uyku-rutini/), [emzirme günlüğü](/tr/rehber/emzirme-biberon-takibi/) ve [ek gıdaya başlama](/tr/rehber/ek-gidaya-baslama/) ile. ANKERZEIT, Viyana'da yerinde boş zaman ve rahatlama için ortaktır. İkisi birbirini tamamlar: evdeki gün ve dışarıdaki öğleden sonra. Plan alt üst olursa bu bir hata değildir; gün fazla doluydu ve yarın çoğu zaman bir sonraki iyi pencereye daha kısa bir yol yeter.

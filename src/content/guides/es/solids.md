@@ -90,7 +90,7 @@ La comida está al lado de las tomas de leche, el sueño y la curva de crecimien
 
 ### Para las dos personas que dan de comer
 
-Cuando la otra persona, la abuela o la guardería ofrece la siguiente cuchara, ven qué ya se probó. Nadie tiene que escribir para preguntar si la zanahoria ya «pasó». El registro está. Eso quita una de esas preguntas pequeñas de carga mental que se suman durante semanas.
+Cuando el otro progenitor ofrece la siguiente cuchara, con Premium ve qué se ha probado ya. Nadie tiene que escribir para preguntar si la zanahoria ya «pasó». El registro está. Eso quita una de esas preguntas pequeñas de carga mental que se suman durante semanas.
 
 ## Una primera semana tranquila
 

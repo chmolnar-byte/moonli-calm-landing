@@ -90,7 +90,7 @@ La diversification est à côté des tétées, du sommeil et de la courbe de cro
 
 ### Pour les deux personnes qui nourrissent
 
-Quand l'autre parent, un grand-parent ou la garde propose la cuillère suivante, ils voient ce qui a déjà été essayé. Personne n'a à écrire pour demander si la carotte est déjà « passée ». Le suivi est là. Ça enlève une de ces petites questions de charge mentale qui s'additionnent sur des semaines.
+Quand l'autre parent propose la cuillère suivante, il voit avec Premium ce qui a déjà été essayé. Personne n'a à écrire pour demander si la carotte est déjà « passée ». Le suivi est là. Ça enlève une de ces petites questions de charge mentale qui s'additionnent sur des semaines.
 
 ## Une première semaine calme
 

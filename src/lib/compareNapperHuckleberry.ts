@@ -258,7 +258,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: ", wenn ihr SweetSpot®, Insights und ggf. Expert-Pläne sucht und dafür ein Abo bezahlt." },
       {
         name: "Moonli",
-        text: ", wenn Tracking dauerhaft kostenlos bleiben soll, beide Eltern denselben Stand brauchen, Stillen sowie später Beikost/BLW genauso zählen wie Schlaf – und die Daten in der EU liegen sollen.",
+        text: ", wenn Tracking für einen Elternteil dauerhaft kostenlos bleiben soll (zu zweit mit Premium), Stillen sowie später Beikost/BLW genauso zählen wie Schlaf – und die Daten in der EU liegen sollen.",
       },
     ],
     nextTitle: "Weiterlesen & ausprobieren",
@@ -364,7 +364,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: " if you want SweetSpot®, insights and maybe expert plans and accept a subscription." },
       {
         name: "Moonli",
-        text: " if tracking should stay free forever, both parents need the same view, feeding and later solids/BLW matter as much as sleep – and you want data hosted in the EU.",
+        text: " if tracking should stay free forever for one parent (Premium for two), feeding and later solids/BLW matter as much as sleep – and you want data hosted in the EU.",
       },
     ],
     nextTitle: "Read next & try Moonli",
@@ -464,7 +464,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: " si buscáis SweetSpot®, insights y quizá planes expert y aceptáis una suscripción." },
       {
         name: "Moonli",
-        text: " si el tracking debe seguir gratis, ambos padres necesitan la misma vista, la lactancia y luego el BLW importan tanto como el sueño – y los datos deben estar en la UE.",
+        text: " si el tracking debe seguir gratis para un progenitor (en pareja con Premium), la lactancia y luego el BLW importan tanto como el sueño – y los datos deben estar en la UE.",
       },
     ],
     nextTitle: "Seguir leyendo y probar",
@@ -564,7 +564,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: " si vous voulez SweetSpot®, des insights et éventuellement des plans experts, avec un abonnement." },
       {
         name: "Moonli",
-        text: " si le suivi doit rester gratuit, les deux parents ont besoin de la même vue, l’allaitement puis le BLW comptent autant que le sommeil – et les données doivent rester dans l’UE.",
+        text: " si le suivi doit rester gratuit pour un parent (à deux avec Premium), l’allaitement puis le BLW comptent autant que le sommeil – et les données doivent rester dans l’UE.",
       },
     ],
     nextTitle: "Lire la suite & essayer",
@@ -664,7 +664,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: ", если хотите SweetSpot®, инсайты и, возможно, экспертные планы и готовы к подписке." },
       {
         name: "Moonli",
-        text: ", если трекинг должен оставаться бесплатным, обоим родителям нужна одна картина дня, кормление и позже прикорм/BLW важны так же, как сон — и данные должны быть в ЕС.",
+        text: ", если трекинг должен оставаться бесплатным для одного родителя (вдвоём с Premium), кормление и позже прикорм/BLW важны так же, как сон — и данные должны быть в ЕС.",
       },
     ],
     nextTitle: "Читать дальше и попробовать",
@@ -764,7 +764,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: ", jeśli chcesz SweetSpot®, analizy i może plany ekspertów i akceptujesz abonament." },
       {
         name: "Moonli",
-        text: ", jeśli śledzenie ma zostać bezpłatne na zawsze, oboje rodzice potrzebują tego samego widoku, karmienie i późniejsze rozszerzanie diety/BLW liczą się tak samo jak sen, a dane mają być w UE.",
+        text: ", jeśli śledzenie ma zostać na zawsze bezpłatne dla jednego rodzica (we dwoje z Premium), karmienie i późniejsze rozszerzanie diety/BLW liczą się tak samo jak sen, a dane mają być w UE.",
       },
     ],
     nextTitle: "Czytaj dalej i wypróbuj Moonli",
@@ -864,7 +864,7 @@ const copy: Record<GuideLang, CompareCopy> = {
       { name: "Huckleberry", text: ", SweetSpot®, analizler ve belki uzman planları istiyor ve aboneliği kabul ediyorsanız." },
       {
         name: "Moonli",
-        text: ", takip sonsuza dek ücretsiz kalsın, iki ebeveyn aynı görünümü görsün, uyku kadar beslenme ve sonrasında ek gıda/BLW da önemli olsun ve verileriniz AB'de barındırılsın istiyorsanız.",
+        text: ", takip bir ebeveyn için sonsuza dek ücretsiz kalsın (iki kişi için Premium), uyku kadar beslenme ve sonrasında ek gıda/BLW da önemli olsun ve verileriniz AB'de barındırılsın istiyorsanız.",
       },
     ],
     nextTitle: "Sıradaki okumalar ve Moonli'yi deneyin",

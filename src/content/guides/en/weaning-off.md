@@ -34,7 +34,7 @@ faq:
   - q: "Do I need tablets to wean?"
     a: "Usually not. Medication to stop milk production is only available on prescription and is more for special situations. Talk to your midwife or doctor before you take anything."
   - q: "Does Moonli help with weaning?"
-    a: "In the feeding log you see which feeds have already been replaced and what the day looks like. Both parents see the same status and know who takes which feed. Medical questions belong with your midwife or paediatrician."
+    a: "In the feeding log you see which feeds have already been replaced and what the day looks like. With Premium, both parents see the same status and know who takes which feed. Medical questions belong with your midwife or paediatrician."
 ---
 
 ## The short answer
@@ -82,7 +82,7 @@ In the feeding log you see which feeds are still breastfed and which are already
 
 ### Share the responsibility
 
-Both parents see the same status. Whoever gives the bottle sees when the baby last fed, and you do not have to explain the night.
+With Premium, both parents see the same status. Whoever gives the bottle sees when the baby last fed, and you do not have to explain the night.
 
 ### Keep the day in view
 

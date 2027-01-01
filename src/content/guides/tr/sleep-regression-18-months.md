@@ -84,7 +84,7 @@ Son uykunun ne zaman olduğunu görürsün ve pencerenin kapanıp kapanmadığı
 
 Yüksek sesle okunacak kısa bir masal ya da düzenli bir ses son işaret olabilir. Telefonu sen tutarsın, çocuk ekrana bakmaz. Uygulamada iki masal her zaman ücretsizdir.
 
-### İki ebeveyn aynı durumu görür
+### Premium ile iki ebeveyn aynı durumu görür
 
 Geceyi devralan, günün nasıl geçtiğini görür. Bu tartışmaları kaldırır ve birinin her şeyi anlatmak zorunda kalmadan nöbetleşmenizi sağlar.
 

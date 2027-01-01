@@ -34,7 +34,7 @@ faq:
   - q: "Krztuszenie się i zadławienie: jaka jest różnica?"
     a: "Krztuszenie się jest głośne i to odruch ochronny: dziecko kaszle, krztusi się, twarz robi się czerwona. Zadławienie jest ciche: dziecko nie może kaszleć, oddychać ani wydawać dźwięków. Wtedy to nagły wypadek. Kurs pierwszej pomocy dla niemowląt da Ci pewność."
   - q: "Czy w Moonli są przepisy BLW?"
-    a: "BLW w Moonli to lista składników do odhaczania. Przepisy to osobna kategoria, w której zapisujesz, co ugotowano, i możesz to opcjonalnie udostępnić. Oboje rodzice widzą ten sam stan."
+    a: "BLW w Moonli to lista składników do odhaczania. Przepisy to osobna kategoria, w której zapisujesz, co ugotowano, i możesz to opcjonalnie udostępnić. Z Premium oboje rodzice widzą ten sam stan."
 ---
 
 ## Krótka odpowiedź
@@ -92,7 +92,7 @@ Ugotowane słupki, placuszki i naleśniki wytrzymują w lodówce mniej więcej j
 
 ### Lista składników do odhaczania
 
-W Moonli jest lista z ponad 100 składnikami. Dotykasz tego, co dziecko już próbowało, i później widzisz, czego jeszcze brakuje. Oboje rodzice widzą ten sam stan, a pytanie o marchewkę nie musi trafiać na czat.
+W Moonli jest lista z ponad 100 składnikami. Dotykasz tego, co dziecko już próbowało, i później widzisz, czego jeszcze brakuje. Z Premium oboje rodzice widzą ten sam stan, a pytanie o marchewkę nie musi trafiać na czat.
 
 ### Przepisy jako osobna kategoria
 

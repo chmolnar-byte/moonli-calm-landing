@@ -30,7 +30,7 @@ faq:
   - q: "Jakie parki nadają się do okrężnego spaceru z maluchem?"
     a: "Türkenschanzpark, Badeteich Hirschstetten (dookoła wody, także poza sezonem kąpielowym), Augarten, Donaupark i Stadtpark. Często wystarcza jedno okrążenie, bez ambicji obejścia całego parku."
   - q: "Jak Moonli pomaga przy wyjściach z niemowlakiem?"
-    a: "Widzisz sen, karmienie i wspólny stan, zanim wyjdziecie. Dzięki temu oboje wiecie, czy zostało jeszcze okno na dwór, czy lepszą decyzją jest dom."
+    a: "Widzisz sen i karmienie, zanim wyjdziecie, a z Premium także drugi rodzic. Dzięki temu wiecie, czy zostało jeszcze okno na dwór, czy lepszą decyzją jest dom."
 ---
 
 ## Krótka odpowiedź
@@ -93,7 +93,7 @@ Więcej informacji i zapisy: **[ankerzeit.wien](https://www.ankerzeit.wien)** ·
 1. **Najpierw zaplanuj drzemkę**, potem umieść w planie slot na dwór lub ANKERZEIT.
 2. **Jeden przystanek na wyjście**: park *albo* biblioteka *albo* miejsce partnerskie, a nie trzy dzielnice.
 3. **Torba mała**: pieluchy, woda, jedna zmiana ubrań.
-4. **Oboje rodzice ten sam stan**: kto kiedy był na nogach i kiedy był ostatni posiłek.
+4. **Oboje rodzice ten sam stan** (z Premium): kto kiedy był na nogach i kiedy był ostatni posiłek.
 5. **Mało bodźców jest dozwolone**: spokojne popołudnie liczy się tak samo jak „specjalny” program.
 
 Moonli pozostaje Waszą aplikacją do snu, karmienia, rozszerzania diety i wspólnego przeglądu, na przykład z [snem niemowlaka](/pl/poradniki/rutyna-snu-niemowlaka/), [dziennikiem karmień](/pl/poradniki/karmienie-piersia-butelka-sledzenie/) i [rozszerzaniem diety](/pl/poradniki/rozszerzanie-diety/). ANKERZEIT to partner od wolnego czasu i odciążenia na miejscu w Wiedniu. Jedno uzupełnia drugie: dzień w domu i popołudnie na dworze. Gdy plan się wywraca, to nie błąd: dzień był zbyt pełny, a jutro często wystarczy krótsza droga do następnego dobrego okna.

@@ -34,7 +34,7 @@ faq:
   - q: "Akşam daha sakin olsun diye biberon vermeli miyim?"
     a: "Vermek zorunda değilsin ve yanlış olmak zorunda da değil. Süt miktarı konusunda endişeleniyorsan ya da bitkinsen bunu ebe veya emzirme danışmanıyla konuş. Onlar sizin bebeğinize ve durumunuza bakar."
   - q: "Moonli küme beslenmede yardımcı olur mu?"
-    a: "Emzirme günlüğünde kaç kez ve ne kadar süre emzirildiğini görür, geceleri tek elle dokunabilirsin. İki ebeveyn de aynı durumu görür ve akşamı yeniden anlatmak zorunda kalmazsın. Uygulama teşhis koymaz."
+    a: "Emzirme günlüğünde kaç kez ve ne kadar süre emzirildiğini görür, geceleri tek elle dokunabilirsin. Premium ile iki ebeveyn de aynı durumu görür ve akşamı yeniden anlatmak zorunda kalmazsın. Uygulama teşhis koymaz."
 ---
 
 ## Kısa cevap
@@ -87,7 +87,7 @@ Huzursuz akşamların çözümü olarak biberonu ya da ek gıdayı danışmadan 
 
 Emzirme günlüğünde tek elle taraf ve süreye dokunursun. Küme beslenmede bu, akşamı sonradan yerine oturtmaya yardımcı olur: kaç kez emzirildi, ne zaman sakinleşti? Hiçbir şeyi yeniden anlatman gerekmez.
 
-### İki ebeveyn aynı durumu görür
+### Premium ile iki ebeveyn aynı durumu görür
 
 Bebeği devralan kişi, en son ne zaman emdiğini görür. Bu, "En son ne zaman sırası gelmişti?" cümlesindeki baskıyı alır. Durum orada, kimsenin sorması gerekmeden.
 

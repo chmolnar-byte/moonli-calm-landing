@@ -84,7 +84,7 @@ Widzisz, kiedy był ostatni sen, i szybciej zauważasz, czy okno już się zamkn
 
 Krótka bajka do czytania na głos lub równy dźwięk mogą być ostatnim sygnałem. Trzymasz telefon, a dziecko nie patrzy na wyświetlacz. Dwie bajki w aplikacji są zawsze dostępne za darmo.
 
-### Oboje rodzice widzą ten sam stan
+### Z Premium oboje rodzice widzą ten sam stan
 
 Kto przejmuje noc, widzi, jak minął dzień. To zdejmuje dyskusje i pozwala Wam się zmieniać, bez tego, by jedno musiało wszystko tłumaczyć.
 

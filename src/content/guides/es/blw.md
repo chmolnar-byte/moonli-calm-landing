@@ -96,7 +96,7 @@ Una cara de disgusto por el sabor o una arcada con el primer trozo suelen ser pr
 
 La lista está junto a las tomas de leche, el sueño y el crecimiento. Ves el día como una secuencia, sin tres apps. Si te preocupa el peso, la curva está cerca, no como presión para vaciar el plato.
 
-Las dos personas que dan de comer ven el mismo estado: qué se ha probado y qué es nuevo. Así salen del chat esas pequeñas preguntas de carga mental.
+Con Premium, las dos personas que dan de comer ven el mismo estado: qué se ha probado y qué es nuevo. Así salen del chat esas pequeñas preguntas de carga mental.
 
 ## Una primera semana de BLW tranquila
 

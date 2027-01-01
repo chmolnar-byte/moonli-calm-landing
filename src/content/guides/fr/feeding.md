@@ -4,7 +4,7 @@ lang: fr
 urlSlug: suivi-allaitement-biberon
 title: "Garder l'allaitement et le biberon en vue"
 seoTitle: "Suivre l'allaitement : côté, durée, quantité | Moonli"
-description: "Quelles notes aident vraiment pour le sein et le biberon, et comment les deux parents voient le même suivi. Sans papier dans la nuit."
+description: "Quelles notes aident vraiment pour le sein et le biberon, et comment les deux parents voient le même suivi avec Premium. Sans papier dans la nuit."
 pubDate: 2026-10-02
 updatedDate: 2026-10-02
 draft: false
@@ -29,7 +29,7 @@ faq:
   - q: "À quelle fréquence est-ce assez souvent ?"
     a: "Les premières semaines, toutes les deux ou trois heures est fréquent, la nuit aussi. C'est un cadre sur lequel t'appuyer quand quatre heures du matin paraît impossible. Peu de couches mouillées, ou un bébé qui se réveille à peine pour boire, relèvent de la sage-femme ou du médecin."
   - q: "Les deux parents peuvent-ils voir le biberon ?"
-    a: "Oui. Dans Moonli, l'autre parent voit le même suivi. Tu n'as pas à raconter la nuit au petit-déjeuner pendant que tu essaies de redevenir une personne."
+    a: "Oui, avec Moonli Premium. Un parent note gratuitement, et avec Premium vous voyez tous les deux le même suivi. Tu n'as pas à raconter la nuit au petit-déjeuner pendant que tu essaies de redevenir une personne."
   - q: "Le suivi remplace-t-il un conseil en allaitement ?"
     a: "Non. La douleur, un poids qui ne monte pas, ou le doute sur ce qui arrive vraiment relèvent d'un professionnel. La note montre seulement ce qui s'est passé, pour que la conversation ne parte pas d'une estimation épuisée."
 ---
@@ -90,7 +90,7 @@ Tu décides ce qu'un geste enregistre. Si la nuit tu n'as presque besoin que du 
 
 ### Un rappel, seulement si vous le voulez
 
-Une indication vers le prochain repas est possible. Elle reste éteinte tant que vous ne l'activez pas. Certaines personnes veulent voir l'écart et n'entendre rien. D'autres sont contentes qu'on les rappelle, parce que sinon la journée se brouille. Les deux vont. Le suivi reste gratuit, même quand l'autre parent voit le même état.
+Une indication vers le prochain repas est possible. Elle reste éteinte tant que vous ne l'activez pas. Certaines personnes veulent voir l'écart et n'entendre rien. D'autres sont contentes qu'on les rappelle, parce que sinon la journée se brouille. Les deux vont. Le suivi est gratuit pour un parent. Pour que l'autre voie le même état, il vous faut Premium.
 
 ## Une nuit encore lisible le matin
 

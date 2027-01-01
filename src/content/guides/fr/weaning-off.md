@@ -34,7 +34,7 @@ faq:
   - q: "Ai-je besoin de médicaments pour sevrer ?"
     a: "En général non. Les médicaments pour arrêter la lactation ne sont délivrés que sur ordonnance et concernent plutôt des situations particulières. Parles-en à ta sage-femme ou à ton médecin avant de prendre quoi que ce soit."
   - q: "Moonli aide-t-il pour le sevrage ?"
-    a: "Dans le journal des tétées, tu vois quelles tétées sont déjà remplacées et à quoi ressemble la journée. Les deux parents voient le même état et savent qui prend quelle tétée. Les questions médicales relèvent de ta sage-femme ou de ton pédiatre."
+    a: "Dans le journal des tétées, tu vois quelles tétées sont déjà remplacées et à quoi ressemble la journée. Avec Premium, les deux parents voient le même état et savent qui prend quelle tétée. Les questions médicales relèvent de ta sage-femme ou de ton pédiatre."
 ---
 
 ## La réponse courte
@@ -82,7 +82,7 @@ Dans le journal des tétées, tu vois quelles tétées sont encore au sein et le
 
 ### Partager la responsabilité
 
-Les deux parents voient le même état. Celui ou celle qui donne le biberon voit quand le bébé a tété pour la dernière fois, et tu n'as pas à expliquer la nuit.
+Avec Premium, les deux parents voient le même état. Celui ou celle qui donne le biberon voit quand le bébé a tété pour la dernière fois, et tu n'as pas à expliquer la nuit.
 
 ### Garder la journée en vue
 

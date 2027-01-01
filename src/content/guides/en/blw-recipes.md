@@ -34,7 +34,7 @@ faq:
   - q: "Gagging and choking: what is the difference?"
     a: "Gagging is loud and a protective reflex: the baby coughs, retches, the face goes red. Choking is silent: the baby cannot cough, breathe or make a sound. That is an emergency. An infant first aid course gives you confidence."
   - q: "Are there BLW recipes in Moonli?"
-    a: "BLW in Moonli is the ingredient list you tick off. Recipes are a separate category where you note what you cooked and can optionally share it. Both parents see the same status."
+    a: "BLW in Moonli is the ingredient list you tick off. Recipes are a separate category where you note what you cooked and can optionally share it. With Premium, both parents see the same status."
 ---
 
 ## The short answer
@@ -92,7 +92,7 @@ Cooked sticks, patties and pancakes keep in the fridge for about a day, longer i
 
 ### The ingredient list to tick off
 
-Moonli has a list of over 100 ingredients. You tap what your baby has already tried and later see what is still missing. Both parents see the same status, and the question about the carrot does not have to go in the chat.
+Moonli has a list of over 100 ingredients. You tap what your baby has already tried and later see what is still missing. With Premium, both parents see the same status, and the question about the carrot does not have to go in the chat.
 
 ### Recipes as their own category
 

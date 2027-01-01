@@ -62,7 +62,7 @@ Ein Gespräch über das große Ganze bleibt nötig. Wer übernimmt die Arzttermi
 
 ### Parent-Sync
 
-Beide Eltern sehen Schlaf, Mahlzeiten und Windeln in Echtzeit. Was eine Person einträgt, ist für die andere da, ohne Weiterleitung. Der Tag hört auf, ein Privatarchiv zu sein.
+Mit Premium sehen beide Eltern Schlaf, Mahlzeiten und Windeln in Echtzeit. Was eine Person einträgt, ist für die andere da, ohne Weiterleitung. Der Tag hört auf, ein Privatarchiv zu sein.
 
 ### Ehren-Rad, Punkte, Komplimente
 

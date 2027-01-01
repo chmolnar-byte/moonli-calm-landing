@@ -56,7 +56,7 @@ During a feed the phone often has to come out anyway, because that is where the 
 
 ### The record is already written
 
-If you do not have to reconstruct which side was next, that is one less decision. The other parent can see in the morning what happened, without you telling it while you are trying to fall back asleep. That retelling is its own layer of tiredness. It appears in no chart, and it is often what still hurts at the breakfast table.
+If you do not have to reconstruct which side was next, that is one less decision. With Premium, the other parent can see in the morning what happened, without you telling it while you are trying to fall back asleep. That retelling is its own layer of tiredness. It appears in no chart, and it is often what still hurts at the breakfast table.
 
 ### A sentence about you, not the baby
 
@@ -70,7 +70,7 @@ You do not have to write to anyone. It is not a feed you have to tend, and not a
 
 ## What Moonli actually does on that night
 
-Dark mode for the glance at sleep and the feed. The 3 a.m. club as a quiet sign. An energy check and short exercises for you, kept apart from the baby's log. Parent sync, so the night does not have to be translated at breakfast.
+Dark mode for the glance at sleep and the feed. The 3 a.m. club as a quiet sign. An energy check and short exercises for you, kept apart from the baby's log. Parent sync (Premium), so the night does not have to be translated at breakfast.
 
 None of that puts the baby to sleep. All of it takes one extra job off the person who is already awake. If the exhaustion gets heavier than one awake night, the next step belongs with a clinician. Tracking, and these night tools, stay the practical part. Tracking itself stays free.
 

@@ -62,7 +62,7 @@ Une conversation sur l'ensemble reste nécessaire. Qui prend les rendez-vous, qu
 
 ### Synchro entre parents
 
-Les deux parents voient le sommeil, les repas et les couches en temps réel. Ce qu'une personne note est là pour l'autre, sans transfert. La journée cesse d'être une archive privée.
+Avec Premium, les deux parents voient le sommeil, les repas et les couches en temps réel. Ce qu'une personne note est là pour l'autre, sans transfert. La journée cesse d'être une archive privée.
 
 ### Roue d'honneur, points, mots gentils
 

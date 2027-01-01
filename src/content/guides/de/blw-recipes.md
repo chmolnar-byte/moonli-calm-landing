@@ -34,7 +34,7 @@ faq:
   - q: "Würgen und Ersticken: Wo ist der Unterschied?"
     a: "Würgen ist laut und ein Schutzreflex: Das Baby hustet, würgt, das Gesicht wird rot. Ersticken ist leise: Das Baby kann nicht husten, atmen oder Geräusche machen. Dann ist es ein Notfall. Ein Erste-Hilfe-Kurs für Säuglinge gibt dir Sicherheit."
   - q: "Gibt es BLW-Rezepte in Moonli?"
-    a: "BLW in Moonli ist die Zutatenliste zum Abhaken. Rezepte sind eine eigene Kategorie, in der du festhältst, was du gekocht hast, und das du optional teilen kannst. Beide Eltern sehen denselben Stand."
+    a: "BLW in Moonli ist die Zutatenliste zum Abhaken. Rezepte sind eine eigene Kategorie, in der du festhältst, was du gekocht hast, und das du optional teilen kannst. Mit Premium sehen beide Eltern denselben Stand."
 ---
 
 ## Die kurze Antwort
@@ -92,7 +92,7 @@ Gekochte Sticks, Laibchen und Pfannkuchen halten sich im Kühlschrank etwa einen
 
 ### Die Zutatenliste zum Abhaken
 
-In Moonli steht eine Liste mit über 100 Zutaten. Du tippst an, was dein Baby schon probiert hat, und siehst später, was noch fehlt. Beide Eltern sehen denselben Stand, und die Frage nach der Karotte muss nicht in den Chat.
+In Moonli steht eine Liste mit über 100 Zutaten. Du tippst an, was dein Baby schon probiert hat, und siehst später, was noch fehlt. Mit Premium sehen beide Eltern denselben Stand, und die Frage nach der Karotte muss nicht in den Chat.
 
 ### Rezepte als eigene Kategorie
 

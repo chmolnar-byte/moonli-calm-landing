@@ -34,7 +34,7 @@ faq:
   - q: "Czy mam dać butelkę, żeby wieczór był spokojniejszy?"
     a: "Nie musisz i nie musi to być złe. Jeśli martwisz się o ilość mleka albo jesteś wyczerpana, omów to z położną lub doradczynią laktacyjną. Patrzą na Wasze dziecko i Waszą sytuację."
   - q: "Czy Moonli pomaga przy cluster feeding?"
-    a: "W dzienniku karmień widzisz, jak często i jak długo przystawiano, a w nocy możesz stukać jedną ręką. Oboje rodzice widzą ten sam stan, a Ty nie musisz opowiadać wieczoru. Aplikacja nie stawia diagnozy."
+    a: "W dzienniku karmień widzisz, jak często i jak długo przystawiano, a w nocy możesz stukać jedną ręką. Z Premium oboje rodzice widzą ten sam stan, a Ty nie musisz opowiadać wieczoru. Aplikacja nie stawia diagnozy."
 ---
 
 ## Krótka odpowiedź
@@ -87,7 +87,7 @@ Butelki ani rozszerzania diety jako rozwiązania niespokojnych wieczorów nie po
 
 W dzienniku karmień jedną ręką dotykasz strony i czasu trwania. Przy cluster feeding pomaga to później uporządkować wieczór: ile było przystawień, kiedy zrobiło się spokojniej? Nie musisz niczego opowiadać.
 
-### Oboje rodzice widzą ten sam stan
+### Z Premium oboje rodzice widzą ten sam stan
 
 Kto przejmuje dziecko, widzi, kiedy ostatnio jadło. To zdejmuje presję ze zdania „Kiedy ostatnio jadł?”. Stan jest na miejscu, bez pytania.
 

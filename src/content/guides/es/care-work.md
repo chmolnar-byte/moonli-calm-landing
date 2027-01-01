@@ -62,7 +62,7 @@ Sigue haciendo falta una conversación sobre el conjunto. Quién lleva las citas
 
 ### Sincronización entre progenitores
 
-Los dos veis sueño, tomas y pañales en tiempo real. Lo que una persona anota está para la otra, sin reenvío. El día deja de ser un archivo privado.
+Con Premium, los dos veis sueño, tomas y pañales en tiempo real. Lo que una persona anota está para la otra, sin reenvío. El día deja de ser un archivo privado.
 
 ### Rueda de honor, puntos, cumplidos
 

@@ -4,7 +4,7 @@ lang: pl
 urlSlug: karmienie-piersia-butelka-sledzenie
 title: "Aplikacja do karmienia i dziennik karmień: piersią i butelką"
 seoTitle: "Aplikacja do karmienia za darmo: dziennik karmień | Moonli"
-description: "Darmowa aplikacja do karmienia: dziennik ze stroną, czasem lub ilością, także w nocy jedną ręką. Oboje rodzice widzą ten sam stan, bez opowiadania nocy."
+description: "Darmowa aplikacja do karmienia: dziennik ze stroną, czasem lub ilością, także w nocy jedną ręką. Z Premium oboje rodzice widzą ten sam stan, bez opowiadania nocy."
 pubDate: 2026-10-02
 updatedDate: 2026-11-08
 draft: false
@@ -30,11 +30,11 @@ faq:
   - q: "Jak często karmić piersią w pierwszych tygodniach?"
     a: "Często co dwie do trzech godzin, także w nocy. To rama, której możesz się trzymać, gdy masz wątpliwości. Mało mokrych pieluch albo dziecko, które prawie nie pije, to sprawa dla położnej lub pediatry."
   - q: "Czy oboje rodzice widzą w aplikacji do karmienia ten sam stan?"
-    a: "Tak. W Moonli druga osoba widzi ten sam stan. Nie musisz rano jeszcze raz opowiadać nocy, gdy tak naprawdę chcesz spać dalej."
+    a: "Tak, z Moonli Premium. Jeden rodzic zapisuje bezpłatnie, a z Premium oboje widzicie ten sam stan. Nie musisz rano jeszcze raz opowiadać nocy, gdy tak naprawdę chcesz spać dalej."
   - q: "Czy dziennik karmień zastępuje poradę laktacyjną?"
     a: "Nie. Ból, niska waga albo poczucie, że ilość się nie zgadza, to sprawa dla specjalisty. Notatka pokazuje tylko, co było. Nie ocenia Cię."
   - q: "Jaka aplikacja do karmienia jest warta uwagi?"
-    a: "Taka, która działa w nocy jedną ręką, utrzymuje dziennik w małej formie i pokazuje ten sam stan obojgu rodzicom. Śledzenie w Moonli pozostaje na stałe bezpłatne; Premium dodaje synchronizację i głębię, ale nie zastępuje poradnictwa laktacyjnego."
+    a: "Taka, która działa w nocy jedną ręką, utrzymuje dziennik w małej formie i w razie potrzeby pokazuje ten sam stan obojgu rodzicom. W Moonli jeden rodzic zapisuje na stałe bezpłatnie. We dwoje potrzebujecie Premium. Żadna wersja nie zastępuje poradnictwa laktacyjnego."
 ---
 
 ## Krótka odpowiedź
@@ -93,7 +93,7 @@ Sama decydujesz, co zapisuje jedno dotknięcie. Jeśli w nocy prawie zawsze potr
 
 ### Przypomnienie, jeśli go chcecie
 
-Wskazówka o następnym posiłku jest możliwa. Nie pojawia się, dopóki jej nie włączycie. Niektórzy chcą widzieć odstęp, bez dźwięku. Niektórzy cieszą się, gdy ktoś im przypomni, bo inaczej dzień się rozmywa. Jedno i drugie jest możliwe. Śledzenie pozostaje bezpłatne, nawet gdy drugi rodzic widzi ten sam stan.
+Wskazówka o następnym posiłku jest możliwa. Nie pojawia się, dopóki jej nie włączycie. Niektórzy chcą widzieć odstęp, bez dźwięku. Niektórzy cieszą się, gdy ktoś im przypomni, bo inaczej dzień się rozmywa. Jedno i drugie jest możliwe. Śledzenie jest bezpłatne dla jednego rodzica. Aby drugi widział ten sam stan, potrzebujecie Premium.
 
 ## Dziennik karmień następnego ranka
 

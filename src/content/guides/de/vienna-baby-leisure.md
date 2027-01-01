@@ -30,7 +30,7 @@ faq:
   - q: "Welche Parks eignen sich zum Rundherum-Spazieren mit Kleinkind?"
     a: "Türkenschanzpark, Badeteich Hirschstetten (rund ums Wasser, auch außerhalb der Badesaison), Augarten, Donaupark und der Stadtpark. Eine Runde reicht oft – ohne den Anspruch, den ganzen Park zu schaffen."
   - q: "Wie hilft Moonli bei Ausflügen mit Baby?"
-    a: "Du siehst Schlaf, Stillen und den gemeinsamen Stand, bevor ihr losgeht. So wisst ihr beide, ob noch ein Fenster für draußen bleibt oder ob zu Hause die bessere Entscheidung ist."
+    a: "Du siehst Schlaf und Stillen, bevor ihr losgeht, mit Premium auch der andere Elternteil. So wisst ihr, ob noch ein Fenster für draußen bleibt oder ob zu Hause die bessere Entscheidung ist."
 ---
 
 ## Die kurze Antwort
@@ -93,7 +93,7 @@ Mehr Infos und Anmeldung: **[ankerzeit.wien](https://www.ankerzeit.wien)** · ha
 1. **Schläfchen zuerst planen** – dann den Slot für draußen oder ANKERZEIT legen.
 2. **Eine Station pro Ausflug** – Park *oder* Bibliothek *oder* Partner-Ort, nicht drei Bezirke.
 3. **Tasche klein halten** – Windeln, Wasser, eine Wechselsache.
-4. **Beide Eltern denselben Stand** – wer wann wach war und wann die letzte Mahlzeit war.
+4. **Beide Eltern denselben Stand** (mit Premium) – wer wann wach war und wann die letzte Mahlzeit war.
 5. **Reizarm ist erlaubt** – ein ruhiger Nachmittag zählt genauso wie ein „besonderes“ Programm.
 
 Moonli bleibt eure App für Schlaf, Stillen, Beikost und den gemeinsamen Überblick – etwa mit [Babyschlaf](/de/ratgeber/babyschlaf-routinen/), [Stillprotokoll](/de/ratgeber/stillen-flaschchen-tracken/) und [Beikost starten](/de/ratgeber/beikost-starten/). ANKERZEIT ist der Partner für Freizeit und Entlastung vor Ort in Wien. Beides ergänzt sich: der Tag zu Hause und der Nachmittag draußen. Wenn der Plan umkippt, ist das kein Fehler – dann war der Tag zu voll, und morgen reicht oft schon ein kürzerer Weg zum nächsten guten Fenster.

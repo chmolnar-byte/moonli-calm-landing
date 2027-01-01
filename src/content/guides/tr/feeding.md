@@ -4,7 +4,7 @@ lang: tr
 urlSlug: emzirme-biberon-takibi
 title: "Emzirme uygulaması ve emzirme günlüğü: emzirme ve biberon takibi"
 seoTitle: "Ücretsiz emzirme uygulaması: emzirme günlüğü | Moonli"
-description: "Ücretsiz emzirme uygulaması: taraf, süre veya miktar kaydı, geceleri de tek elle. İki ebeveyn aynı durumu görür, geceyi yeniden anlatmadan."
+description: "Ücretsiz emzirme uygulaması: taraf, süre veya miktar kaydı, geceleri de tek elle. Premium ile iki ebeveyn aynı durumu görür, geceyi yeniden anlatmadan."
 pubDate: 2026-10-02
 updatedDate: 2026-11-08
 draft: false
@@ -30,11 +30,11 @@ faq:
   - q: "İlk haftalarda ne sıklıkla emzirilir?"
     a: "Çoğu zaman iki ila üç saatte bir, geceleri de. Bu, emin olmadığında tutunabileceğin bir çerçevedir. Az ıslak bez ya da neredeyse hiç emmeyen bir bebek ebeye veya çocuk doktoruna aittir."
   - q: "İki ebeveyn emzirme uygulamasında aynı durumu görür mü?"
-    a: "Evet. Moonli'de diğer kişi aynı durumu görür. Aslında uyumaya devam etmek isterken sabah geceyi bir kez daha anlatmak zorunda kalmazsın."
+    a: "Evet, Moonli Premium ile. Bir ebeveyn ücretsiz takip eder, Premium ile ikiniz de aynı durumu görürsünüz. Aslında uyumaya devam etmek isterken sabah geceyi bir kez daha anlatmak zorunda kalmazsın."
   - q: "Emzirme günlüğü emzirme danışmanlığının yerini tutar mı?"
     a: "Hayır. Ağrı, düşük kilo ya da miktarın yetmediği hissi bir uzmana aittir. Not yalnızca ne olduğunu gösterir. Seni değerlendirmez."
   - q: "Hangi emzirme uygulaması işe yarar?"
-    a: "Geceleri tek elle kullanılan, günlüğü küçük tutan ve iki ebeveyne aynı durumu gösteren bir uygulama. Moonli takibi kalıcı olarak ücretsiz kalır; Premium senkronizasyon ve derinlik ekler, ama emzirme danışmanlığının yerini tutmaz."
+    a: "Geceleri tek elle kullanılan, günlüğü küçük tutan ve istenirse iki ebeveyne aynı durumu gösteren bir uygulama. Moonli'de bir ebeveyn kalıcı olarak ücretsiz takip eder. İki kişi için Premium gerekir. Hiçbiri emzirme danışmanlığının yerini tutmaz."
 ---
 
 ## Kısa cevap
@@ -93,7 +93,7 @@ Tek dokunuşun neyi kaydedeceğine sen karar verirsin. Geceleri neredeyse yalnı
 
 ### İsterseniz bir hatırlatma
 
-Bir sonraki öğüne dair bir uyarı mümkün. Siz açana kadar gelmez. Bazıları aralığı görmek ister, ses istemez. Bazıları, gün aksi hâlde bulanıklaştığı için biri hatırlattığında sevinir. İkisi de olur. Diğer ebeveyn aynı durumu görse bile takip ücretsiz kalır.
+Bir sonraki öğüne dair bir uyarı mümkün. Siz açana kadar gelmez. Bazıları aralığı görmek ister, ses istemez. Bazıları, gün aksi hâlde bulanıklaştığı için biri hatırlattığında sevinir. İkisi de olur. Takip bir ebeveyn için ücretsizdir. Diğerinin aynı durumu görmesi için Premium gerekir.
 
 ## Ertesi sabah emzirme günlüğü
 

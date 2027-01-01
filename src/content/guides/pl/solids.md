@@ -102,7 +102,7 @@ Rozszerzanie diety leży obok posiłków mlecznych, snu i krzywej wzrostu. Widzi
 
 ### Dla obojga, którzy karmią
 
-Gdy następną łyżeczkę podaje drugi rodzic, babcia lub opiekunka, widzą, co już było próbowane. Nikt nie musi pytać w wiadomości, czy marchewka jest już „zaliczona”. Stan jest na miejscu. To zdejmuje jedno z tych drobnych pytań z kategorii mental load, które przez tygodnie się sumują.
+Gdy następną łyżeczkę podaje drugi rodzic, z Premium widzi, co już było próbowane. Nikt nie musi pytać w wiadomości, czy marchewka jest już „zaliczona”. Stan jest na miejscu. To zdejmuje jedno z tych drobnych pytań z kategorii mental load, które przez tygodnie się sumują.
 
 ## Spokojny pierwszy tydzień
 

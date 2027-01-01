@@ -34,7 +34,7 @@ faq:
   - q: "¿Necesito pastillas para destetar?"
     a: "Normalmente no. Los medicamentos para frenar la leche solo se dan con receta y son más para situaciones especiales. Habla con tu matrona o tu médica antes de tomar nada."
   - q: "¿Ayuda Moonli con el destete?"
-    a: "En el registro de lactancia ves qué tomas ya se han sustituido y cómo es el día. Ambos progenitores ven el mismo estado y saben quién se encarga de cada toma. Las preguntas médicas son para tu matrona o tu pediatra."
+    a: "En el registro de lactancia ves qué tomas ya se han sustituido y cómo es el día. Con Premium, ambos progenitores ven el mismo estado y saben quién se encarga de cada toma. Las preguntas médicas son para tu matrona o tu pediatra."
 ---
 
 ## La respuesta corta
@@ -82,7 +82,7 @@ En el registro de lactancia ves qué tomas siguen siendo de pecho y cuáles ya s
 
 ### Repartir la responsabilidad
 
-Ambos progenitores ven el mismo estado. Quien da el biberón ve cuándo comió el bebé por última vez, y tú no tienes que explicar la noche.
+Con Premium, ambos progenitores ven el mismo estado. Quien da el biberón ve cuándo comió el bebé por última vez, y tú no tienes que explicar la noche.
 
 ### Tener el día a la vista
 

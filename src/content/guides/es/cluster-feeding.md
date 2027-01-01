@@ -34,7 +34,7 @@ faq:
   - q: "¿Debo dar un biberón para que la tarde sea más tranquila?"
     a: "No tienes por qué, y tampoco tiene que ser un error. Si te preocupa la cantidad de leche o estás agotada, coméntalo con tu matrona o una asesora de lactancia. Ellas miran a vuestro bebé y vuestra situación."
   - q: "¿Ayuda Moonli con la lactancia en racimo?"
-    a: "En el registro de lactancia ves cuántas veces y cuánto rato mamó tu bebé, y puedes anotar con una mano por la noche. Ambos progenitores ven el mismo estado y no tenéis que contar la tarde de nuevo. La app no hace diagnósticos."
+    a: "En el registro de lactancia ves cuántas veces y cuánto rato mamó tu bebé, y puedes anotar con una mano por la noche. Con Premium, ambos progenitores ven el mismo estado y no tenéis que contar la tarde de nuevo. La app no hace diagnósticos."
 ---
 
 ## La respuesta corta
@@ -87,7 +87,7 @@ No introduzcas biberón ni alimentación complementaria como solución a las tar
 
 En el registro de lactancia anotas con una mano el lado y la duración. Con la lactancia en racimo eso ayuda a entender la tarde después: ¿cuántas tomas fueron?, ¿cuándo se calmó? No tienes que contar nada de nuevo.
 
-### Ambos progenitores ven el mismo estado
+### Con Premium, ambos progenitores ven el mismo estado
 
 Quien coge al bebé ve cuándo fue la última toma. Eso quita presión a la pregunta «¿cuándo comió por última vez?». El estado está ahí sin que nadie tenga que preguntar.
 

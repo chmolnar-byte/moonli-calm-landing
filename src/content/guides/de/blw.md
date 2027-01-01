@@ -96,7 +96,7 @@ Ein Gesicht, das den Geschmack hasst, oder Würgen beim ersten Stück ist oft Ü
 
 Die Liste liegt neben Milchmahlzeiten, Schlaf und Wachstum. Du siehst den Tag als Folge, ohne drei Apps. Wenn Gewicht euch beschäftigt, ist die Kurve in der Nähe – nicht als Zwang, den Teller zu leeren.
 
-Beide, die füttern, sehen denselben Stand: was schon probiert wurde, was neu ist. Das nimmt kleine Mental-Load-Fragen aus dem Chat.
+Mit Premium sehen beide, die füttern, denselben Stand: was schon probiert wurde, was neu ist. Das nimmt kleine Mental-Load-Fragen aus dem Chat.
 
 ## Eine ruhige erste BLW-Woche
 

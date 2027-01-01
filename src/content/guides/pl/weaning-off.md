@@ -34,7 +34,7 @@ faq:
   - q: "Czy potrzebuję tabletek do odstawienia?"
     a: "Zasadniczo nie. Leki do odstawienia dostępne są tylko na zlecenie lekarskie i zdarzają się raczej w szczególnych sytuacjach. Porozmawiaj z położną lub lekarką, zanim cokolwiek weźmiesz."
   - q: "Czy Moonli pomaga przy odstawieniu?"
-    a: "W dzienniku karmień widzisz, które posiłki są już zastąpione i jak wygląda dzień. Oboje rodzice widzą ten sam stan i wiedzą, kto co przejmuje. Pytania medyczne należą do położnej lub pediatry."
+    a: "W dzienniku karmień widzisz, które posiłki są już zastąpione i jak wygląda dzień. Z Premium oboje rodzice widzą ten sam stan i wiedzą, kto co przejmuje. Pytania medyczne należą do położnej lub pediatry."
 ---
 
 ## Krótka odpowiedź
@@ -82,7 +82,7 @@ W dzienniku karmień widzisz, które posiłki są jeszcze karmieniami piersią, 
 
 ### Dzielić odpowiedzialność
 
-Oboje rodzice widzą ten sam stan. Kto przejmuje butelkę, widzi, kiedy dziecko ostatnio piło, a Ty nie musisz tłumaczyć nocy.
+Z Premium oboje rodzice widzą ten sam stan. Kto przejmuje butelkę, widzi, kiedy dziecko ostatnio piło, a Ty nie musisz tłumaczyć nocy.
 
 ### Mieć dzień na oku
 

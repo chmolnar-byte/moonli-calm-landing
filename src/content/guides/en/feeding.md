@@ -4,7 +4,7 @@ lang: en
 urlSlug: track-breastfeeding-bottles
 title: "Keep breastfeeding and bottles in view"
 seoTitle: "Track breastfeeding: side, time, amount | Moonli"
-description: "Which notes actually help with breast and bottle, and how both parents see the same record. No paper in the dark."
+description: "Which notes actually help with breast and bottle, and how both parents see the same record with Premium. No paper in the dark."
 pubDate: 2026-10-02
 updatedDate: 2026-10-02
 draft: false
@@ -29,7 +29,7 @@ faq:
   - q: "How often is often enough?"
     a: "In the early weeks, every two to three hours is common, including at night. That is a frame you can lean on when 4 a.m. feels impossible. Few wet diapers, or a baby who barely wakes to feed, belong with a midwife or doctor."
   - q: "Can both parents see the bottle?"
-    a: "Yes. In Moonli the other parent sees the same record. You do not have to retell the night over breakfast while you are trying to be a person again."
+    a: "Yes, with Moonli Premium. One parent tracks for free, with Premium you both see the same record. You do not have to retell the night over breakfast while you are trying to be a person again."
   - q: "Does tracking replace feeding support?"
     a: "No. Pain, slow weight gain or doubt about whether enough is arriving belong with a clinician. A note only shows what happened, so the conversation does not start from a blank, exhausted guess."
 ---
@@ -90,7 +90,7 @@ You decide what one tap records. If at night you almost only need the side, that
 
 ### A reminder only if you want one
 
-A nudge toward the next feed is possible. It stays off until you turn it on. Some people want to see the gap and hear nothing. Some are glad to be reminded, because otherwise the day blurs. Both are fine. Tracking stays free, even when the other parent sees the same record.
+A nudge toward the next feed is possible. It stays off until you turn it on. Some people want to see the gap and hear nothing. Some are glad to be reminded, because otherwise the day blurs. Both are fine. Tracking is free for one parent. For the other to see the same record, you need Premium.
 
 ## A night that is still readable in the morning
 

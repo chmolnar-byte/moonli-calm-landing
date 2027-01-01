@@ -84,7 +84,7 @@ Tu vois quand a eu lieu le dernier sommeil et tu remarques plus tôt si la fenê
 
 Une courte histoire ou un son régulier peut être le dernier signal. Tu tiens le téléphone, ton enfant ne regarde pas l'écran. Deux histoires de l'appli sont toujours gratuites.
 
-### Les deux parents voient le même état
+### Avec Premium, les deux parents voient le même état
 
 Celui ou celle qui prend la nuit voit comment s'est passée la journée. Cela évite les discussions et permet de se relayer sans que l'un ait à tout expliquer.
 

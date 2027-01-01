@@ -56,7 +56,7 @@ Pendant la tétée, le téléphone doit souvent sortir quand même, parce que l'
 
 ### Le suivi est déjà écrit
 
-Si tu n'as pas à reconstruire quel côté était le suivant, c'est une décision de moins. L'autre parent peut voir le matin ce qui s'est passé, sans que tu le racontes pendant que tu essaies de te rendormir. Ce récit est une couche de fatigue à part. Il n'apparaît dans aucun graphique, et c'est souvent ce qui fait encore mal à la table du petit-déjeuner.
+Si tu n'as pas à reconstruire quel côté était le suivant, c'est une décision de moins. Avec Premium, l'autre parent peut voir le matin ce qui s'est passé, sans que tu le racontes pendant que tu essaies de te rendormir. Ce récit est une couche de fatigue à part. Il n'apparaît dans aucun graphique, et c'est souvent ce qui fait encore mal à la table du petit-déjeuner.
 
 ### Une phrase sur toi, pas sur le bébé
 
@@ -70,7 +70,7 @@ Tu n'as à écrire à personne. Ce n'est pas un fil à entretenir, ni un groupe 
 
 ## Ce que Moonli fait concrètement cette nuit-là
 
-Le mode sombre pour le regard sur le sommeil et le repas. Le club de 3 heures comme signe discret. Un bilan d'énergie et de courts exercices pour toi, à part du suivi du bébé. La synchro entre parents, pour que la nuit n'ait pas à être traduite au petit-déjeuner.
+Le mode sombre pour le regard sur le sommeil et le repas. Le club de 3 heures comme signe discret. Un bilan d'énergie et de courts exercices pour toi, à part du suivi du bébé. La synchro entre parents (Premium), pour que la nuit n'ait pas à être traduite au petit-déjeuner.
 
 Rien de tout ça n'endort le bébé. Tout ça enlève une tâche en plus à la personne qui est déjà éveillée. Si l'épuisement pèse plus qu'une nuit éveillée, l'étape suivante appartient à un professionnel. Le suivi, et ces outils de nuit, restent la part pratique. Le suivi lui-même reste gratuit.
 

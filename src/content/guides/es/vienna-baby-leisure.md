@@ -30,7 +30,7 @@ faq:
   - q: "¿Qué parques sirven para un paseo circular con un niño pequeño?"
     a: "Türkenschanzpark, Badeteich Hirschstetten (alrededor del agua, también fuera de la temporada de baño), Augarten, Donaupark y Stadtpark. A menudo basta una vuelta — sin pretender recorrer todo el parque."
   - q: "¿Cómo ayuda Moonli en las salidas con bebé?"
-    a: "Veis el sueño, las tomas y el panorama compartido antes de salir. Así sabéis los dos si aún hay ventana para estar fuera o si es mejor quedarse en casa."
+    a: "Ves el sueño y las tomas antes de salir, y con Premium también el otro progenitor. Así sabéis si aún hay ventana para estar fuera o si es mejor quedarse en casa."
 ---
 
 ## La respuesta corta
@@ -93,7 +93,7 @@ Más información y reserva: **[ankerzeit.wien](https://www.ankerzeit.wien)** ·
 1. **Primero la siesta** — después el hueco para fuera o para ANKERZEIT.
 2. **Una parada por salida** — parque *o* biblioteca *o* lugar partner, no tres distritos.
 3. **Bolso pequeño** – pañales, agua, un cambio de ropa.
-4. **El mismo panorama para ambos** – quién estuvo despierto cuándo y cuándo fue la última toma.
+4. **El mismo panorama para ambos** (con Premium) – quién estuvo despierto cuándo y cuándo fue la última toma.
 5. **Pocos estímulos también valen** – una tarde tranquila cuenta igual que un plan «especial».
 
 Moonli sigue siendo vuestra app para sueño, tomas, alimentación complementaria y la visión compartida. ANKERZEIT es el partner de ocio y alivio en Viena. Ambos se complementan: el día en casa y la tarde fuera. Si el plan se cae, no es un fallo — el día iba demasiado lleno, y mañana a menudo basta un camino más corto hasta la siguiente buena ventana.

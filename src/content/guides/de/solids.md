@@ -102,7 +102,7 @@ Beikost liegt neben den Milchmahlzeiten, dem Schlaf und der Wachstumskurve. Du s
 
 ### Für beide, die füttern
 
-Wenn der andere Elternteil, die Oma oder die Tagesbetreuung den nächsten Löffel gibt, sehen sie, was schon probiert wurde. Niemand muss in einer Nachricht nachfragen, ob die Karotte schon „durch“ ist. Der Stand ist da. Das nimmt eine von diesen kleinen Mental-Load-Fragen, die sich über Wochen summieren.
+Wenn der andere Elternteil den nächsten Löffel gibt, sieht er mit Premium, was schon probiert wurde. Niemand muss in einer Nachricht nachfragen, ob die Karotte schon „durch“ ist. Der Stand ist da. Das nimmt eine von diesen kleinen Mental-Load-Fragen, die sich über Wochen summieren.
 
 ## Eine ruhige erste Woche
 

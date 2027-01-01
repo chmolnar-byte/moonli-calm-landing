@@ -102,7 +102,7 @@ Ek gıda, süt öğünlerinin, uykunun ve büyüme eğrisinin yanında durur. İ
 
 ### Besleyen ikiniz için
 
-Sıradaki kaşığı diğer ebeveyn, anneanne ya da bakıcı verdiğinde, nelerin zaten denendiğini görürler. Kimsenin bir mesajda havucun "geçip geçmediğini" sorması gerekmez. Durum orada. Bu, haftalar içinde toplanan o küçük zihinsel yük sorularından birini alır.
+Sıradaki kaşığı diğer ebeveyn verdiğinde, Premium ile nelerin zaten denendiğini görür. Kimsenin bir mesajda havucun "geçip geçmediğini" sorması gerekmez. Durum orada. Bu, haftalar içinde toplanan o küçük zihinsel yük sorularından birini alır.
 
 ## Sakin bir ilk hafta
 

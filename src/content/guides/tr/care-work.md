@@ -62,7 +62,7 @@ Büyük resim hakkında bir konuşma yine gereklidir. Doktor randevularını kim
 
 ### Parent-Sync
 
-İki ebeveyn uykuyu, öğünleri ve bezleri gerçek zamanlı görür. Bir kişinin girdiği, ileri iletmeye gerek kalmadan diğeri için orada olur. Gün özel bir arşiv olmaktan çıkar.
+Premium ile iki ebeveyn uykuyu, öğünleri ve bezleri gerçek zamanlı görür. Bir kişinin girdiği, ileri iletmeye gerek kalmadan diğeri için orada olur. Gün özel bir arşiv olmaktan çıkar.
 
 ### Takdir çarkı, puanlar, iltifatlar
 

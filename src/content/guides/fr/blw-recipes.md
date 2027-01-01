@@ -34,7 +34,7 @@ faq:
   - q: "Haut-le-cœur et étouffement : quelle est la différence ?"
     a: "Le haut-le-cœur est bruyant et c'est un réflexe de protection : le bébé tousse, a des haut-le-cœur, son visage rougit. L'étouffement est silencieux : le bébé ne peut ni tousser, ni respirer, ni émettre de son. C'est une urgence. Une formation aux premiers secours pour bébés te donne de l'assurance."
   - q: "Y a-t-il des recettes DME dans Moonli ?"
-    a: "La DME dans Moonli, c'est la liste d'ingrédients que tu coches. Les recettes sont une catégorie à part où tu notes ce que tu as cuisiné et que tu peux partager en option. Les deux parents voient le même état."
+    a: "La DME dans Moonli, c'est la liste d'ingrédients que tu coches. Les recettes sont une catégorie à part où tu notes ce que tu as cuisiné et que tu peux partager en option. Avec Premium, les deux parents voient le même état."
 ---
 
 ## La réponse courte
@@ -92,7 +92,7 @@ Les bâtonnets, galettes et pancakes cuits se gardent environ un jour au réfrig
 
 ### La liste d'ingrédients à cocher
 
-Moonli propose une liste de plus de 100 ingrédients. Tu touches ce que ton bébé a déjà goûté et tu vois ensuite ce qui manque. Les deux parents voient le même état, et la question de la carotte n'a pas à passer par le chat.
+Moonli propose une liste de plus de 100 ingrédients. Tu touches ce que ton bébé a déjà goûté et tu vois ensuite ce qui manque. Avec Premium, les deux parents voient le même état, et la question de la carotte n'a pas à passer par le chat.
 
 ### Les recettes, une catégorie à part
 

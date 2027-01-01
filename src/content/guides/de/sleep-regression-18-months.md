@@ -84,7 +84,7 @@ Du siehst, wann der letzte Schlaf war, und merkst früher, ob das Fenster schon 
 
 Eine [kurze Geschichte zum Vorlesen](/de/gute-nacht-geschichten/) oder gleichmäßiger Klang kann das letzte Signal sein. Du hältst das Handy, das Kind schaut nicht aufs Display. Zwei Geschichten sind in der App immer frei.
 
-### Beide Eltern sehen denselben Stand
+### Mit Premium sehen beide Eltern denselben Stand
 
 Wer die Nacht übernimmt, sieht, wie der Tag war. Das nimmt Diskussionen heraus und lässt euch abwechseln, ohne dass einer alles erklären muss.
 

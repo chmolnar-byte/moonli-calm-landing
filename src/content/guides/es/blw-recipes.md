@@ -34,7 +34,7 @@ faq:
   - q: "Arcadas y atragantamiento: ¿cuál es la diferencia?"
     a: "La arcada es ruidosa y un reflejo de protección: el bebé tose, hace arcadas, se pone rojo. El atragantamiento es silencioso: el bebé no puede toser, respirar ni emitir sonidos. Es una emergencia. Un curso de primeros auxilios para bebés te da seguridad."
   - q: "¿Hay recetas BLW en Moonli?"
-    a: "El BLW en Moonli es la lista de ingredientes que vas marcando. Las recetas son una categoría aparte donde anotas lo que has cocinado y que puedes compartir de forma opcional. Ambos progenitores ven el mismo estado."
+    a: "El BLW en Moonli es la lista de ingredientes que vas marcando. Las recetas son una categoría aparte donde anotas lo que has cocinado y que puedes compartir de forma opcional. Con Premium, ambos progenitores ven el mismo estado."
 ---
 
 ## La respuesta corta
@@ -92,7 +92,7 @@ Los palitos, las bolitas y las tortitas cocinados aguantan en la nevera aproxima
 
 ### La lista de ingredientes para ir marcando
 
-En Moonli hay una lista de más de 100 ingredientes. Tocas lo que tu bebé ya ha probado y luego ves lo que falta. Ambos progenitores ven el mismo estado, y la pregunta sobre la zanahoria no tiene que ir al chat.
+En Moonli hay una lista de más de 100 ingredientes. Tocas lo que tu bebé ya ha probado y luego ves lo que falta. Con Premium, ambos progenitores ven el mismo estado, y la pregunta sobre la zanahoria no tiene que ir al chat.
 
 ### Recetas como categoría propia
 

@@ -56,7 +56,7 @@ Durante la toma el teléfono a menudo tiene que salir igual, porque ahí está l
 
 ### El registro ya está escrito
 
-Si no tienes que reconstruir qué lado tocaba, es una decisión menos. La otra persona puede ver por la mañana qué pasó, sin que se lo cuentes mientras intentas volver a dormirte. Ese recuento es una capa propia de cansancio. No sale en ningún gráfico, y a menudo es lo que todavía duele en la mesa del desayuno.
+Si no tienes que reconstruir qué lado tocaba, es una decisión menos. Con Premium, la otra persona puede ver por la mañana qué pasó, sin que se lo cuentes mientras intentas volver a dormirte. Ese recuento es una capa propia de cansancio. No sale en ningún gráfico, y a menudo es lo que todavía duele en la mesa del desayuno.
 
 ### Una frase sobre ti, no sobre el bebé
 
@@ -70,7 +70,7 @@ No tienes que escribirle a nadie. No es un feed que tengas que atender, ni un gr
 
 ## Qué hace Moonli en concreto esa noche
 
-Modo oscuro para la mirada al sueño y a la toma. El club de las 3 como señal callada. Un chequeo de energía y ejercicios cortos para ti, aparte del registro del bebé. Sincronización entre progenitores, para que la noche no tenga que traducirse en el desayuno.
+Modo oscuro para la mirada al sueño y a la toma. El club de las 3 como señal callada. Un chequeo de energía y ejercicios cortos para ti, aparte del registro del bebé. Sincronización entre progenitores (Premium), para que la noche no tenga que traducirse en el desayuno.
 
 Nada de eso duerme al bebé. Todo eso le quita una tarea extra a la persona que ya está despierta. Si el agotamiento pesa más que una noche en vela, el siguiente paso es de una profesional. El seguimiento, y estas herramientas de noche, se quedan en la parte práctica. El seguimiento en sí sigue siendo gratis.
 

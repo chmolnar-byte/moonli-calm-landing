@@ -34,7 +34,7 @@ faq:
   - q: "Brauche ich Tabletten zum Abstillen?"
     a: "In der Regel nicht. Medikamente zum Abstillen gibt es nur auf ärztliche Verordnung und kommen eher in besonderen Situationen vor. Sprich mit Hebamme oder Ärztin, bevor du etwas nimmst."
   - q: "Hilft Moonli beim Abstillen?"
-    a: "Du siehst im Stillprotokoll, welche Mahlzeiten schon ersetzt sind und wie der Tag aussieht. Beide Eltern sehen denselben Stand und wissen, wer was übernimmt. Medizinische Fragen gehören zur Hebamme oder Kinderärztin."
+    a: "Du siehst im Stillprotokoll, welche Mahlzeiten schon ersetzt sind und wie der Tag aussieht. Mit Premium sehen beide Eltern denselben Stand und wissen, wer was übernimmt. Medizinische Fragen gehören zur Hebamme oder Kinderärztin."
 ---
 
 ## Die kurze Antwort
@@ -82,7 +82,7 @@ Im Stillprotokoll siehst du, welche Mahlzeiten noch gestillt werden und welche s
 
 ### Die Verantwortung teilen
 
-Beide Eltern sehen denselben Stand. Wer die Flasche übernimmt, sieht, wann das Baby zuletzt getrunken hat, und du musst die Nacht nicht erklären.
+Mit Premium sehen beide Eltern denselben Stand. Wer die Flasche übernimmt, sieht, wann das Baby zuletzt getrunken hat, und du musst die Nacht nicht erklären.
 
 ### Den Tag im Blick
 

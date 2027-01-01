@@ -84,7 +84,7 @@ Ves cuándo fue el último sueño y notas antes si la ventana ya se ha cerrado. 
 
 Un cuento corto o un sonido constante pueden ser la última señal. Tú sostienes el móvil, tu hijo no mira la pantalla. Dos cuentos de la app son siempre gratuitos.
 
-### Ambos progenitores ven el mismo estado
+### Con Premium, ambos progenitores ven el mismo estado
 
 Quien se encarga de la noche ve cómo fue el día. Eso evita discusiones y permite turnarse sin que uno tenga que explicarlo todo.
 

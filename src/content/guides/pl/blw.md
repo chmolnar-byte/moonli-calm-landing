@@ -96,7 +96,7 @@ Grymas na twarzy, bo dziecko nie lubi smaku, albo krztuszenie się przy pierwszy
 
 Lista leży obok posiłków mlecznych, snu i wzrostu. Widzisz dzień jako ciąg, bez trzech aplikacji. Jeśli niepokoi Was waga, krzywa jest w pobliżu, nie jako przymus opróżniania talerza.
 
-Oboje, którzy karmią, widzą ten sam stan: co już było próbowane, co jest nowe. To zdejmuje z czatu drobne pytania z kategorii mental load.
+Z Premium oboje, którzy karmią, widzą ten sam stan: co już było próbowane, co jest nowe. To zdejmuje z czatu drobne pytania z kategorii mental load.
 
 ## Spokojny pierwszy tydzień BLW
 

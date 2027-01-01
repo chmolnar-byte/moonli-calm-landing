@@ -84,7 +84,7 @@ You see when the last sleep was and notice sooner whether the window has closed.
 
 A short story or an even sound can be the last signal. You hold the phone, your child does not look at the screen. Two stories in the app are always free.
 
-### Both parents see the same status
+### With Premium, both parents see the same status
 
 Whoever takes the night sees how the day went. That removes discussions and lets you take turns without one person explaining everything.
 
