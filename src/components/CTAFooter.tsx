@@ -5,6 +5,7 @@ import shotWakeWindow from "@/assets/shot-wake-window.webp";
 import shotBlw from "@/assets/shot-blw.webp";
 import { assetUrl } from "@/lib/assetUrl";
 import { useLanguage } from "@/i18n/LanguageContext";
+import FooterLandscape from "@/components/FooterLandscape";
 import MagneticCta from "@/components/MagneticCta";
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/constants/storeUrls";
 import { guidesIndexPath, topicPath, TOPIC_ANCHOR, featuresPath, type TopicId } from "@/lib/guidePaths";
@@ -24,12 +25,26 @@ const bandGhost =
   "!border-white/25 !bg-transparent !text-[hsl(36_28%_94%)] !shadow-none hover:!bg-white/8";
 const bandPrimary = "!bg-primary !text-primary-foreground !shadow-none";
 
+const linkHover = "whitespace-nowrap transition-colors hover:text-foreground";
+
 const recipesUrl = assetUrl(shotRecipes);
 const wakeWindowUrl = assetUrl(shotWakeWindow);
 const blwUrl = assetUrl(shotBlw);
 
 const CTAFooter = () => {
-  const { language, contentLanguage, t } = useLanguage();
+  const { contentLanguage, t } = useLanguage();
+
+  const links = [
+    ...FOOTER_TOPICS.map((topic) => ({ href: topicPath(contentLanguage, topic), label: TOPIC_ANCHOR[topic][contentLanguage] })),
+    ...(contentLanguage === "de"
+      ? [
+          { href: COMPARE_PAGE_PATH.pregnancy, label: "Schwangerschafts-Apps im Vergleich" },
+          { href: COMPARE_PAGE_PATH.baby, label: "Baby-Apps im Vergleich" },
+        ]
+      : []),
+    { href: featuresPath(contentLanguage), label: t("nav.features") },
+    { href: guidesIndexPath(contentLanguage), label: `${t("nav.guides")} →` },
+  ];
 
   return (
     <footer>
@@ -104,75 +119,55 @@ const CTAFooter = () => {
         </div>
       </section>
 
-      <nav aria-label={t("nav.guides")} className="border-t border-border py-8">
-        <div className="container">
-          <p className="mb-3 text-sm font-semibold text-foreground">{t("nav.guides")}</p>
-          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted-foreground">
-            {FOOTER_TOPICS.map((topic) => (
-              <li key={topic}>
-                <a href={topicPath(contentLanguage, topic)} className="hover:text-foreground transition-colors">
-                  {TOPIC_ANCHOR[topic][contentLanguage]}
-                </a>
-              </li>
-            ))}
-            {contentLanguage === "de" && (
-              <>
-                <li>
-                  <a href={COMPARE_PAGE_PATH.pregnancy} className="hover:text-foreground transition-colors">
-                    Schwangerschafts-Apps im Vergleich
-                  </a>
-                </li>
-                <li>
-                  <a href={COMPARE_PAGE_PATH.baby} className="hover:text-foreground transition-colors">
-                    Baby-Apps im Vergleich
-                  </a>
-                </li>
-              </>
-            )}
-            <li>
-              <a href={featuresPath(contentLanguage)} className="hover:text-foreground transition-colors">
-                {t("nav.features")}
+      <FooterLandscape>
+        <div className="rounded-[1.75rem] bg-card px-6 py-8 text-card-foreground shadow-[0_24px_60px_-28px_rgb(20_20_45/0.55)] sm:px-10 sm:py-10">
+          <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] md:gap-12">
+            <div>
+              <div className="flex items-center gap-3">
+                <img src={assetUrl(logo)} alt="" width={44} height={44} loading="lazy" className="h-11 w-11 rounded-full object-cover" />
+                <span className="text-xl font-semibold text-foreground">Moonli</span>
+              </div>
+              <p className="mt-4 max-w-[46ch] text-sm leading-relaxed text-muted-foreground">
+                {t("testimonials.trust").replace("🇦🇹 ", "")}
+              </p>
+              <a href="mailto:hello@moonli.net" className={`mt-4 inline-block text-sm font-semibold text-foreground ${linkHover}`}>
+                hello@moonli.net
               </a>
-            </li>
-            <li>
-              <a href={guidesIndexPath(contentLanguage)} className="hover:text-foreground transition-colors">
-                {t("nav.guides")} →
-              </a>
-            </li>
-          </ul>
-        </div>
-      </nav>
-
-      <div className="border-t border-border py-8">
-        <div className="container">
-          <p className="mb-6 text-sm text-muted-foreground max-w-3xl">
-            {t("testimonials.trust").replace("🇦🇹 ", "")}
-          </p>
-          <div className="flex flex-col items-center gap-5 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
-            <div className="flex items-center gap-2 text-sm text-muted-foreground shrink-0">
-              <img src={assetUrl(logo)} alt="Moonli" className="w-5 h-5 rounded-full object-cover" />
-              <span className="font-semibold text-foreground">MOONLI</span>
-              <span>© {new Date().getFullYear()}</span>
             </div>
-            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-sm text-muted-foreground sm:justify-end">
-              <a href={guidesIndexPath(contentLanguage)} className="hover:text-foreground transition-colors whitespace-nowrap">{t("nav.guides")}</a>
-              <a href="/cookies/" className="hover:text-foreground transition-colors whitespace-nowrap">{t("footer.cookies")}</a>
+
+            <nav aria-label={t("nav.guides")}>
+              <p className="mb-3 text-sm font-semibold text-foreground">{t("nav.guides")}</p>
+              <ul className="grid gap-x-8 gap-y-2.5 text-sm text-muted-foreground sm:grid-cols-2">
+                {links.map(({ href, label }) => (
+                  <li key={href}>
+                    <a href={href} className={linkHover}>
+                      {label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+
+          <div className="mt-8 flex flex-col gap-4 border-t border-border pt-6 text-sm text-muted-foreground lg:flex-row lg:items-center lg:justify-between">
+            <span className="shrink-0">© {new Date().getFullYear()} Moonli</span>
+            <div className="flex flex-wrap gap-x-5 gap-y-2.5">
+              <a href="/imprint/" className={linkHover}>{t("footer.imprint")}</a>
+              <a href="/privacy/" className={linkHover}>{t("footer.privacy")}</a>
+              <a href="/terms/" className={linkHover}>{t("footer.terms")}</a>
+              <a href="/cookies/" className={linkHover}>{t("footer.cookies")}</a>
               <button
                 type="button"
                 onClick={() => window.dispatchEvent(new CustomEvent(OPEN_COOKIE_SETTINGS_EVENT))}
-                className="hover:text-foreground transition-colors whitespace-nowrap"
+                className={linkHover}
               >
                 {t("footer.cookieSettings")}
               </button>
-              <a href="/terms/" className="hover:text-foreground transition-colors whitespace-nowrap">{t("footer.terms")}</a>
-              <a href="/privacy/" className="hover:text-foreground transition-colors whitespace-nowrap">{t("footer.privacy")}</a>
-              <a href="/data-deletion/" className="hover:text-foreground transition-colors whitespace-nowrap">{t("footer.dataDeletion")}</a>
-              <a href="/imprint/" className="hover:text-foreground transition-colors whitespace-nowrap">{t("footer.imprint")}</a>
-              <a href="mailto:hello@moonli.net" className="hover:text-foreground transition-colors whitespace-nowrap">hello@moonli.net</a>
+              <a href="/data-deletion/" className={linkHover}>{t("footer.dataDeletion")}</a>
             </div>
           </div>
         </div>
-      </div>
+      </FooterLandscape>
     </footer>
   );
 };
