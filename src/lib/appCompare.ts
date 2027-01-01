@@ -316,11 +316,12 @@ export const BABY_APPS: AppEntry[] = [
     fit: "Eltern, die Sprünge und Tracking in einer App wollen.",
   },
   {
+    // Bezahlschranke: aus Store-Bewertungen seit 9/2026 (DE, GB, US), geprüft 1.1.2027. Der Anbieter nennt sie im Store nicht.
     id: "nara", name: "Nara Baby", store: PLAY_OR_STORE(1444639029), maker: "Nara Organics", seat: "New York, USA", region: "other", german: false,
-    dachTopics: false, model: "freemium", price: "7,99 bis 9,99 € im Monat oder einmalig 59,99 bis 99,99 €", ads: false,
-    features: all("named", "track wake sync solids leaps multi watch voice"),
+    dachTopics: false, model: "subscription", price: "7,99 bis 9,99 € im Monat oder einmalig 59,99 bis 99,99 €", ads: false,
+    features: all("paid", "track wake sync solids leaps multi watch voice"),
     good: "Ruhiges Design, stark für Zwillinge, mit Apple Watch und Siri. Hat auch einen Schwangerschaftsteil.",
-    bad: "Nur auf Englisch. Was ohne Bezahlung geht, steht nicht in der Beschreibung.",
+    bad: "Nur auf Englisch. War früher gratis. Seit Herbst 2026 berichten Eltern im App Store, dass sie ohne Bezahlung nichts mehr eintragen können.",
     fit: "Zwillingseltern, die Englisch können.",
   },
   {

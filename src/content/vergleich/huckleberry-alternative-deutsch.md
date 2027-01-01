@@ -7,6 +7,7 @@ answer: "Huckleberry gibt es nicht auf Deutsch, nur auf Englisch, Spanisch und P
 ctaNote: "Moonli kommt aus Wien, die Texte sind auf Deutsch geschrieben. Was fehlt: eine App für die Apple Watch, Sprachbefehle und der kostenlose Partnerzugang, den Huckleberry hat."
 eigenerWert: "Sprachstand laut Huckleberry-Hilfe vom 11.12.2026, Liste der Funktionen, die beim Wechsel fehlen"
 pubDate: 2026-12-28
+updatedDate: 2027-01-01
 table:
   apps: [huckleberry, moonli, baby-daybook, nappi, baby-plus, napper, still-app]
   features: [track, predict, sync, watch]
@@ -15,6 +16,8 @@ sources:
     url: https://huckleberry.zendesk.com/hc/en-us/articles/4409609757331-What-language-is-the-app-available-in
   - name: "Huckleberry im deutschen App Store"
     url: https://apps.apple.com/de/app/id1169136078
+  - name: "Nara Baby im deutschen App Store"
+    url: https://apps.apple.com/de/app/id1444639029
 related:
   - huckleberry-partner-einladen
   - huckleberry-laedt-nicht
@@ -36,6 +39,10 @@ Huckleberry ist eine gute App. Im amerikanischen App Store hat sie 4,9 Sterne be
 - **Den Preis.** SweetSpot braucht Plus für 69,99 € im Jahr, Schlafpläne von Fachleuten gibt es erst mit Premium ab 118,99 €. Eltern ärgern sich besonders darüber, dass auch Widgets und die Uhr Geld kosten.
 - **Das Hängen beim Start.** 2026 häufen sich Berichte, dass die App [nicht lädt](/de/vergleich/huckleberry-laedt-nicht/). Ob dich das trifft, hängt vom Handy ab.
 - **Den gemeinsamen Login.** Eigene Konten für beide Eltern hat Huckleberry nicht.
+
+## Warum Nara Baby nicht in der Tabelle steht
+
+Nara Baby ist eine beliebte Empfehlung, hilft dir hier aber nicht weiter: Die App gibt es laut App Store nur auf Englisch. Dazu kommt, dass sie nicht mehr gratis ist. In den Bewertungen seit Herbst 2026 ärgern sich viele, dass sogar das Eintragen Geld kostet.
 
 ## Wenn du nur eine ausprobierst
 
