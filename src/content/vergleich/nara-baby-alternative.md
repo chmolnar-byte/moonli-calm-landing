@@ -7,6 +7,7 @@ answer: "Nara Baby ist nicht mehr gratis. Nach sieben Testtagen kannst du alte E
 ctaNote: "Moonli ersetzt Nara nicht eins zu eins. Gratis trackt ein Elternteil und blättert bis gestern zurück. Partner, Zwillinge und der ganze Verlauf brauchen Premium für 59,99 € im Jahr."
 eigenerWert: "Auswertung von 442 schlechten Nara-Bewertungen seit September 2026, Regeln laut Nara-FAQ und Rechnung, wann Bleiben billiger ist"
 pubDate: 2027-01-01
+enPath: /en/compare/nara-baby-alternative/
 table:
   apps: [nara, baby-plus, moonli, huckleberry, nappi, baby-daybook, baby-tracker]
   features: [track, sync, multi, watch]

@@ -71,7 +71,14 @@ const link = "font-semibold text-foreground underline underline-offset-4 hover:t
 ---
 
 <BaseLayout title={d.seoTitle} description={d.description} canonical={canonical} ogType="article" lang="de" ogLocale="de_AT" author="Moonli" jsonLd={jsonLd}>
-  <GuideChrome client:load language="de" messages={chromeMessages("de")} languageHrefs={{ de: path }} />
+  {d.enPath && (
+    <Fragment slot="head">
+      <link rel="alternate" hreflang="de-AT" href={canonical} />
+      <link rel="alternate" hreflang="en-US" href={canonicalUrl(d.enPath)} />
+      <link rel="alternate" hreflang="x-default" href={canonicalUrl(d.enPath)} />
+    </Fragment>
+  )}
+  <GuideChrome client:load language="de" messages={chromeMessages("de")} languageHrefs={{ de: path, ...(d.enPath && { en: d.enPath }) }} />
   <main class="container max-w-3xl px-4 py-28 md:py-32">
     <nav class="mb-6 text-sm text-muted-foreground" aria-label="Breadcrumb">
       <ol class="flex flex-wrap items-center gap-2">

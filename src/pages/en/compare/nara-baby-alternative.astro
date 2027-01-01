@@ -1,0 +1,159 @@
+---
+/**
+ * Englische Fassung von /de/vergleich/nara-baby-alternative/, für Eltern in den USA neu geschrieben.
+ * Preise und Funktionen: US App Store und Nara-FAQ, geprüft am CHECKED_AT. Bei Änderungen beide Seiten anpassen.
+ */
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import GuideChrome from "@/components/react/GuideChrome";
+import StoreButtons from "@/components/compare/StoreButtons.astro";
+import { chromeMessages } from "@/i18n/chromeMessages";
+import { compareHtmlLang, compareOgLocale } from "@/lib/comparePaths";
+import { SITE_ORIGIN, canonicalUrl } from "@/lib/seo";
+
+const CHECKED_AT = "2027-01-01";
+const path = "/en/compare/nara-baby-alternative/";
+const dePath = "/de/vergleich/nara-baby-alternative/";
+const canonical = canonicalUrl(path);
+const h1 = "Nara Baby alternatives: where to go now";
+const description =
+  "Nara Baby is read-only after a 7-day trial. See which baby trackers still let you log for free, what each one lacks, and how to export your data first.";
+
+const rows = [
+  { name: "Nara Baby", log: "7-day trial, then paid", share: "Paid, one plan covers everyone", kids: "Paid", watch: "Paid", price: "$9.99 a month or $99.99 once, with promotions" },
+  { name: "Huckleberry", log: "Free", share: "Free", kids: "Free", watch: "Paid", price: "Free. Plus $68.99, Premium $119.99 a year" },
+  { name: "nappi", log: "Free", share: "Free", kids: "Not stated", watch: "Yes, plan not stated", price: "Free. Premium $49.99 a year" },
+  { name: "Baby Tracker (Nighp)", log: "Free, with ads", share: "Yes, plan not stated", kids: "Not stated", watch: "Yes, plan not stated", price: "Free. No ads $4.99, Plus $49.99 a year" },
+  { name: "Baby+ (Philips)", log: "Free", share: "Free", kids: "Free", watch: "Not stated", price: "Free, no in-app purchases" },
+  { name: "Baby Daybook", log: "Free", share: "Paid", kids: "Yes, plan not stated", watch: "Yes, plan not stated", price: "Free. Premium up to $59.99 a year or $99.99 once" },
+  { name: "Moonli (ours)", log: "Free for one parent, with ads", share: "Paid", kids: "Paid", watch: "No", price: "Free. Premium $5.99 a month or up to $49.99 a year" },
+];
+const columns = ["Logging sleep, feeds, diapers", "Sharing with a partner", "Twins or siblings", "Apple Watch", "Price in the US"];
+
+const sources = [
+  { name: "Nara Baby: frequently asked questions on pricing, trial and export", url: "https://nara.com/pages/nara-baby-app-faqs" },
+  { name: "Nara Baby in the US App Store", url: "https://apps.apple.com/us/app/id1444639029" },
+  { name: "Huckleberry in the US App Store", url: "https://apps.apple.com/us/app/id1169136078" },
+  { name: "nappi in the US App Store", url: "https://apps.apple.com/us/app/id6758960996" },
+  { name: "Baby Tracker in the US App Store", url: "https://apps.apple.com/us/app/id779656557" },
+  { name: "Baby+ in the US App Store", url: "https://apps.apple.com/us/app/id1093774002" },
+  { name: "Baby Daybook in the US App Store", url: "https://apps.apple.com/us/app/id1446283219" },
+  { name: "Huckleberry help: tracking with another caregiver", url: "https://huckleberry.zendesk.com/hc/en-us/articles/360025562694-Can-another-caregiver-track-sleep-for-the-same-child" },
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: h1,
+  description,
+  datePublished: CHECKED_AT,
+  dateModified: CHECKED_AT,
+  inLanguage: compareHtmlLang("en"),
+  author: { "@type": "Organization", name: "Moonli", url: SITE_ORIGIN },
+  publisher: { "@type": "Organization", name: "Moonli", url: SITE_ORIGIN },
+  mainEntityOfPage: canonical,
+};
+---
+
+<BaseLayout title="Nara Baby Isn't Free Anymore: 6 Alternatives" description={description} canonical={canonical} ogType="article" lang={compareHtmlLang("en")} ogLocale={compareOgLocale("en")} author="Moonli" jsonLd={jsonLd}>
+  <Fragment slot="head">
+    <link rel="alternate" hreflang="en-US" href={canonical} />
+    <link rel="alternate" hreflang="de-AT" href={canonicalUrl(dePath)} />
+    <link rel="alternate" hreflang="x-default" href={canonical} />
+  </Fragment>
+  <GuideChrome client:load language="en" messages={chromeMessages("en")} languageHrefs={{ en: path, de: dePath }} />
+  <main class="container max-w-3xl px-4 py-28 md:py-32">
+    <nav class="mb-6 text-sm text-muted-foreground" aria-label="Breadcrumb">
+      <ol class="flex flex-wrap items-center gap-2">
+        <li><a href="/en/guides/" class="hover:text-foreground">Guides</a></li>
+        <li aria-hidden="true">/</li>
+        <li><a href="/en/compare/napper-huckleberry/" class="hover:text-foreground">App comparison</a></li>
+      </ol>
+    </nav>
+
+    <h1 class="text-display-md text-balance text-foreground">{h1}</h1>
+    <p class="mt-4 text-lg leading-relaxed text-foreground" data-answer>
+      Nara Baby is no longer free. After a seven-day trial you can view and export old entries, but you can't add new ones.
+      If two of you log and you don't want to pay, try Huckleberry or nappi. If you log alone, Moonli also works without a subscription, with ads.
+      If you'd rather pay once, Nara's own lifetime plan is still a fair deal. Whatever you pick, export your data first.
+    </p>
+
+    <StoreButtons lang="en" page="nara-baby-alternative" note="Moonli is not a one-for-one replacement. Free covers one parent and history back to yesterday. Partner sync, twins and full history need Premium." />
+
+    <p class="mt-6 text-sm text-muted-foreground">
+      Moonli is our own app. Checked on <time datetime={CHECKED_AT}>January 1, 2027</time>.
+    </p>
+
+    <div class="guide-prose prose mt-10 max-w-none">
+      <h2>What changed</h2>
+      <p>Nara was free for years. In fall 2026 it moved to two plans: $9.99 a month or $99.99 once. Both include everything, and the company says it sometimes runs promotions. The App Store also lists lifetime prices of $49.99, $69.99 and $79.99.</p>
+      <p>You won't be charged by surprise. Nara asks for payment details only when you choose a plan.</p>
+      <p>We analyzed 442 one- and two-star reviews posted since September in nine countries. At least 429 are about having to pay. Many of those parents say they loved the app before.</p>
+
+      <h2>Export your data first</h2>
+      <p>Nara says this works without a subscription:</p>
+      <ol>
+        <li>Open the main Activity screen.</li>
+        <li>Tap the picture next to your child's name.</li>
+        <li>Tap “Export Data” and save the CSV file.</li>
+      </ol>
+      <p>The file opens in Excel or Google Sheets. Repeat this for each child. One parent reports that photos weren't included, so save the ones you care about separately.</p>
+      <p>Moonli can't import this file. To start over in any app, you only need the birth date, the last feed and the last nap.</p>
+
+      <h2>Which app fits you?</h2>
+      <p><strong>Two of you log, and it has to be free.</strong> Huckleberry includes caregiver sync at no cost, but you <a href="https://huckleberry.zendesk.com/hc/en-us/articles/360025562694-Can-another-caregiver-track-sleep-for-the-same-child" target="_blank" rel="noopener noreferrer">share one login</a>. nappi invites your partner with a household code and keeps your full history and CSV export free. It's still small, with 84 US ratings so far.</p>
+      <p><strong>You have twins.</strong> Huckleberry and Baby+ both handle more than one child for free. Baby+ has no purchases at all, but its last update was in November 2025.</p>
+      <p><strong>You want something long established.</strong> Baby Tracker by Nighp has more than 230,000 US ratings. Basic logging is free, and $4.99 removes the ads.</p>
+      <p><strong>You log alone and want age-based nap times.</strong> Take a look at Moonli. Sleep, nursing, bottles, diapers, solids and growth are free with no limit. We're a small app from Vienna and don't have US ratings yet. There is no Apple Watch app.</p>
+
+      <h2>When staying with Nara is cheaper</h2>
+      <p>One Nara payment covers all your children and every caregiver, including future siblings. At $99.99 once, it costs about the same as two years of Moonli Premium at $49.99. After that, Nara is cheaper. If you use the watch app and plan on another baby, the lifetime plan makes sense.</p>
+      <p>If you only need a log for the first few months, you don't have to pay anyone.</p>
+    </div>
+
+    <section class="mt-12" aria-labelledby="table">
+      <h2 id="table" class="text-title-lg text-foreground">The apps side by side</h2>
+      <div class="mt-4 overflow-x-auto rounded-[1.75rem] border border-border bg-card shadow-sm" tabindex="0" role="region" aria-labelledby="table">
+        <table class="w-full min-w-[52rem] text-left text-sm">
+          <thead>
+            <tr>
+              <th scope="col" class="px-4 py-4 font-semibold text-foreground">App</th>
+              {columns.map((label) => <th scope="col" class="px-4 py-4 font-semibold text-foreground">{label}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row) => (
+              <tr class="border-t border-border align-top">
+                <th scope="row" class="px-4 py-3.5 font-semibold text-foreground">{row.name}</th>
+                {[row.log, row.share, row.kids, row.watch, row.price].map((cell) => <td class="px-4 py-3.5 text-muted-foreground">{cell}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-xs text-muted-foreground">
+        Based on what each company says in the App Store or on its own site. “Not stated” only means we didn't find it there.
+      </p>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="text-title-lg text-foreground">Keep reading</h2>
+      <ul class="mt-4 space-y-2">
+        <li><a href="/en/compare/napper-huckleberry/" class="font-semibold text-foreground underline underline-offset-4 hover:text-primary">Napper or Huckleberry: prices and features</a></li>
+        <li><a href="/en/guides/baby-wake-windows/" class="font-semibold text-foreground underline underline-offset-4 hover:text-primary">Baby wake windows by age</a></li>
+        <li><a href="/en/guides/track-breastfeeding-bottles/" class="font-semibold text-foreground underline underline-offset-4 hover:text-primary">Tracking breastfeeding and bottles</a></li>
+      </ul>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="text-title-lg text-foreground">Sources</h2>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm">
+        {sources.map((source) => <li><a href={source.url} class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}
+      </ul>
+    </section>
+
+    <p class="mt-10 text-xs leading-relaxed text-muted-foreground">
+      Not sponsored. All app names are trademarks of their owners, and we have no ties to them.
+      Something out of date? Tell us through the <a href="/imprint/" class="underline">imprint</a> and we'll fix it.
+    </p>
+  </main>
+</BaseLayout>

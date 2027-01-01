@@ -85,6 +85,7 @@ function index(): Map<string, string> {
   for (const path of Object.values(COMPARE_PAGE_PATH)) {
     cache.set(path.replace(/\/+$/, ""), APPS_CHECKED_AT);
   }
+  cache.set("/en/compare/nara-baby-alternative", "2027-01-01");
   return cache;
 }
 

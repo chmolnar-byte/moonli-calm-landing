@@ -115,6 +115,8 @@ const vergleich = defineCollection({
     table: z.object({ apps: z.array(z.string()).min(2), features: z.array(z.string()).min(1) }).optional(),
     sources: z.array(z.object({ name: z.string(), url: z.string().url() })).min(1),
     related: z.array(z.string()).min(2),
+    /** Pfad der englischen Fassung, falls es eine gibt. Setzt hreflang und den Sprachwechsel. */
+    enPath: z.string().optional(),
     draft: z.boolean().default(false),
   }),
 });
